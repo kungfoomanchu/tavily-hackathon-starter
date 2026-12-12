@@ -4,7 +4,7 @@
 {% block description %}{{ event.reason or event.description or event.title }}{% endblock %}
 {% block head %}
 <link rel="canonical" href="{{ event_url }}">
-{% include "jsonld.html" ignore missing %}
+{% if jsonld_script is defined %}{% include "jsonld_head.html" ignore missing %}{% endif %}
 {% endblock %}
 {% block content %}
 <article class="detail">

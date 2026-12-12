@@ -12,7 +12,7 @@ Reads weekend.json and plan_ahead.json and writes:
 The build overwrites its own files and leaves everything else in the output
 folder alone, so Lane 4's .ics, llms.txt and other files survive a rebuild.
 
-JSON-LD: the event template includes "jsonld.html" if Lane 4 provides one in
+JSON-LD: the event template includes "jsonld_head.html" if Lane 4 provides one in
 agent/templates/. It is rendered with the same context as the event page
 (`event`, `site_name`, `site_url`, `event_url`).
 """
@@ -219,6 +219,11 @@ def build(data_dir: Path, out: Path) -> None:
         trim_blocks=True,
         lstrip_blocks=True,
     )
+    try:  # Lane 4's JSON-LD partial (agent/templates/jsonld_head.html) calls this global
+        from agent.jsonld import jsonld_script
+        env.globals["jsonld_script"] = jsonld_script
+    except ImportError:
+        pass
     common = {"site_name": config.SITE_NAME, "site_url": config.SITE_URL}
 
     out.mkdir(parents=True, exist_ok=True)
