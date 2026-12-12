@@ -229,12 +229,12 @@ def build(data_dir: Path, out: Path) -> None:
 
     write(out / "index.html", env.get_template("index.html").render(
         **common, root="./", page="weekend", events=weekend_events,
-        generated_at=fmt_stamp(weekend.get("generated_at")),
+        generated_at=fmt_stamp(weekend.get("generated_at")), generated_iso=weekend.get("generated_at"),
         weekend_label=weekend_label(weekend),
     ))
     write(out / "plan-ahead" / "index.html", env.get_template("plan_ahead.html").render(
         **common, root="../", page="plan", events=plan_events,
-        generated_at=fmt_stamp(plan.get("generated_at")),
+        generated_at=fmt_stamp(plan.get("generated_at")), generated_iso=plan.get("generated_at"),
         days=config.PLAN_AHEAD_DAYS,
     ))
 
@@ -248,7 +248,7 @@ def build(data_dir: Path, out: Path) -> None:
     for event_id, (e, rank, generated) in pages.items():
         write(out / "event" / event_id / "index.html", event_tpl.render(
             **common, root="../../", page="event", event=e, rank=rank,
-            event_url=e["abs_url"], generated_at=fmt_stamp(generated),
+            event_url=e["abs_url"], generated_at=fmt_stamp(generated), generated_iso=generated,
         ))
 
     # Data files served as-is.
