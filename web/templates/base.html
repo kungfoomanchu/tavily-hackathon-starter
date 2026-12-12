@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ site_name }}{% endblock %}</title>
   <meta name="description" content="{% block description %}The events in Durham, NC this weekend you would regret missing, ranked by evidence of popularity.{% endblock %}">
   <link rel="stylesheet" href="{{ root }}style.css">
@@ -12,7 +13,7 @@
 </head>
 <body>
   <header class="site">
-    <a class="brand" href="{{ root }}">{{ site_name }}</a>
+    <a class="brand" href="{{ root }}"><span class="logo" aria-hidden="true"></span>{{ site_name }}</a>
     <nav>
       <a href="{{ root }}"{% if page == "weekend" %} aria-current="page"{% endif %}>This weekend</a>
       <a href="{{ root }}plan-ahead/"{% if page == "plan" %} aria-current="page"{% endif %}>Plan ahead</a>

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badges, buttons %}
+{% from "_macros.html" import badges, buttons, cover %}
 {% block title %}{{ event.title }} · {{ site_name }}{% endblock %}
 {% block description %}{{ event.reason or event.description or event.title }}{% endblock %}
 {% block head %}
@@ -9,6 +9,7 @@
 {% block content %}
 <article class="detail">
   <p class="crumb">{% if rank %}#{{ rank }} this weekend{% else %}<a href="{{ root }}plan-ahead/">Plan ahead</a>{% endif %}</p>
+  {{ cover(event, rank) }}
   <h1>{{ event.title }}</h1>
   <p class="meta">{{ event.when }}</p>
   <p class="meta">{{ event.venue_text }}</p>
@@ -32,7 +33,7 @@
     {% for row in event.score_rows %}
     <tr>
       <th scope="row">{{ row.label }}</th>
-      <td><meter min="0" max="{{ row.max }}" value="{{ row.value }}"></meter></td>
+      <td><span class="bar" role="meter" aria-valuemin="0" aria-valuemax="{{ row.max }}" aria-valuenow="{{ row.value }}" aria-label="{{ row.label }}"><span style="width: {{ (100 * row.value / row.max) | round(1) if row.max else 0 }}%"></span></span></td>
       <td class="num">{{ row.value }}/{{ row.max }}</td>
     </tr>
     {% endfor %}

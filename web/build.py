@@ -43,6 +43,11 @@ TICKET_LABELS = {
     "not_needed": "No tickets needed", "available": "Tickets available", "limited": "Few tickets left",
     "sold_out": "Sold out", "unknown": "Ticket status unknown",
 }
+CATEGORY_LABELS = {
+    "market": "Market", "festival": "Festival", "music": "Music", "theater": "Theater", "film": "Film",
+    "food": "Food & drink", "sports": "Sports", "talk": "Talk", "family": "Family", "outdoors": "Outdoors",
+    "other": "Arts & more",
+}
 DEFAULT_DURATION = timedelta(hours=2)  # same default Lane 4 uses for .ics
 
 
@@ -160,12 +165,25 @@ def agent_text(event: dict) -> str:
     return "\n".join(lines)
 
 
-def decorate(event: dict) -> dict:
-    """Add display-only fields. The source event dict is not modified."""
+def decorate(event: dict, shown_from: datetime | None = None) -> dict:
+    """Add display-only fields. The source event dict is not modified.
+
+    shown_from: for a multi-day event that began earlier, the cover's date chip
+    shows this date instead (the weekend's Friday on the weekend page).
+    """
     tickets = event.get("tickets") or {}
     score = event.get("score") or {}
+    start = parse_dt(event.get("start"))
+    if start and shown_from and start.date() < shown_from.date():
+        start = shown_from
+    category = event.get("category") if event.get("category") in CATEGORY_LABELS else "other"
     return {
         **event,
+        "cat": category,
+        "cat_label": CATEGORY_LABELS[category],
+        "date_month": f"{start:%b}" if start else "",
+        "date_day": str(start.day) if start else "",
+        "date_weekday": f"{start:%a}" if start else "",
         "when": fmt_when(event),
         "cost_text": fmt_cost(event.get("cost")),
         "venue_text": venue_text(event),
@@ -224,7 +242,7 @@ def build(data_dir: Path, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(WEB / "static" / "style.css", out / "style.css")
 
-    weekend_events = [decorate(e) for e in weekend.get("events", [])]
+    weekend_events = [decorate(e, parse_dt(weekend.get("weekend_start"))) for e in weekend.get("events", [])]
     plan_events = [decorate(e) for e in plan.get("events", [])]
 
     write(out / "index.html", env.get_template("index.html").render(
