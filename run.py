@@ -30,7 +30,7 @@ STAGES = [
     (6, "build site", "web.build"),
     (6, "build agent files", "agent.build"),
 ]
-WEEKEND_AWARE = {3, 4, 5}  # stages that receive --weekend-start
+WEEKEND_AWARE = {3}  # only rank.shortlist takes --weekend-start; enrich/rank read it from shortlist.json
 
 
 def default_weekend_start(today: date) -> date:
