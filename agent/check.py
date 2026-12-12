@@ -49,10 +49,6 @@ class Site:
             if not p.is_file():
                 return None
             text = p.read_text(encoding="utf-8")
-        if path.endswith(".ics"):
-            return re.sub(r"\r?\n[ \t]", "", text)  # unfold RFC 5545 continuation lines
-        if path.endswith("/"):
-            return html.unescape(text)  # so titles with ' or & match the JSON
         return text
 
 
