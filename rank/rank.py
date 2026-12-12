@@ -116,6 +116,8 @@ async def run(enriched: dict) -> tuple[dict, dict]:
     async def score(e):
         r = e.get("_research") or {}
         event = {k: v for k, v in public(e).items() if k not in ("score", "reason", "evidence")}
+        if event.get("tickets"):  # checked_at changes every run; leaving it in would defeat the cache
+            event["tickets"] = {k: v for k, v in event["tickets"].items() if k != "checked_at"}
         prompt = PROMPT.format(today=now.date(), ws=enriched["weekend_start"], we=enriched["weekend_end"],
                                event=json.dumps(event, indent=1), track=fmt(r.get("track_record", [])),
                                n_domains=len(r.get("coverage_domains", [])),
@@ -128,8 +130,15 @@ async def run(enriched: dict) -> tuple[dict, dict]:
             log.warning("%s: not scored", e["id"])
     await asyncio.gather(*(score(e) for e in weekend))
 
-    picks = sorted((e for e in weekend if (e.get("score") or {}).get("total", 0) >= config.MIN_SCORE),
-                   key=lambda e: e["score"]["total"], reverse=True)[:config.TOP_N]
+    ranked = sorted((e for e in weekend if (e.get("score") or {}).get("total", 0) >= config.MIN_SCORE),
+                    key=lambda e: e["score"]["total"], reverse=True)
+    picks, seen = [], set()  # one card per title: a multi-date run shows its best-scoring date only
+    for e in ranked:
+        t = " ".join(e["title"].lower().split())
+        if t not in seen:
+            seen.add(t)
+            picks.append(e)
+    picks = picks[:config.TOP_N]
     log.info("weekend: %d scored, %d at or above %d", len(weekend), len(picks), config.MIN_SCORE)
 
     today = now.date().isoformat()
