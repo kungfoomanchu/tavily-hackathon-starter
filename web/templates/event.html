@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% from "_macros.html" import badges, buttons %}
+{% block title %}{{ event.title }} · {{ site_name }}{% endblock %}
+{% block description %}{{ event.reason or event.description or event.title }}{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ event_url }}">
+{% include "jsonld.html" ignore missing %}
+{% endblock %}
+{% block content %}
+<article class="detail">
+  <p class="crumb">{% if rank %}#{{ rank }} this weekend{% else %}<a href="{{ root }}plan-ahead/">Plan ahead</a>{% endif %}</p>
+  <h1>{{ event.title }}</h1>
+  <p class="meta">{{ event.when }}</p>
+  <p class="meta">{{ event.venue_text }}</p>
+  {% if event.reason %}<p class="reason">{{ event.reason }}</p>{% endif %}
+  {{ badges(event) }}
+  {{ buttons(event, root) }}
+
+  {% if event.description %}
+  <h2>About</h2>
+  <p>{{ event.description }}</p>
+  {% endif %}
+  <dl class="facts">
+    {% if event.category %}<dt>Category</dt><dd>{{ event.category | replace("_", " ") }}</dd>{% endif %}
+    {% if event.recurrence %}<dt>Recurs</dt><dd>{{ event.recurrence | replace("_", " ") }}{% if event.edition %} (edition {{ event.edition }}){% endif %}</dd>{% endif %}
+    {% if event.tags %}<dt>Tags</dt><dd>{{ event.tags | join(", ") }}</dd>{% endif %}
+  </dl>
+
+  {% if event.score_rows %}
+  <h2>Why it ranks: {{ event.score.total }}/100</h2>
+  <table class="score">
+    {% for row in event.score_rows %}
+    <tr>
+      <th scope="row">{{ row.label }}</th>
+      <td><meter min="0" max="{{ row.max }}" value="{{ row.value }}"></meter></td>
+      <td class="num">{{ row.value }}/{{ row.max }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+
+  {% if event.evidence %}
+  <h2>Evidence</h2>
+  <ul class="links">
+    {% for item in event.evidence %}
+    <li>{{ item.claim }}: <a href="{{ item.url }}" rel="noopener">{{ item.url }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h2>Sources</h2>
+  <ul class="links">
+    {% for url in event.sources %}
+    <li><a href="{{ url }}" rel="noopener">{{ url }}</a></li>
+    {% endfor %}
+  </ul>
+</article>
+{% endblock %}

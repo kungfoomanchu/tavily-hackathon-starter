@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block title %}Plan ahead · {{ site_name }}{% endblock %}
+{% block description %}Ticketed events in and around Durham, NC over the next six weeks that may sell out.{% endblock %}
+{% block content %}
+<h1>Plan ahead</h1>
+<p class="intro">Ticketed events in the next {{ days // 7 }} weeks that may sell out. Most urgent first.</p>
+{% for e in events %}
+{{ card(e, root) }}
+{% else %}
+<p class="empty">No ticketed events found for the next {{ days // 7 }} weeks.</p>
+{% endfor %}
+{% endblock %}

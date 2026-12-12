@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block content %}
+<h1>This weekend in Durham{% if weekend_label %} <span class="sub">{{ weekend_label }}</span>{% endif %}</h1>
+<p class="intro">The events you would regret missing, ranked by evidence: press coverage, past editions, and scale. Friday 5 PM to Sunday night.</p>
+{% for e in events %}
+{{ card(e, root, loop.index) }}
+{% else %}
+<p class="empty">Nothing cleared the bar this weekend yet. Check <a href="{{ root }}plan-ahead/">plan ahead</a>.</p>
+{% endfor %}
+{% endblock %}
