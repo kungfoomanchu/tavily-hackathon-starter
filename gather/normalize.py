@@ -35,6 +35,7 @@ EVENT_PROPS = {
     "price_max": {"type": ["number", "null"]},
     "ticket_url": {"type": ["string", "null"]},
     "recurrence": {"enum": ["one_off", "annual", "seasonal", "monthly", "weekly", None]},
+    "outside_durham": {"type": ["boolean", "null"], "description": "true if the page, the venue address, or a well-known venue's location places the event outside Durham County, NC (e.g. Raleigh, Chapel Hill, Cary, Apex, Carrboro, Holly Springs; Marbles Kids Museum and JC Raulston Arboretum are in Raleigh). RTP counts as Durham. null if unclear."},
 }
 TOOL = {
     "name": "record_events",
@@ -85,7 +86,7 @@ def parse_dt(s: str | None) -> datetime | None:
 
 async def claude_tool(client: AsyncAnthropic, sem, model: str, prompt: str, tool: dict) -> dict | None:
     """One structured-output call (output_config.format json_schema); cached by request."""
-    req = {"model": model, "prompt": prompt, "schema": tool["name"]}
+    req = {"model": model, "prompt": prompt, "schema": tool["schema"]}
     hit = cache.get("claude", req)
     if hit is not None:
         return hit
@@ -106,7 +107,7 @@ async def claude_tool(client: AsyncAnthropic, sem, model: str, prompt: str, tool
 
 def to_event(raw: dict, page: dict, now: datetime) -> dict | None:
     start = parse_dt(raw.get("start"))
-    if not start or not raw.get("title"):
+    if not start or not raw.get("title") or raw.get("outside_durham") is True:
         return None
     end = parse_dt(raw.get("end"))
     srcs = [u for u in [raw.get("event_url"), page["url"]] if u]

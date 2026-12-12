@@ -1,39 +1,39 @@
 [
   {
-    "id": "durham-holiday-parade-2026-12-12",
-    "title": "Durham Holiday Parade",
+    "id": "the-bodyguard-2026-12-08",
+    "title": "The Bodyguard",
+    "start": "2026-12-08T00:00:00-05:00",
+    "end": "2026-12-13T00:00:00-05:00",
+    "venue": {
+      "name": "DPAC",
+      "address": null
+    },
+    "description": "Presented as part of Broadway at DPAC. Tickets start at $50 plus tax.",
+    "category": "theater",
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 50,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dpacnc.com/events"
+    ]
+  },
+  {
+    "id": "candlelight-christmas-carols-on-strings-2026-12-12",
+    "title": "Candlelight: Christmas Carols on Strings",
     "start": "2026-12-12T00:00:00-05:00",
     "end": null,
     "venue": {
       "name": "Unknown venue",
       "address": null
     },
-    "description": "Cheer on hometown bands, drill teams, schools, and community groups as they kick off the holiday season. The parade is described as annual.",
-    "category": "festival",
-    "tags": null,
-    "cost": {
-      "free": null,
-      "min": null,
-      "max": null
-    },
-    "commitment": null,
-    "tickets": null,
-    "recurrence": "annual",
-    "edition": null,
-    "sources": [
-      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
-    ]
-  },
-  {
-    "id": "durham-holiday-parade-at-the-visitor-info-center-2026-12-12",
-    "title": "Durham Holiday Parade at the Visitor Info Center",
-    "start": "2026-12-12T00:00:00-05:00",
-    "end": null,
-    "venue": {
-      "name": "Discover Durham Visitor Info Center",
-      "address": null
-    },
-    "description": "Discover Durham invites visitors to the Visitor Info Center to celebrate the annual Durham Holiday Parade. Santa items will be passed out.",
+    "description": null,
     "category": null,
     "tags": null,
     "cost": {
@@ -46,19 +46,128 @@
     "recurrence": null,
     "edition": null,
     "sources": [
-      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+      "https://www.discoverdurham.com/events/candlelight-christmas-carols-on-strings/",
+      "https://www.discoverdurham.com/events/"
     ]
   },
   {
-    "id": "boxyard-rtp-holiday-markets-2026-12-12",
-    "title": "Boxyard RTP Holiday Markets",
+    "id": "north-regional-children-s-programming-break-december-1-31st-2026-12-12",
+    "title": "North Regional Children's Programming Break (December 1- 31st)",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "North Regional Library",
+      "address": "221 Milton Rd"
+    },
+    "description": "As the North Children's Staff prepare for 2027, there will be limited storytimes and no year-round programs from Tuesday, December 1, 2026 to Monday, December 31, 2026.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17970415",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "fuzzy-needle-fest-2026-12-12",
+    "title": "Fuzzy Needle Fest",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "The Fuzzy Needle",
+      "address": null
+    },
+    "description": "The Fuzzy Record's three-day winter solstice festival features over a dozen bands and musical acts. Day-of-show tickets are $24.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 24,
+      "max": 24
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.instagram.com/p/Dga8tVJlO9n/?img_index=1",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "durham-holiday-parade-2026-12-12",
+    "title": "Durham Holiday Parade",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": "2026-12-12T12:00:00-05:00",
+    "venue": {
+      "name": "Main Street, Downtown Durham",
+      "address": "Main Street, Downtown Durham, Durham NC 27701"
+    },
+    "description": "Cheer on hometown bands, drill teams, schools, and community groups as they make their way down Main Street at the Durham Holiday Parade. The procession will conclude with a guest appearance from Santa.",
+    "category": "festival",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "annual",
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week",
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7047&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx",
+      "https://indyweek.com/calendar/#/details/durham-holiday-parade/20334286/2026-12-12T10",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "holiday-parade-with-the-visitor-info-center-2026-12-12",
+    "title": "Holiday Parade with the Visitor Info Center",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Discover Durham Visitor Info Center",
+      "address": null
+    },
+    "description": "Join Discover Durham in the Visitor Info Center to celebrate the annual Durham Holiday Parade. Santa items will be passed out.",
+    "category": "family",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week",
+      "https://www.discoverdurham.com/events/holiday-parade-with-the-visitor-info-center/",
+      "https://www.discoverdurham.com/events/"
+    ]
+  },
+  {
+    "id": "holiday-markets-at-boxyard-rtp-2026-12-12",
+    "title": "Holiday Markets at Boxyard RTP",
     "start": "2026-12-12T00:00:00-05:00",
     "end": null,
     "venue": {
       "name": "Boxyard RTP",
       "address": null
     },
-    "description": "Boxyard RTP offers festive holiday markets, seasonal specials and holiday cheer.",
+    "description": "Boxyard RTP hosts festive holiday markets and seasonal specials.",
     "category": "market",
     "tags": null,
     "cost": {
@@ -72,6 +181,397 @@
     "edition": null,
     "sources": [
       "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "triangle-gay-men-s-chorus-holiday-concert-2026-12-12",
+    "title": "Triangle Gay Men's Chorus Holiday Concert",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": "The Triangle Gay Men's Chorus performs a second holiday concert in Durham the evening after its Raleigh show. The page does not give a time or venue for the Durham show.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/triangle-gay-mens-chorus-holiday-concert/",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "maker-steam-take-and-make-diy-reuse-art-bird-mask-2026-12-12",
+    "title": "Maker + STEAM Take and Make: DIY Reuse Art Bird Mask",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Main Library",
+      "address": "300 N. Roxboro St"
+    },
+    "description": "This month's Maker + STEAM Take and Make uses recycled and reused materials from The Scrap Exchange to make a reuse art bird mask craft. All you need is some adhesive and your creativity.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17957853",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "oma-s-winter-menu-2026-12-12",
+    "title": "Oma's Winter Menu",
+    "start": "2026-12-12T07:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Oma's Cafe + Wine Bar",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/oma-s-winter-menu/20549696/2026-12-12T07",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "peace-preview-2026-12-12",
+    "title": "Peace Preview",
+    "start": "2026-12-12T08:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Collaboratory",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/peace-preview/20544506/2026-12-12T08",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "eleanor-bailey-community-house-holiday-party-2026-12-12",
+    "title": "Eleanor Bailey - Community House - Holiday Party",
+    "start": "2026-12-12T08:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Community House",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/eleanor-bailey-community-house-holiday-party/20599715/2026-12-12T08",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "30-minute-skyfit-group-fitness-class-2026-12-12",
+    "title": "30 Minute SkyFit : Group Fitness Class",
+    "start": "2026-12-12T08:15:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Sky Zone Durham, NC",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/30-minute-skyfit-group-fitness-class/14801595/2026-12-12T08",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "mature-adult-open-gym-basketball-2026-12-12",
+    "title": "Mature Adult Open Gym Basketball",
+    "start": "2026-12-12T08:30:00-05:00",
+    "end": "2026-12-12T10:30:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7027&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx",
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6959&month=12&year=2026&day=12&calType=0"
+    ]
+  },
+  {
+    "id": "carbs-carburetors-at-leland-little-2026-12-12",
+    "title": "Carbs & Carburetors at Leland Little",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Leland Little Auctions, Collector Car Department",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/carbs-carburetors-at-leland-little/20634827/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "jingle-bell-leap-hybrid-2026-12-12",
+    "title": "Jingle Bell LEAP Hybrid",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Mile 0, American Tobacco Trail (Miracle League of the Triangle Field)",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/jingle-bell-leap/20300607/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "little-leapers-playtime-2026-12-12",
+    "title": "Little Leapers Playtime",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Skyzone Adventure Park, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/little-leapers-playtime/19903436/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "dfm-winter-market-2026-12-12",
+    "title": "DFM Winter Market",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Durham Central Park",
+      "address": null
+    },
+    "description": null,
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/dfm-winter-market/20545254/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "eno-river-farmers-market-2026-12-12",
+    "title": "Eno River Farmers' Market",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Eno River Farmers' Market",
+      "address": null
+    },
+    "description": null,
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/eno-river-farmers-market/20507848/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "santa-express-at-new-hope-valley-railway-2026-12-12",
+    "title": "Santa Express at New Hope Valley Railway",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "New Hope Valley Railway",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/santa-express-at-new-hope-valley-railway/19403918/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "60-minute-skyfit-group-fitness-class-2026-12-12",
+    "title": "60 Minute SkyFit : Group Fitness Class",
+    "start": "2026-12-12T09:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Sky Zone Durham, NC",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/60-minute-skyfit-group-fitness-class/14801594/2026-12-12T09",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "stonework-of-duke-gardens-2026-12-12",
+    "title": "Stonework of Duke Gardens",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Sarah P. Duke Gardens",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/stonework-of-duke-gardens/20523289/2026-12-12T10",
+      "https://indyweek.com/calendar/"
     ]
   },
   {
@@ -100,15 +600,67 @@
     ]
   },
   {
+    "id": "annual-holiday-market-and-santa-pictures-at-new-hill-community-center-2026-12-12",
+    "title": "Annual Holiday Market and Santa Pictures at New Hill Community Center",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "New Hill Community Center",
+      "address": null
+    },
+    "description": null,
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "annual",
+    "edition": null,
+    "sources": [
+      "https://indyweek.com/calendar/#/details/annual-holiday-market-and-santa-pictures-at-new-hill-community-center/20599601/2026-12-12T10",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "north-durham-chess-club-2026-12-12",
+    "title": "North Durham Chess Club",
+    "start": "2026-12-12T13:30:00-05:00",
+    "end": "2026-12-12T17:30:00-05:00",
+    "venue": {
+      "name": "North Regional Library - North Meeting Room",
+      "address": "221 Milton Rd"
+    },
+    "description": "The North Durham Library Chess Club meets on the second Saturday of every month from 1:30-5:30 pm. All are welcome to attend regardless of age or skill.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "monthly",
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/15886081",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
     "id": "the-nutcracker-with-the-tchaikovsky-virtuosi-orchestra-2026-12-12",
     "title": "The Nutcracker with the Tchaikovsky Virtuosi Orchestra",
     "start": "2026-12-12T14:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Dance performance at the Carolina Theatre in Fletcher Hall. Shows are listed at 2:00pm and 7:00pm.",
+    "description": "Dance event listed at Fletcher Hall. Showtimes are 2:00pm and 7:00pm.",
     "category": "other",
     "tags": null,
     "cost": {
@@ -126,6 +678,136 @@
     ]
   },
   {
+    "id": "durham-board-of-elections-nc-voter-photo-id-event-2026-12-12",
+    "title": "Durham Board of Elections NC Voter Photo ID Event",
+    "start": "2026-12-12T14:00:00-05:00",
+    "end": "2026-12-12T17:00:00-05:00",
+    "venue": {
+      "name": "Main Library - MakerLab",
+      "address": "300 N. Roxboro St"
+    },
+    "description": "Stop by the Makerlab on the first floor of the Main Library to learn more about the photo ID requirements for voting in North Carolina. Ask questions and register to vote.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/16040137",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "letters-to-loved-ones-2026-12-12",
+    "title": "Letters to Loved Ones",
+    "start": "2026-12-12T15:00:00-05:00",
+    "end": "2026-12-12T16:00:00-05:00",
+    "venue": {
+      "name": "East Regional Library - East Meeting Room",
+      "address": "211 Lick Creek Lane"
+    },
+    "description": "Visitors can stop by the library and write handwritten letters to loved ones. The program is an opportunity to show appreciation for a close friend.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17462841",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "seed-packing-party-2026-12-12",
+    "title": "Seed Packing Party!",
+    "start": "2026-12-12T15:00:00-05:00",
+    "end": "2026-12-12T17:00:00-05:00",
+    "venue": {
+      "name": "North Regional Library - Adult Programming Space",
+      "address": "221 Milton Rd"
+    },
+    "description": "Come pack seeds for the Digging Durham Seed Library and connect with other gardeners in the community. Attendees can bring some seeds home.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17983807",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "this-week-in-the-lab-ozobots-2026-12-12",
+    "title": "This Week In the Lab: Ozobots",
+    "start": "2026-12-12T15:00:00-05:00",
+    "end": "2026-12-12T17:00:00-05:00",
+    "venue": {
+      "name": "Main Library",
+      "address": "300 N. Roxboro St"
+    },
+    "description": "The Maker + STEAM Team hosts open hours in the Innovation Lab to explore robotics through color. Participants code color-sensing Ozobots by drawing directly onto the page.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17189153",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "bell-durham-concert-a-cold-winter-s-night-2026-12-12",
+    "title": "Bell Durham Concert - A Cold Winter's Night",
+    "start": "2026-12-12T16:00:00-05:00",
+    "end": "2026-12-12T17:00:00-05:00",
+    "venue": {
+      "name": "Main Library - Main Auditorium",
+      "address": "300 N. Roxboro St"
+    },
+    "description": "Bell Durham is Durham's first community handbell ensemble. The ensemble uses six octaves of handbells, handchimes, and other instruments to play advanced music from around the world.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17030438",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
     "id": "durham-craft-market-holiday-market-2026-12-13",
     "title": "Durham Craft Market Holiday Market",
     "start": "2026-12-13T00:00:00-05:00",
@@ -134,7 +816,7 @@
       "name": "Unknown venue",
       "address": null
     },
-    "description": "The Durham Craft Market holds its biggest market of the year. The annual Holiday Market brings together local makers.",
+    "description": "Join the Durham Craft Market for its biggest market of the year. The annual Holiday Market brings together local makers.",
     "category": "market",
     "tags": null,
     "cost": {
@@ -151,16 +833,16 @@
     ]
   },
   {
-    "id": "doc-the-halls-2026-12-13",
-    "title": "Doc the Halls",
+    "id": "cookies-crafts-with-santa-2026-12-13",
+    "title": "Cookies & Crafts with Santa",
     "start": "2026-12-13T00:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fullsteam",
+      "name": "Unknown venue",
       "address": null
     },
-    "description": "Fullsteam hosts its inaugural \"Doc the Halls\" film festival on one December day. The festival has two documentaries and two filmmaker conversations.",
-    "category": "film",
+    "description": null,
+    "category": null,
     "tags": null,
     "cost": {
       "free": null,
@@ -172,7 +854,925 @@
     "recurrence": null,
     "edition": null,
     "sources": [
-      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+      "https://www.discoverdurham.com/events/cookies-crafts-with-santa/",
+      "https://www.discoverdurham.com/events/"
+    ]
+  },
+  {
+    "id": "fuzzy-needle-fest-2026-12-13",
+    "title": "Fuzzy Needle Fest",
+    "start": "2026-12-13T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "The Fuzzy Needle",
+      "address": null
+    },
+    "description": "The Fuzzy Record's three-day winter solstice festival features over a dozen bands and musical acts. Day-of-show tickets are $24.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 24,
+      "max": 24
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.instagram.com/p/Dga8tVJlO9n/?img_index=1",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "doc-the-halls-2026-12-13",
+    "title": "Doc the Halls",
+    "start": "2026-12-13T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fullsteam",
+      "address": null
+    },
+    "description": "Fullsteam hosts its inaugural \"Doc the Halls\" film festival. The day features two documentaries and two filmmaker conversations.",
+    "category": "film",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "one_off",
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week",
+      "https://indyweek.com/calendar/#/details/doc-the-halls-film-festival/20600351/2026-12-13T16",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "children-s-team-winter-program-break-2026-12-14",
+    "title": "Children's Team Winter Program Break",
+    "start": "2026-12-14T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Southwest Regional Library - Children's Area",
+      "address": "3605 Shannon Rd"
+    },
+    "description": "The Southwest Children's Team will be on a program break from 12/14-1/3. Programs resume Monday, January 4th.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17744954",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "north-regional-children-s-programming-break-december-1-31st-2026-12-14",
+    "title": "North Regional Children's Programming Break (December 1- 31st)",
+    "start": "2026-12-14T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "North Regional Library",
+      "address": "221 Milton Rd"
+    },
+    "description": "As the North Children's Staff prepare for 2027, there will be limited storytimes and no year-round programs from Tuesday, December 1, 2026 to Monday, December 31, 2026.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17970416",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "mature-adult-fitness-2026-12-14",
+    "title": "Mature Adult Fitness",
+    "start": "2026-12-14T09:00:00-05:00",
+    "end": "2026-12-14T10:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "This group exercise program is designed to improve your overall health and fitness. All classes are taught to music.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6890&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "morning-flex-with-music-2026-12-14",
+    "title": "Morning Flex with Music",
+    "start": "2026-12-14T09:00:00-05:00",
+    "end": "2026-12-14T09:30:00-05:00",
+    "venue": {
+      "name": "I. R. Holmes, Sr. Recreation Center at Campus Hills",
+      "address": "2000 S Alston Avenue, Durham NC 27707"
+    },
+    "description": "This class is designed to enhance flexibility, improve range of motion, and promote overall well-being. This class is suitable for all fitness levels.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6992&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "morning-knitting-and-other-handiwork-2026-12-14",
+    "title": "Morning Knitting and Other Handiwork",
+    "start": "2026-12-14T09:30:00-05:00",
+    "end": "2026-12-14T11:30:00-05:00",
+    "venue": {
+      "name": "North Regional Library - North Meeting Room",
+      "address": "221 Milton Rd"
+    },
+    "description": "Knitters, crocheters, and others who do handiwork are invited to bring a project and questions. Beginners can get tips from an experienced knitter or crocheter.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/15792193",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "get-fit-with-style-2026-12-14",
+    "title": "Get Fit with Style",
+    "start": "2026-12-14T09:30:00-05:00",
+    "end": "2026-12-14T10:30:00-05:00",
+    "venue": {
+      "name": "I. R. Holmes, Sr. Recreation Center at Campus Hills",
+      "address": "2000 S Alston Avenue, Durham NC 27707"
+    },
+    "description": "This class features a combination of dance, friendly competitions, and collaborative activities for mature adults. This is a drop-in exercise program and fees listed are per class.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7009&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "public-hearings-2026-12-14",
+    "title": "Public Hearings",
+    "start": "2026-12-14T10:00:00-05:00",
+    "end": "2026-12-14T12:00:00-05:00",
+    "venue": {
+      "name": "Southwest Regional Library - Southwest Meeting Room",
+      "address": "3605 Shannon Rd"
+    },
+    "description": "From 10am to 11am the hearing covers UNC Hospitals Cary Campus MOB to acquire one linear accelerator. From 11am to 12pm it covers Duke University Hospital at RTP to relocate acute care beds.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17863192",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "senior-open-recreation-2026-12-14",
+    "title": "Senior Open Recreation",
+    "start": "2026-12-14T10:00:00-05:00",
+    "end": "2026-12-14T14:00:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "The Senior Open Recreation Program at WD Hill Recreation Center offers a space for mature adults to stay active, social, and connected. Participants can enjoy light fitness, games, arts and crafts, and group social time.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6932&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "baby-bookworms-lapsit-storytime-2026-12-14",
+    "title": "Baby Bookworms (Lapsit Storytime)",
+    "start": "2026-12-14T10:00:00-05:00",
+    "end": "2026-12-14T10:30:00-05:00",
+    "venue": {
+      "name": "East Regional Library - Children's Programming Room",
+      "address": "211 Lick Creek Lane"
+    },
+    "description": "Caregivers and their infants can enjoy a lapsit-style storytime with fingerplays, stories, and songs focused on early literacy. It is a chance to meet other caregivers of little ones in the area.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17562271",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "mature-adult-pickleball-2026-12-14",
+    "title": "Mature Adult Pickleball",
+    "start": "2026-12-14T10:00:00-05:00",
+    "end": "2026-12-14T12:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "Pickleball is a paddle sport which combines elements of badminton, tennis and table tennis. This open recreation sport is played in a climate controlled indoor setting.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6915&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "abc-storytime-with-ms-donielle-2026-12-14",
+    "title": "ABC Storytime with Ms. Donielle",
+    "start": "2026-12-14T10:30:00-05:00",
+    "end": "2026-12-14T11:00:00-05:00",
+    "venue": {
+      "name": "South Regional Library - South Meeting Room",
+      "address": "4505 S. Alston Ave"
+    },
+    "description": "Ms. Donielle's storytime helps children learn their ABCs. Each session practices sounding out a letter along with words that begin with that letter.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/12347205",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "story-sprouts-toddler-preschool-storytime-2026-12-14",
+    "title": "Story Sprouts (Toddler/Preschool Storytime)",
+    "start": "2026-12-14T11:00:00-05:00",
+    "end": "2026-12-14T11:30:00-05:00",
+    "venue": {
+      "name": "East Regional Library - Children's Programming Room",
+      "address": "211 Lick Creek Lane"
+    },
+    "description": "A storytime filled with rhymes, stories, and songs focused on early literacy for toddlers and preschool age. It lasts 25-30 minutes.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17562313",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "puzzling-at-your-own-pace-2026-12-14",
+    "title": "Puzzling at Your Own Pace",
+    "start": "2026-12-14T13:00:00-05:00",
+    "end": "2026-12-14T14:00:00-05:00",
+    "venue": {
+      "name": "Holton Career & Resource Center",
+      "address": "401 N Driver Street, Durham NC 27703"
+    },
+    "description": "Participants can work on a variety of jigsaw puzzles at their own speed. The program is designed for those who want to unwind and stay mentally engaged.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7037&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "make-it-monday-2026-12-14",
+    "title": "Make It Monday",
+    "start": "2026-12-14T15:30:00-05:00",
+    "end": "2026-12-14T17:00:00-05:00",
+    "venue": {
+      "name": "North Regional Library - North Meeting Room",
+      "address": "221 Milton Rd"
+    },
+    "description": "Make It Monday is a hands-on STEAM program for teens. Teens can build, make artistic creations, and try science experiments.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/16863803",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "tabletop-troupe-board-games-card-games-2026-12-14",
+    "title": "Tabletop Troupe - Board Games & Card Games",
+    "start": "2026-12-14T16:00:00-05:00",
+    "end": "2026-12-14T17:30:00-05:00",
+    "venue": {
+      "name": "South Regional Library - Children's Programming Room",
+      "address": "4505 S. Alston Ave"
+    },
+    "description": "This program is intended for tweens and teens aged 9-18 and meets each Monday. Participants join casual gaming sessions with other card and board game fans.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "weekly",
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17937965",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "diy-holiday-ornaments-bragtown-part-1-2026-12-14",
+    "title": "DIY Holiday Ornaments @ Bragtown: Part 1",
+    "start": "2026-12-14T16:30:00-05:00",
+    "end": "2026-12-14T17:30:00-05:00",
+    "venue": {
+      "name": "Bragtown Branch Library",
+      "address": "3200 Dearborn Dr"
+    },
+    "description": "This is the first of a two-part air-dry clay ornament workshop at Bragtown. On December 14, participants create personalized ornaments using clay, cookie cutters and decorative textures.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/18132822",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "make-your-own-snowglobe-2026-12-14",
+    "title": "Make Your Own Snowglobe",
+    "start": "2026-12-14T16:30:00-05:00",
+    "end": "2026-12-14T17:30:00-05:00",
+    "venue": {
+      "name": "Stanford L. Warren Branch Library - SLW Meeting Room",
+      "address": "1201 Fayetteville St"
+    },
+    "description": "Families design and decorate their own snow globe using simple craft supplies. The hands-on program encourages creativity and fine motor skills.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17993626",
+      "https://durhamcountylibrary.org/events/"
+    ]
+  },
+  {
+    "id": "square-dance-2026-12-15",
+    "title": "Square Dance",
+    "start": "2026-12-15T10:00:00-05:00",
+    "end": "2026-12-15T12:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "This program offers basic square dancing and line dancing for mature adults. Bringing a partner is helpful, but not necessary.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6858&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "dsg-mature-adult-shuffleboard-2026-12-15",
+    "title": "DSG Mature Adult Shuffleboard",
+    "start": "2026-12-15T10:00:00-05:00",
+    "end": "2026-12-15T12:00:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "Join us for a game of shuffleboard with friendly competition and light physical activity. The program is open to experienced players and those new to the game.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6976&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "mature-adult-open-gym-basketball-2026-12-15",
+    "title": "Mature Adult Open Gym - Basketball",
+    "start": "2026-12-15T17:30:00-05:00",
+    "end": "2026-12-15T20:30:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6866&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "a-christmas-carol-2026-12-16",
+    "title": "A Christmas Carol",
+    "start": "2026-12-16T00:00:00-05:00",
+    "end": "2026-12-20T00:00:00-05:00",
+    "venue": {
+      "name": "DPAC",
+      "address": null
+    },
+    "description": "A musical-comedy interpretation of A Christmas Carol that has been an NC holiday tradition for over 50 years. It plays at DPAC between the 16th and 20th, and tickets start at $35.",
+    "category": "theater",
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 35,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": {
+      "status": "unknown",
+      "url": "https://www.dpacnc.com/events/detail/a-christmas-carol-2026",
+      "onsale_date": null,
+      "checked_at": "2026-12-12T13:41:23-05:00"
+    },
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dpacnc.com/events",
+      "https://www.dpacnc.com/events/detail/a-christmas-carol-2026",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
+    "id": "mature-adult-fitness-2026-12-16",
+    "title": "Mature Adult Fitness",
+    "start": "2026-12-16T09:00:00-05:00",
+    "end": "2026-12-16T10:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "This group exercise program is designed to improve your overall health and fitness. All classes are taught to music.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6891&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "morning-flex-with-music-2026-12-16",
+    "title": "Morning Flex with Music",
+    "start": "2026-12-16T09:00:00-05:00",
+    "end": "2026-12-16T09:30:00-05:00",
+    "venue": {
+      "name": "I. R. Holmes, Sr. Recreation Center at Campus Hills",
+      "address": "2000 S Alston Avenue, Durham NC 27707"
+    },
+    "description": "This class is designed to enhance flexibility, improve range of motion, and promote overall well-being. This class is suitable for all fitness levels.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6993&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "get-fit-with-style-2026-12-16",
+    "title": "Get Fit with Style",
+    "start": "2026-12-16T09:30:00-05:00",
+    "end": "2026-12-16T10:30:00-05:00",
+    "venue": {
+      "name": "I. R. Holmes, Sr. Recreation Center at Campus Hills",
+      "address": "2000 S Alston Avenue, Durham NC 27707"
+    },
+    "description": "This class features a combination of dance, friendly competitions, and collaborative activities for mature adults. This is a drop-in exercise program and fees listed are per class.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7010&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "senior-open-recreation-2026-12-16",
+    "title": "Senior Open Recreation",
+    "start": "2026-12-16T10:00:00-05:00",
+    "end": "2026-12-16T14:00:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "The Senior Open Recreation Program at WD Hill Recreation Center offers a space for mature adults to stay active, social, and connected. Participants can enjoy light fitness, games, arts and crafts, and group social time.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6933&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "mature-adult-pickleball-2026-12-16",
+    "title": "Mature Adult Pickleball",
+    "start": "2026-12-16T10:00:00-05:00",
+    "end": "2026-12-16T12:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "Pickleball is a paddle sport which combines elements of badminton, tennis and table tennis. This open recreation sport is played in a climate controlled indoor setting.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6916&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "chair-exercise-2026-12-17",
+    "title": "Chair Exercise",
+    "start": "2026-12-17T09:00:00-05:00",
+    "end": "2026-12-17T10:00:00-05:00",
+    "venue": {
+      "name": "I. R. Holmes, Sr. Recreation Center at Campus Hills",
+      "address": "2000 S Alston Avenue, Durham NC 27707"
+    },
+    "description": "Stay active and improve your strength, flexibility, and balance with this low-impact Chair Exercise class. It is described as suitable for seniors or anyone with limited mobility.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6942&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "dsg-mature-adult-shuffleboard-2026-12-17",
+    "title": "DSG Mature Adult Shuffleboard",
+    "start": "2026-12-17T10:00:00-05:00",
+    "end": "2026-12-17T12:00:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "Join us for a game of shuffleboard with friendly competition and light physical activity. The program is open to experienced players and those new to the game.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6977&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "mature-adult-open-gym-basketball-2026-12-17",
+    "title": "Mature Adult Open Gym Basketball",
+    "start": "2026-12-17T17:30:00-05:00",
+    "end": "2026-12-17T19:30:00-05:00",
+    "venue": {
+      "name": "Holton Career & Resource Center",
+      "address": "401 N Driver Street, Durham NC 27703"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility Attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6951&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "supper-club-cinema-2026-12-18",
+    "title": "Supper Club Cinema",
+    "start": "2026-12-18T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/supper-club-cinema/",
+      "https://www.discoverdurham.com/events/"
+    ]
+  },
+  {
+    "id": "mature-adult-fitness-2026-12-18",
+    "title": "Mature Adult Fitness",
+    "start": "2026-12-18T09:00:00-05:00",
+    "end": "2026-12-18T10:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "This group exercise program is designed to improve your overall health and fitness. All classes are taught to music.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6892&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "dsg-mature-adult-table-tennis-2026-12-18",
+    "title": "DSG Mature Adult Table Tennis",
+    "start": "2026-12-18T10:00:00-05:00",
+    "end": "2026-12-18T12:00:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "Participants of all skill levels, from beginners to experienced players, are welcome to join. The program focuses on improving hand-eye coordination, balance, agility, and overall fitness.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7019&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "mature-adult-pickleball-2026-12-18",
+    "title": "Mature Adult Pickleball",
+    "start": "2026-12-18T10:00:00-05:00",
+    "end": "2026-12-18T12:00:00-05:00",
+    "venue": {
+      "name": "Edison Johnson Recreation Center",
+      "address": "500 W Murray Avenue, Durham NC 27704"
+    },
+    "description": "Pickleball is a paddle sport which combines elements of badminton, tennis and table tennis. This open recreation sport is played in a climate controlled indoor setting.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6917&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
     ]
   },
   {
@@ -181,10 +1781,10 @@
     "start": "2026-12-18T19:30:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Music event at the Carolina Theatre in Fletcher Hall. The show starts at 7:30pm.",
+    "description": "Music event listed at Fletcher Hall. Showtime is 7:30pm.",
     "category": "music",
     "tags": null,
     "cost": {
@@ -208,9 +1808,9 @@
     "end": "2026-12-19T12:00:00-05:00",
     "venue": {
       "name": "Durham Central Park",
-      "address": "501 Foster Street, Durham, NC"
+      "address": "501 Foster Street, Durham, NC, United States"
     },
-    "description": "The Durham Farmers' Market is open every Saturday morning from 9am-Noon during the winter for local produce, flowers, crafts and more. Every item sold was produced by the people selling it and comes from no more than 70 miles away.",
+    "description": "The Durham Farmers' Market is open every Saturday morning from 9am-Noon during the winter for local produce, flowers, crafts and more. The main season and the Wednesday Market will re-open from 3-6pm in the spring of 2027.",
     "category": "market",
     "tags": null,
     "cost": {
@@ -229,15 +1829,42 @@
     ]
   },
   {
+    "id": "mature-adult-open-gym-basketball-2026-12-19",
+    "title": "Mature Adult Open Gym Basketball",
+    "start": "2026-12-19T08:30:00-05:00",
+    "end": "2026-12-19T10:30:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7028&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx",
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6960&month=12&year=2026&day=12&calType=0"
+    ]
+  },
+  {
     "id": "the-ben-rector-christmas-tour-2026-12-19",
     "title": "The Ben Rector Christmas Tour",
     "start": "2026-12-19T15:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Music event at the Carolina Theatre in Fletcher Hall. Shows are listed at 3:00pm and 7:30pm.",
+    "description": "Music event listed at Fletcher Hall. Showtimes are 3:00pm and 7:30pm.",
     "category": "music",
     "tags": null,
     "cost": {
@@ -255,15 +1882,41 @@
     ]
   },
   {
-    "id": "the-nutcracker-with-a-live-orchestra-2026-12-23",
-    "title": "The Nutcracker with a Live Orchestra",
-    "start": "2026-12-23T19:00:00-05:00",
+    "id": "mature-adult-open-gym-basketball-2026-12-22",
+    "title": "Mature Adult Open Gym - Basketball",
+    "start": "2026-12-22T17:30:00-05:00",
+    "end": "2026-12-22T20:30:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=6867&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "the-nutcracker-2026-12-23",
+    "title": "The Nutcracker",
+    "start": "2026-12-23T00:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Dance performance at the Carolina Theatre in Fletcher Hall. The show starts at 7:00pm.",
+    "description": "Dance event listed at Fletcher Hall. Showtime is 7:00pm.",
     "category": "other",
     "tags": null,
     "cost": {
@@ -277,7 +1930,9 @@
     "edition": null,
     "sources": [
       "https://carolinatheatre.org/the-nutcracker-6/",
-      "https://carolinatheatre.org/events/"
+      "https://carolinatheatre.org/events/",
+      "https://www.discoverdurham.com/events/the-nutcracker/",
+      "https://www.discoverdurham.com/events/"
     ]
   },
   {
@@ -287,7 +1942,7 @@
     "end": null,
     "venue": {
       "name": "Durham Central Park",
-      "address": "501 Foster Street, Durham, NC"
+      "address": "501 Foster Street, Durham, NC, United States"
     },
     "description": "The Durham Farmers' Market is a community of farmers, growers and crafters. Every item at the market was produced by the people selling it.",
     "category": "market",
@@ -307,6 +1962,58 @@
     ]
   },
   {
+    "id": "mature-adult-open-gym-basketball-2026-12-26",
+    "title": "Mature Adult Open Gym - Basketball",
+    "start": "2026-12-26T08:30:00-05:00",
+    "end": "2026-12-26T10:30:00-05:00",
+    "venue": {
+      "name": "W.D. Hill Recreation Center",
+      "address": "1308 Fayetteville Street, Durham NC 27701"
+    },
+    "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.dprplaymore.org/Calendar.aspx?EID=7029&month=12&year=2026&day=12&calType=0",
+      "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "the-hip-hop-nutcracker-2026-12-27",
+    "title": "The Hip Hop Nutcracker",
+    "start": "2026-12-27T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/the-hip-hop-nutcracker/",
+      "https://www.discoverdurham.com/events/"
+    ]
+  },
+  {
     "id": "durham-s-best-new-year-s-eve-party-2026-12-31",
     "title": "Durham\u2019s Best New Year\u2019s Eve Party!",
     "start": "2026-12-31T00:00:00-05:00",
@@ -315,7 +2022,7 @@
       "name": "Unknown venue",
       "address": null
     },
-    "description": "New Year's Eve party listed under Dance at the Carolina Theatre. The page does not give a start time.",
+    "description": "Dance event listed on the Carolina Theatre calendar. No time is given on the page.",
     "category": "other",
     "tags": null,
     "cost": {
@@ -339,7 +2046,7 @@
     "end": null,
     "venue": {
       "name": "Durham Central Park",
-      "address": "501 Foster Street, Durham, NC"
+      "address": "501 Foster Street, Durham, NC, United States"
     },
     "description": "The Durham Farmers' Market is a community of farmers, growers and crafters. Every item at the market was produced by the people selling it.",
     "category": "market",
@@ -364,10 +2071,10 @@
     "start": "2027-01-21T19:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Comedy show at the Carolina Theatre in Fletcher Hall. The show starts at 7:00pm.",
+    "description": "Comedy event listed at Fletcher Hall. Showtime is 7:00pm.",
     "category": "other",
     "tags": null,
     "cost": {
@@ -390,10 +2097,10 @@
     "start": "2027-01-22T20:00:00-05:00",
     "end": null,
     "venue": {
-      "name": "Fletcher Hall",
+      "name": "Fletcher Hall, Carolina Theatre",
       "address": null
     },
-    "description": "Comedy show at the Carolina Theatre in Fletcher Hall. The show starts at 8:00pm.",
+    "description": "Comedy event listed at Fletcher Hall. Showtime is 8:00pm.",
     "category": "other",
     "tags": null,
     "cost": {

@@ -1,7 +1,7 @@
 """Event sources for stage 1. method: 'crawl' or 'extract'.
 Checked 2026-12-12 with Tavily extract (advanced): all below returned event listings.
 Left out: Triangle on the Cheap (fetch fails), Patch (venues only, no titles),
-AllEvents (dates stripped), DPAC crawl (empty; extract of /events works)."""
+AllEvents (dates stripped), Duke calendar (JS-rendered, empty grid), DPAC crawl (empty; extract of /events works)."""
 
 SOURCES = [
     {"name": "Carolina Theatre", "url": "https://carolinatheatre.org/events/", "method": "extract"},
@@ -14,5 +14,4 @@ SOURCES = [
     {"name": "Durham County Library", "url": "https://durhamcountylibrary.org/events/", "method": "extract"},
     {"name": "Durham Parks and Recreation", "url": "https://www.dprplaymore.org/calendar.aspx", "method": "extract"},
     {"name": "Indy Week", "url": "https://indyweek.com/calendar/", "method": "extract"},
-    {"name": "Duke University calendar", "url": "https://calendar.duke.edu/", "method": "extract"},
 ]
