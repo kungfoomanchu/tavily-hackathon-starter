@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-12T13:00:00-05:00",
+  "weekend_start": "2026-12-11",
+  "weekend_end": "2026-12-13",
+  "events": [
+    {
+      "id": "german-holiday-market-2026-12-12",
+      "title": "German holiday market",
+      "start": "2026-12-12T11:00:00-05:00",
+      "end": "2026-12-12T19:00:00-05:00",
+      "venue": {
+        "name": "Durham Central Park",
+        "address": "501 Foster St, Durham, NC"
+      },
+      "description": "Outdoor Christmas market with food stalls, mulled wine and crafts vendors. Live brass band in the afternoon.",
+      "category": "market",
+      "tags": [
+        "outdoor",
+        "free",
+        "all-ages"
+      ],
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": "show_up",
+      "tickets": {
+        "status": "not_needed",
+        "url": null,
+        "onsale_date": null,
+        "checked_at": "2026-12-12T13:00:00-05:00"
+      },
+      "recurrence": "annual",
+      "edition": 8,
+      "sources": [
+        "https://example.org/dcp-calendar",
+        "https://example.org/discover-durham/market"
+      ],
+      "score": {
+        "total": 77,
+        "rarity": 24,
+        "coverage": 20,
+        "track_record": 17,
+        "scale": 12,
+        "other_cities": 0,
+        "venue": 4
+      },
+      "reason": "Eighth year, listed by two outlets, with dozens of vendors and a live band.",
+      "evidence": [
+        {
+          "claim": "eighth annual market",
+          "url": "https://example.org/dcp-calendar"
+        },
+        {
+          "claim": "listed by tourism board",
+          "url": "https://example.org/discover-durham/market"
+        }
+      ]
+    },
+    {
+      "id": "holiday-lights-parade-2026-12-12",
+      "title": "Downtown holiday parade",
+      "start": "2026-12-12T18:00:00-05:00",
+      "end": "2026-12-12T20:00:00-05:00",
+      "venue": {
+        "name": "Downtown Durham",
+        "address": "Main St, Durham, NC"
+      },
+      "description": "Evening parade with floats and marching bands. Main Street closed to traffic.",
+      "category": "festival",
+      "tags": [
+        "outdoor",
+        "free",
+        "all-ages"
+      ],
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": "show_up",
+      "tickets": {
+        "status": "not_needed",
+        "url": null,
+        "onsale_date": null,
+        "checked_at": "2026-12-12T13:00:00-05:00"
+      },
+      "recurrence": "annual",
+      "edition": null,
+      "sources": [
+        "https://example.org/durham-parks/parade",
+        "https://example.org/indy/parade",
+        "https://example.org/totc/parade"
+      ],
+      "score": {
+        "total": 73,
+        "rarity": 22,
+        "coverage": 22,
+        "track_record": 12,
+        "scale": 14,
+        "other_cities": 0,
+        "venue": 3
+      },
+      "reason": "Main Street closes for floats and bands; three local outlets list it.",
+      "evidence": [
+        {
+          "claim": "Main Street closed to traffic",
+          "url": "https://example.org/durham-parks/parade"
+        },
+        {
+          "claim": "Indy Week pick",
+          "url": "https://example.org/indy/parade"
+        }
+      ]
+    },
+    {
+      "id": "nutcracker-dpac-2026-12-13",
+      "title": "The Nutcracker",
+      "start": "2026-12-13T14:00:00-05:00",
+      "end": "2026-12-13T16:30:00-05:00",
+      "venue": {
+        "name": "Durham Performing Arts Center",
+        "address": "123 Vivian St, Durham, NC"
+      },
+      "description": "Touring ballet production with full orchestra.",
+      "category": "theater",
+      "tags": [
+        "indoor",
+        "ticketed"
+      ],
+      "cost": {
+        "free": false,
+        "min": 45,
+        "max": 140
+      },
+      "commitment": "plan_ahead",
+      "tickets": {
+        "status": "limited",
+        "url": "https://example.org/dpac/nutcracker",
+        "onsale_date": null,
+        "checked_at": "2026-12-12T13:00:00-05:00"
+      },
+      "recurrence": "seasonal",
+      "edition": null,
+      "sources": [
+        "https://example.org/dpac/nutcracker"
+      ],
+      "score": {
+        "total": 59,
+        "rarity": 18,
+        "coverage": 8,
+        "track_record": 10,
+        "scale": 12,
+        "other_cities": 6,
+        "venue": 5
+      },
+      "reason": "Touring ballet with full orchestra at DPAC; tickets are running low.",
+      "evidence": [
+        {
+          "claim": "few tickets left",
+          "url": "https://example.org/dpac/nutcracker"
+        }
+      ]
+    },
+    {
+      "id": "silent-film-organ-night-2026-12-11",
+      "title": "Silent film with live organ",
+      "start": "2026-12-11T19:30:00-05:00",
+      "end": "2026-12-11T21:30:00-05:00",
+      "venue": {
+        "name": "Carolina Theatre",
+        "address": "309 W Morgan St, Durham, NC"
+      },
+      "description": "A classic silent comedy screened with live organ accompaniment.",
+      "category": "film",
+      "tags": [
+        "indoor",
+        "ticketed"
+      ],
+      "cost": {
+        "free": false,
+        "min": 12,
+        "max": 12
+      },
+      "commitment": "reserve",
+      "tickets": {
+        "status": "available",
+        "url": "https://example.org/carolina/silent",
+        "onsale_date": null,
+        "checked_at": "2026-12-12T13:00:00-05:00"
+      },
+      "recurrence": "one_off",
+      "edition": null,
+      "sources": [
+        "https://example.org/carolina/silent"
+      ],
+      "score": {
+        "total": 32,
+        "rarity": 20,
+        "coverage": 4,
+        "track_record": 0,
+        "scale": 4,
+        "other_cities": 0,
+        "venue": 4
+      },
+      "reason": "One-night silent film screening with live organ at the Carolina Theatre.",
+      "evidence": [
+        {
+          "claim": "one-night screening with live organ",
+          "url": "https://example.org/carolina/silent"
+        }
+      ]
+    },
+    {
+      "id": "library-storytime-2026-12-12",
+      "title": "Saturday storytime",
+      "start": "2026-12-12T10:30:00-05:00",
+      "end": "2026-12-12T11:15:00-05:00",
+      "venue": {
+        "name": "Durham County Main Library",
+        "address": "300 N Roxboro St, Durham, NC"
+      },
+      "description": "Weekly picture-book storytime for ages 2 to 5.",
+      "category": "family",
+      "tags": [
+        "indoor",
+        "free",
+        "kids"
+      ],
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": "show_up",
+      "tickets": {
+        "status": "not_needed",
+        "url": null,
+        "onsale_date": null,
+        "checked_at": "2026-12-12T13:00:00-05:00"
+      },
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://example.org/library/storytime"
+      ],
+      "score": {
+        "total": 5,
+        "rarity": 1,
+        "coverage": 2,
+        "track_record": 0,
+        "scale": 0,
+        "other_cities": 0,
+        "venue": 2
+      },
+      "reason": "Weekly storytime at the main library.",
+      "evidence": [
+        {
+          "claim": "weekly storytime",
+          "url": "https://example.org/library/storytime"
+        }
+      ]
+    }
+  ]
+}

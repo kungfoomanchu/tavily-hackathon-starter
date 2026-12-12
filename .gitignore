@@ -5,3 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 .tavily/
 .DS_Store
+data/cache/
+web/dist/

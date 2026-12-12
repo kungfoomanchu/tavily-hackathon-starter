@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "Event",
+  "type": "object",
+  "required": ["id", "title", "start", "venue", "sources"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "title": {"type": "string"},
+    "start": {"type": "string", "format": "date-time"},
+    "end": {"type": ["string", "null"], "format": "date-time"},
+    "venue": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "address": {"type": ["string", "null"]}
+      }
+    },
+    "description": {"type": ["string", "null"]},
+    "category": {"enum": ["market", "festival", "music", "theater", "film", "food", "sports", "talk", "family", "outdoors", "other", null]},
+    "tags": {"type": ["array", "null"], "items": {"type": "string"}},
+    "cost": {
+      "type": ["object", "null"],
+      "properties": {
+        "free": {"type": ["boolean", "null"]},
+        "min": {"type": ["number", "null"]},
+        "max": {"type": ["number", "null"]}
+      }
+    },
+    "commitment": {"enum": ["show_up", "reserve", "plan_ahead", null]},
+    "tickets": {
+      "type": ["object", "null"],
+      "properties": {
+        "status": {"enum": ["not_needed", "available", "limited", "sold_out", "unknown"]},
+        "url": {"type": ["string", "null"]},
+        "onsale_date": {"type": ["string", "null"]},
+        "checked_at": {"type": ["string", "null"]}
+      }
+    },
+    "recurrence": {"enum": ["one_off", "annual", "seasonal", "monthly", "weekly", null]},
+    "edition": {"type": ["integer", "null"]},
+    "sources": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "score": {
+      "type": "object",
+      "required": ["total", "rarity", "coverage", "track_record", "scale", "other_cities", "venue"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 0, "maximum": 100},
+        "rarity": {"type": "integer", "minimum": 0, "maximum": 25},
+        "coverage": {"type": "integer", "minimum": 0, "maximum": 25},
+        "track_record": {"type": "integer", "minimum": 0, "maximum": 20},
+        "scale": {"type": "integer", "minimum": 0, "maximum": 15},
+        "other_cities": {"type": "integer", "minimum": 0, "maximum": 10},
+        "venue": {"type": "integer", "minimum": 0, "maximum": 5}
+      }
+    },
+    "reason": {"type": "string"},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim", "url"],
+        "properties": {"claim": {"type": "string"}, "url": {"type": "string"}}
+      }
+    }
+  }
+}

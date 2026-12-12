@@ -1,0 +1,9 @@
+SITE_NAME = "Durham Weekend"
+SITE_URL = "https://durham-weekend.example.com"  # set to deployed URL
+TIMEZONE = "America/New_York"
+EXTRACT_MODEL = "claude-sonnet-5-5"   # high-volume extraction
+SCORE_MODEL = "claude-opus-5-5"       # scoring and reasons
+SHORTLIST_SIZE = 30
+TOP_N = 10
+MIN_SCORE = 40
+PLAN_AHEAD_DAYS = 42

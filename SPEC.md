@@ -37,7 +37,7 @@ How this project meets it:
 - `tavily-python` (use `AsyncTavilyClient`)
 - `anthropic` SDK
 - `jinja2` for static HTML generation
-- Output is a static site in `site/dist/`, deployable to any static host
+- Output is a static site in `web/dist/`, deployable to any static host
 - No client-side rendering. Any JavaScript is limited to the copy button.
 
 Before writing code against `tavily-python` or `anthropic`, check the current SDK docs. Do not rely on remembered signatures.
@@ -76,7 +76,7 @@ fixtures/plan_ahead.json
 data/                         # real pipeline output; gitignored cache lives in data/cache/
 gather/                       # Lane 1
 rank/                         # Lane 2
-site/                         # Lane 3 (templates, generator, dist/)
+web/                          # Lane 3 (templates, generator, dist/)
 agent/                        # Lane 4 (ics, llms.txt, json-ld, mcp)
 run.py                        # runs all stages in order
 ```
@@ -92,7 +92,7 @@ Each stage reads one JSON file and writes the next. Every stage must be runnable
 | 3. Shortlist | 2 | `data/events.json` | `data/shortlist.json` |
 | 4. Enrich | 2 | `data/shortlist.json` | `data/enriched.json` |
 | 5. Rank | 2 | `data/enriched.json` | `data/weekend.json`, `data/plan_ahead.json` |
-| 6. Build site | 3, 4 | `data/weekend.json`, `data/plan_ahead.json` | `site/dist/` |
+| 6. Build site | 3, 4 | `data/weekend.json`, `data/plan_ahead.json` | `web/dist/` |
 
 ### Target weekend
 
@@ -270,7 +270,7 @@ Prompt rules:
 - Every non-zero sub-score has evidence with a URL.
 - Re-running with a warm cache makes zero Tavily calls.
 
-### Lane 3: Human site (`site/`)
+### Lane 3: Human site (`web/`)
 
 Owns the HTML generator and deployment. Develop against `fixtures/weekend.json` and `fixtures/plan_ahead.json`.
 
@@ -300,7 +300,7 @@ Requirements:
 
 **Done when**
 
-- `python -m site.build` writes a complete `site/dist/` from either fixtures or `data/`.
+- `python -m web.build` writes a complete `web/dist/` from either fixtures or `data/`.
 - The deployed home page shows real ranked events.
 
 ### Lane 4: Agent layer, calendar and demo (`agent/`)
@@ -317,7 +317,7 @@ Owns everything machines read, plus integration and the demo. Develop against `f
 
 - `/llms.txt`: plain text. What the site is, coverage area, how ranking works in two lines, `generated_at`, and absolute URLs for `/weekend.json` and `/plan-ahead.json` with a one-line description of the schema.
 - JSON-LD partial: schema.org `Event` with `name`, `startDate`, `endDate`, `location` (`Place` with `name` and `address`), `description`, `url`, and `offers` when ticketed.
-- Write these into `site/dist/` as part of the build.
+- Write these into `web/dist/` as part of the build.
 
 **Integration**
 
