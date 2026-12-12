@@ -1,0 +1,91 @@
+"""Checkpoint smoke test: is the built or deployed site complete and consistent?
+
+    python -m agent.check                          # checks web/dist/
+    python -m agent.check https://your-site.app    # checks the deployed site
+
+Checks every file the spec promises, that each weekend event has a page and an .ics,
+that .ics start times match the JSON, and that llms.txt and pages show the same generated_at.
+Prints one line per problem; exit code 1 if any.
+"""
+import json
+import pathlib
+import re
+import sys
+import urllib.error
+import urllib.request
+
+from agent.common import ROOT, parse_dt
+
+
+class Site:
+    def __init__(self, target: str | None):
+        self.remote = bool(target and target.startswith("http"))
+        self.base = target.rstrip("/") if self.remote else pathlib.Path(target or ROOT / "web" / "dist")
+
+    def get(self, path: str) -> str | None:
+        """Path like '/event/x/'. Returns text, or None if missing."""
+        if self.remote:
+            try:
+                with urllib.request.urlopen(self.base + path, timeout=15) as r:
+                    return r.read().decode("utf-8")
+            except (urllib.error.URLError, TimeoutError):
+                return None
+        p = self.base / path.lstrip("/")
+        if path.endswith("/"):
+            p = p / "index.html"
+        return p.read_text(encoding="utf-8") if p.is_file() else None
+
+
+def ics_start(text: str) -> str | None:
+    m = re.search(r"^DTSTART;TZID=[^:]+:(\d{8}T\d{6})", text, re.M)
+    return m.group(1) if m else None
+
+
+def check(target: str | None) -> list[str]:
+    site, problems = Site(target), []
+
+    def need(path: str) -> str | None:
+        text = site.get(path)
+        if text is None:
+            problems.append(f"missing {path}")
+        return text
+
+    pages = {p: need(p) for p in ("/", "/plan-ahead/", "/llms.txt", "/weekend.ics")}
+    lists = {}
+    for path in ("/weekend.json", "/plan-ahead.json"):
+        if (text := need(path)) is not None:
+            try:
+                lists[path] = json.loads(text)
+            except json.JSONDecodeError as err:
+                problems.append(f"{path} is not valid JSON: {err}")
+
+    weekend = lists.get("/weekend.json", {})
+    gen = weekend.get("generated_at")
+    for path in ("/", "/plan-ahead/", "/llms.txt"):
+        if pages.get(path) is not None and gen and gen not in pages[path]:
+            problems.append(f"{path} does not show generated_at {gen}")
+
+    feed = pages.get("/weekend.ics") or ""
+    for e in weekend.get("events", []):
+        eid = e.get("id", "?")
+        need(f"/event/{eid}/")
+        if (ics := need(f"/event/{eid}.ics")) is not None:
+            want = parse_dt(e["start"]).strftime("%Y%m%dT%H%M%S")
+            if ics_start(ics) != want:
+                problems.append(f"/event/{eid}.ics DTSTART {ics_start(ics)} != JSON start {want}")
+        if feed and f"UID:{eid}@" not in feed:
+            problems.append(f"/weekend.ics lacks {eid}")
+        if pages.get("/") is not None and e.get("title") and e["title"] not in pages["/"]:
+            problems.append(f"home page lacks '{e['title']}'")
+    for e in lists.get("/plan-ahead.json", {}).get("events", []):
+        need(f"/event/{e.get('id')}.ics")
+    return problems
+
+
+if __name__ == "__main__":
+    target = sys.argv[1] if len(sys.argv) > 1 else None
+    problems = check(target)
+    for p in problems:
+        print("FAIL", p)
+    print(f"{len(problems)} problem(s) in {target or 'web/dist/'}")
+    sys.exit(1 if problems else 0)
