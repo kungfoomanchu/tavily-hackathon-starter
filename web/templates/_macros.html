@@ -1,0 +1,29 @@
+{% macro badges(e) %}
+<p class="badges">
+  {% if e.commitment_label %}<span class="badge commit-{{ e.commitment }}">{{ e.commitment_label }}</span>{% endif %}
+  <span class="badge ticket-{{ e.ticket_status }}">{{ e.ticket_label }}{% if e.ticket_checked %} <small>· checked {{ e.ticket_checked }}</small>{% endif %}</span>
+  {% if e.cost_text %}<span class="badge cost">{{ e.cost_text }}</span>{% endif %}
+</p>
+{% endmacro %}
+
+{% macro buttons(e, root) %}
+<p class="buttons">
+  <a class="btn" href="{{ root }}event/{{ e.id }}.ics">Add to calendar</a>
+  {% if e.gcal_url %}<a class="btn" href="{{ e.gcal_url }}" target="_blank" rel="noopener">Google Calendar</a>{% endif %}
+  <button class="btn" type="button" data-copy="agent-{{ e.id }}">Copy for agent</button>
+  {% if e.ticket_url %}<a class="btn primary" href="{{ e.ticket_url }}" target="_blank" rel="noopener">Buy tickets</a>{% endif %}
+</p>
+<pre class="agent-text" id="agent-{{ e.id }}" hidden>{{ e.agent_text }}</pre>
+{% endmacro %}
+
+{% macro card(e, root, rank=None) %}
+<article class="card">
+  {% if rank %}<span class="rank" aria-label="Rank {{ rank }}">{{ rank }}</span>{% endif %}
+  <h2><a href="{{ root }}event/{{ e.id }}/">{{ e.title }}</a></h2>
+  <p class="meta">{{ e.when }} · {{ e.venue.name }}</p>
+  {% if e.reason %}<p class="reason">{{ e.reason }}</p>{% endif %}
+  {% if e.onsale_text %}<p class="meta">On sale {{ e.onsale_text }}</p>{% endif %}
+  {{ badges(e) }}
+  {{ buttons(e, root) }}
+</article>
+{% endmacro %}
