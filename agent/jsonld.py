@@ -9,7 +9,13 @@ or include the ready-made partial agent/templates/jsonld_head.html with `event` 
 """
 import json
 
-from agent.common import event_url
+from agent.common import event_url, is_date_only, parse_dt
+
+
+def schema_date(s: str) -> str:
+    """schema.org accepts a plain Date; use it when the source gave no time."""
+    dt = parse_dt(s)
+    return dt.date().isoformat() if is_date_only(dt) else s
 
 AVAILABILITY = {
     "available": "https://schema.org/InStock",
@@ -27,12 +33,12 @@ def event_jsonld(event: dict) -> dict:
         "@context": "https://schema.org",
         "@type": "Event",
         "name": event["title"],
-        "startDate": event["start"],
+        "startDate": schema_date(event["start"]),
         "location": place,
         "url": event_url(event["id"]),
     }
     if event.get("end"):
-        data["endDate"] = event["end"]
+        data["endDate"] = schema_date(event["end"])
     if desc := event.get("description") or event.get("reason"):
         data["description"] = desc
     cost = event.get("cost") or {}

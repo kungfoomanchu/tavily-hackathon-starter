@@ -2,7 +2,7 @@
 import json
 import logging
 import pathlib
-from datetime import datetime
+from datetime import datetime, timedelta
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
@@ -41,6 +41,16 @@ def parse_dt(s: str | None) -> datetime | None:
     if dt.tzinfo is None:  # schema says offsets are required; assume local if missing
         dt = dt.replace(tzinfo=TZ)
     return dt.astimezone(TZ)
+
+
+def is_date_only(dt: datetime | None) -> bool:
+    """A 00:00:00 start almost always means the source gave a date but no time."""
+    return dt is not None and (dt.hour, dt.minute, dt.second) == (0, 0, 0)
+
+
+def is_multi_day(start: datetime, end: datetime | None) -> bool:
+    """A run of several days (exhibit, light show, theater run) rather than one sitting."""
+    return end is not None and end - start > timedelta(hours=24)
 
 
 def resolve_data_dir(data_dir: str | None) -> pathlib.Path:

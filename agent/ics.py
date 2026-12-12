@@ -6,7 +6,7 @@ Times use TZID=America/New_York with an embedded VTIMEZONE so calendar apps show
 from datetime import datetime, timedelta, timezone
 
 import config
-from agent.common import TZ, event_url, parse_dt, site_domain
+from agent.common import TZ, event_url, is_date_only, is_multi_day, parse_dt, site_domain
 
 VTIMEZONE_NY = [
     "BEGIN:VTIMEZONE",
@@ -66,17 +66,29 @@ def location(event: dict) -> str:
     return ", ".join(p for p in (venue.get("name"), venue.get("address")) if p)
 
 
+def when_lines(start: datetime, end: datetime | None) -> list[str]:
+    """DTSTART/DTEND. Date-only and multi-day events become all-day so calendars show a
+    banner, not a fake 12 AM slot or a weeks-long timed block. DTEND of an all-day event
+    is exclusive, so a run ending on Dec 20 gets DTEND Dec 21."""
+    if is_date_only(start) or is_multi_day(start, end):
+        last = (end or start).date()
+        if end is not None and is_date_only(end) and end.date() > start.date():
+            last = end.date()  # "through Dec 20" written as Dec 20 00:00: keep Dec 20
+        return [f"DTSTART;VALUE=DATE:{start:%Y%m%d}", f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}"]
+    end = end or start + timedelta(hours=2)  # spec: default start + 2h
+    return [f"DTSTART;TZID={config.TIMEZONE}:{local_stamp(start)}", f"DTEND;TZID={config.TIMEZONE}:{local_stamp(end)}"]
+
+
 def vevent(event: dict, dtstamp: datetime) -> list[str]:
     start = parse_dt(event["start"])
-    end = parse_dt(event.get("end")) or start + timedelta(hours=2)  # spec: default start + 2h
+    end = parse_dt(event.get("end"))
     url = event_url(event["id"])
     desc = "\n\n".join(p for p in (event.get("reason"), url) if p)
     lines = [
         "BEGIN:VEVENT",
         f"UID:{event['id']}@{site_domain()}",
         f"DTSTAMP:{utc_stamp(dtstamp)}",
-        f"DTSTART;TZID={config.TIMEZONE}:{local_stamp(start)}",
-        f"DTEND;TZID={config.TIMEZONE}:{local_stamp(end)}",
+        *when_lines(start, end),
         f"SUMMARY:{escape(event['title'])}",
     ]
     if loc := location(event):

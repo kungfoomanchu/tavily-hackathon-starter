@@ -1,11 +1,17 @@
 """/llms.txt: a plain-text front door for AI agents."""
 import config
-from agent.common import LISTS, event_url, parse_dt, site_url
+from agent.common import LISTS, event_url, is_date_only, is_multi_day, parse_dt, site_url
 
 
 def when(event: dict) -> str:
-    dt = parse_dt(event["start"])
-    return dt.strftime("%a %b %-d, %-I:%M %p") if dt else "time unknown"
+    start, end = parse_dt(event["start"]), parse_dt(event.get("end"))
+    if start is None:
+        return "time unknown"
+    if is_multi_day(start, end):
+        return f"runs {start:%a %b %-d} to {end:%a %b %-d}"
+    if is_date_only(start):
+        return f"{start:%a %b %-d} (time not listed)"
+    return start.strftime("%a %b %-d, %-I:%M %p")
 
 
 def line(i: int, e: dict) -> str:

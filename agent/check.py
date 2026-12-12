@@ -7,6 +7,7 @@ Checks every file the spec promises, that each weekend event has a page and an .
 that .ics start times match the JSON, and that llms.txt and pages show the same generated_at.
 Prints one line per problem; exit code 1 if any.
 """
+import html
 import json
 import pathlib
 import re
@@ -27,17 +28,26 @@ class Site:
         if self.remote:
             try:
                 with urllib.request.urlopen(self.base + path, timeout=15) as r:
-                    return r.read().decode("utf-8")
+                    text = r.read().decode("utf-8")
             except (urllib.error.URLError, TimeoutError):
                 return None
-        p = self.base / path.lstrip("/")
+        else:
+            p = self.base / path.lstrip("/")
+            if path.endswith("/"):
+                p = p / "index.html"
+            if not p.is_file():
+                return None
+            text = p.read_text(encoding="utf-8")
+        if path.endswith(".ics"):
+            return re.sub(r"\r?\n[ \t]", "", text)  # unfold RFC 5545 continuation lines
         if path.endswith("/"):
-            p = p / "index.html"
-        return p.read_text(encoding="utf-8") if p.is_file() else None
+            return html.unescape(text)  # so titles with ' or & match the JSON
+        return text
 
 
 def ics_start(text: str) -> str | None:
-    m = re.search(r"^DTSTART;TZID=[^:]+:(\d{8}T\d{6})", text, re.M)
+    """Local start stamp: YYYYMMDDTHHMMSS for timed events, YYYYMMDD for all-day ones."""
+    m = re.search(r"^DTSTART;(?:TZID=[^:]+|VALUE=DATE):(\d{8}(?:T\d{6})?)", text, re.M)
     return m.group(1) if m else None
 
 
@@ -61,9 +71,12 @@ def check(target: str | None) -> list[str]:
 
     weekend = lists.get("/weekend.json", {})
     gen = weekend.get("generated_at")
-    for path in ("/", "/plan-ahead/", "/llms.txt"):
-        if pages.get(path) is not None and gen and gen not in pages[path]:
-            problems.append(f"{path} does not show generated_at {gen}")
+    if gen:
+        dt = parse_dt(gen)  # pages may show ISO or a readable form like "Sat Dec 12, 1:59 PM"
+        shown = (gen, dt.strftime("%a %b %-d, %-I:%M %p"), dt.strftime("%b %-d, %-I:%M %p"))
+        for path in ("/", "/plan-ahead/", "/llms.txt"):
+            if pages.get(path) is not None and not any(s in pages[path] for s in shown):
+                problems.append(f"{path} does not show generated_at {gen}")
 
     feed = pages.get("/weekend.ics") or ""
     for e in weekend.get("events", []):
@@ -71,7 +84,8 @@ def check(target: str | None) -> list[str]:
         need(f"/event/{eid}/")
         if (ics := need(f"/event/{eid}.ics")) is not None:
             want = parse_dt(e["start"]).strftime("%Y%m%dT%H%M%S")
-            if ics_start(ics) != want:
+            got = ics_start(ics) or ""
+            if got != want and not (len(got) == 8 and want.startswith(got)):
                 problems.append(f"/event/{eid}.ics DTSTART {ics_start(ics)} != JSON start {want}")
         if feed and f"UID:{eid}@" not in feed:
             problems.append(f"/weekend.ics lacks {eid}")
