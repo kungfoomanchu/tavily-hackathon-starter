@@ -24,7 +24,18 @@ class Site:
         self.base = target.rstrip("/") if self.remote else pathlib.Path(target or ROOT / "web" / "dist")
 
     def get(self, path: str) -> str | None:
-        """Path like '/event/x/'. Returns text, or None if missing."""
+        """Path like '/event/x/'. Returns text, or None if missing.
+        .ics text is unfolded (RFC 5545 wraps long lines); HTML is unescaped so titles compare as plain text."""
+        text = self._raw(path)
+        if text is None:
+            return None
+        if path.endswith(".ics"):
+            return re.sub(r"\r?\n[ \t]", "", text)
+        if path.endswith("/"):
+            return html.unescape(text)
+        return text
+
+    def _raw(self, path: str) -> str | None:
         if self.remote:
             try:
                 with urllib.request.urlopen(self.base + path, timeout=15) as r:

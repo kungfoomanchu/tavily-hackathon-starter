@@ -22,7 +22,7 @@
     {% block content %}{% endblock %}
   </main>
   <footer class="site">
-    <p>Updated {{ generated_at }} (Eastern).</p>
+    <p>Updated <time datetime="{{ generated_iso or '' }}">{{ generated_at }}</time> (Eastern).</p>
     <p>For agents: <a href="{{ root }}weekend.json">weekend.json</a> · <a href="{{ root }}plan-ahead.json">plan-ahead.json</a> · <a href="{{ root }}llms.txt">llms.txt</a></p>
   </footer>
   <script>

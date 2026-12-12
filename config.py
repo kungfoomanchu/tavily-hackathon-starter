@@ -1,5 +1,5 @@
 SITE_NAME = "Durham Weekend"
-SITE_URL = "https://durham-weekend.example.com"  # set to deployed URL
+SITE_URL = "https://kungfoomanchu.github.io/tavily-hackathon-starter"  # GitHub Pages, published by web/deploy.sh
 TIMEZONE = "America/New_York"
 EXTRACT_MODEL = "claude-sonnet-5-5"   # high-volume extraction
 SCORE_MODEL = "claude-opus-5-5"       # scoring and reasons
