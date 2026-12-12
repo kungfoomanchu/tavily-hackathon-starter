@@ -1,0 +1,61 @@
+"""Stage 3: data/events.json -> data/shortlist.json. No API calls.
+Run: uv run python -m rank.shortlist [--weekend-start YYYY-MM-DD] [--use-fixtures]"""
+import logging, pathlib, re
+from datetime import datetime, timedelta
+
+import config
+from rank.common import DATA, TZ, args, event_end, in_window, load, parse_dt, save, setup_logging, target_weekend
+
+log = logging.getLogger("rank.shortlist")
+SCALE_WORDS = ["festival", "annual", "market", "parade", "stages", "vendors"]
+RECURRENCE_POINTS = {"one_off": 3, "annual": 4, "seasonal": 2, "monthly": 1, "weekly": 0, None: 1}
+BIG_VENUE = re.compile(r"performing arts|\bdpac\b|carolina theat|fletcher hall|lenovo|arena|amphitheat|stadium|coliseum", re.I)
+TICKETED_SITES = ("carolinatheatre.org", "dpacnc.com", "lenovocenter.com")  # venue sites that sell tickets
+
+
+def prescore(e: dict) -> int:
+    text = f"{e['title']} {e.get('description') or ''}".lower()
+    return (3 * len(e["sources"]) + RECURRENCE_POINTS.get(e.get("recurrence"), 1)
+            + 2 * sum(w in text for w in SCALE_WORDS))
+
+
+def looks_ticketed(e: dict) -> bool:
+    cost = e.get("cost") or {}
+    return bool((e.get("tickets") or {}).get("url") or e.get("commitment") == "plan_ahead"
+                or (cost.get("min") or 0) > 0 or cost.get("free") is False
+                or BIG_VENUE.search(e["venue"]["name"] or "")
+                or any(site in u for u in e["sources"] for site in TICKETED_SITES))
+
+
+def build(events: list[dict], weekend_start: str | None, now: datetime) -> dict:
+    ws, we = target_weekend(weekend_start, now.date())
+    horizon = datetime.combine(now.date() + timedelta(days=config.PLAN_AHEAD_DAYS), datetime.max.time(), TZ)
+    weekend = [e for e in events if in_window(e, ws, we)]
+    if not weekend_start:  # live run: drop weekend events that already finished
+        weekend = [e for e in weekend if event_end(e) >= now]
+    weekend = sorted(weekend, key=prescore, reverse=True)[:config.SHORTLIST_SIZE]
+    plan = [e for e in events if looks_ticketed(e) and event_end(e) >= now and parse_dt(e["start"]) <= horizon]
+    by_id = {e["id"]: e for e in weekend + plan}
+    log.info("weekend %s..%s: %d shortlisted; plan-ahead candidates: %d",
+             ws.date(), we.date(), len(weekend), len(plan))
+    return {
+        "generated_at": now.isoformat(timespec="seconds"),
+        "weekend_start": ws.date().isoformat(),
+        "weekend_end": we.date().isoformat(),
+        "weekend_ids": [e["id"] for e in weekend],
+        "plan_ahead_ids": [e["id"] for e in plan],
+        "events": list(by_id.values()),
+    }
+
+
+def main(weekend_start: str | None = None, use_fixtures: bool = False) -> dict:
+    src = pathlib.Path("fixtures/events.json") if use_fixtures else DATA / "events.json"
+    out = build(load(src), weekend_start, datetime.now(TZ))
+    save(DATA / "shortlist.json", out)
+    return out
+
+
+if __name__ == "__main__":
+    setup_logging()
+    a = args("Stage 3: shortlist")
+    main(a.weekend_start, a.use_fixtures)
