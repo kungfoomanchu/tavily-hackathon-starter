@@ -1,0 +1,4 @@
+{# Lane 4 JSON-LD partial. Needs `event` in scope and `jsonld_script` registered as a global:
+   env.globals["jsonld_script"] = agent.jsonld.jsonld_script
+   Include inside <head>: {% include "jsonld_head.html" %} #}
+{{ jsonld_script(event) | safe }}
