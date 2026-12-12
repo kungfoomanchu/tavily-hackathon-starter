@@ -22,7 +22,7 @@ async def fetch(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], int]:
         req = {"op": "crawl", "url": src["url"], "instructions": CRAWL_INSTRUCTIONS, "max_depth": 2,
                "limit": 25, "format": "markdown", "select_paths": src.get("select_paths")}
     else:
-        req = {"op": "extract", "urls": [src["url"]], "format": "markdown"}
+        req = {"op": "extract", "urls": [src["url"]], "format": "markdown", "extract_depth": "advanced"}
     resp = cache.get("tavily", req)
     fresh = resp is None
     if fresh:

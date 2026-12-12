@@ -5,6 +5,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, date
 from zoneinfo import ZoneInfo
 
+import jsonschema
 from anthropic import AsyncAnthropic
 from dotenv import load_dotenv
 
@@ -37,9 +38,9 @@ EVENT_PROPS = {
 }
 TOOL = {
     "name": "record_events",
-    "description": "Record every event listed on the page.",
-    "input_schema": {"type": "object", "required": ["events"], "properties": {"events": {"type": "array", "items": {
-        "type": "object", "required": ["title", "start"], "properties": EVENT_PROPS}}}},
+    "schema": {"type": "object", "additionalProperties": False, "required": ["events"], "properties": {"events": {
+        "type": "array", "items": {"type": "object", "additionalProperties": False,
+                                   "required": list(EVENT_PROPS), "properties": EVENT_PROPS}}}},
 }
 PROMPT = """Today is {today} ({weekday}). Timezone: America/New_York.
 Extract every event on this page that has an explicit date. Page URL: {url}
@@ -56,8 +57,7 @@ Rules:
 
 DEDUP_TOOL = {
     "name": "group_duplicates",
-    "description": "Group entries that describe the same real-world event.",
-    "input_schema": {"type": "object", "required": ["groups"], "properties": {"groups": {
+    "schema": {"type": "object", "additionalProperties": False, "required": ["groups"], "properties": {"groups": {
         "type": "array", "items": {"type": "array", "items": {"type": "integer"}},
         "description": "Each inner list holds indexes of entries that are the same event. Include every index exactly once."}}},
 }
@@ -84,18 +84,21 @@ def parse_dt(s: str | None) -> datetime | None:
 
 
 async def claude_tool(client: AsyncAnthropic, sem, model: str, prompt: str, tool: dict) -> dict | None:
-    req = {"model": model, "prompt": prompt, "tool": tool["name"]}
+    """One structured-output call (output_config.format json_schema); cached by request."""
+    req = {"model": model, "prompt": prompt, "schema": tool["name"]}
     hit = cache.get("claude", req)
     if hit is not None:
         return hit
     async with sem:
         msg = await client.messages.create(
-            model=model, max_tokens=16000, tools=[tool],
-            tool_choice={"type": "tool", "name": tool["name"]},
+            model=model, max_tokens=16000,
+            output_config={"format": {"type": "json_schema", "schema": tool["schema"]}},
             messages=[{"role": "user", "content": prompt}])
-    out = next((b.input for b in msg.content if b.type == "tool_use"), None)
-    if msg.stop_reason == "max_tokens":
-        log.warning("output truncated (max_tokens); result may be partial")
+    if msg.stop_reason in ("max_tokens", "refusal"):
+        log.warning("%s: stop_reason=%s; skipping result", tool["name"], msg.stop_reason)
+        return None
+    text = next((b.text for b in msg.content if b.type == "text"), None)
+    out = json.loads(text) if text else None
     if out is not None:
         cache.put("claude", req, out)
     return out
@@ -130,11 +133,14 @@ def to_event(raw: dict, page: dict, now: datetime) -> dict | None:
 def merge(group: list[dict]) -> dict:
     """Keep clearest (shortest non-empty) title, longest description, union sources, earliest start."""
     base = dict(min(group, key=lambda e: e["start"]))
+    base["venue"], base["cost"] = dict(base["venue"]), dict(base["cost"])
     base["title"] = min((e["title"] for e in group), key=len)
     base["description"] = max((e["description"] or "" for e in group), key=len) or None
     base["sources"] = list(dict.fromkeys(u for e in group for u in e["sources"]))
     for k in ("end", "category", "recurrence", "tickets"):
         base[k] = base[k] or next((e[k] for e in group if e[k]), None)
+    if base["venue"]["name"] == "Unknown venue":
+        base["venue"] = dict(next((e["venue"] for e in group if e["venue"]["name"] != "Unknown venue"), base["venue"]))
     if base["venue"].get("address") is None:
         base["venue"]["address"] = next((e["venue"]["address"] for e in group if e["venue"].get("address")), None)
     if base["cost"].get("free") is None:
@@ -143,18 +149,49 @@ def merge(group: list[dict]) -> dict:
     return base
 
 
+def title_words(t: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 3 and w not in ("durham", "with", "from")}
+
+
+def candidate_groups(events: list[dict]) -> list[list[dict]]:
+    """Union-find within each date: link same normalized venue or >=50% title-word overlap."""
+    by_day = defaultdict(list)
+    for e in events:
+        by_day[e["start"][:10]].append(e)
+    groups = []
+    for day in by_day.values():
+        parent = list(range(len(day)))
+        def find(i):
+            while parent[i] != i:
+                parent[i] = parent[parent[i]]
+                i = parent[i]
+            return i
+        for i, a in enumerate(day):
+            for j in range(i + 1, len(day)):
+                b = day[j]
+                va, vb = norm_venue(a["venue"]["name"]), norm_venue(b["venue"]["name"])
+                wa, wb = title_words(a["title"]), title_words(b["title"])
+                same_venue = va and va == vb and va != "unknownvenue"
+                similar = wa and wb and len(wa & wb) / min(len(wa), len(wb)) >= 0.5
+                if same_venue or similar:
+                    parent[find(i)] = find(j)
+        comp = defaultdict(list)
+        for i, e in enumerate(day):
+            comp[find(i)].append(e)
+        groups.extend(comp.values())
+    return groups
+
+
 async def dedup(client, sem, events: list[dict]) -> list[dict]:
     # 1) exact id collisions (same title + date) merge without asking
     by_id = defaultdict(list)
     for e in events:
         by_id[e["id"]].append(e)
     events = [merge(g) for g in by_id.values()]
-    # 2) group by date + venue; ask Claude within groups
-    groups = defaultdict(list)
-    for e in events:
-        groups[(e["start"][:10], norm_venue(e["venue"]["name"]))].append(e)
+    # 2) candidate groups within one date: same venue, or similar titles (catches "Unknown venue"
+    #    and venue-name variants). Ask Claude within each candidate group. Never across dates.
     out, tasks = [], []
-    for g in groups.values():
+    for g in candidate_groups(events):
         if len(g) == 1:
             out.append(g[0])
         else:
@@ -164,7 +201,7 @@ async def dedup(client, sem, events: list[dict]) -> list[dict]:
         listing = "\n".join(f"{i}. {e['title']} | {e['start']} | {e['venue']['name']} | {(e['description'] or '')[:200]}"
                             for i, e in enumerate(g))
         res = await claude_tool(client, sem, config.EXTRACT_MODEL,
-                                f"These entries share a date and venue. Which are the same event?\n{listing}", DEDUP_TOOL)
+                                f"These entries share a date and either a venue or a similar title. Which describe the same real-world event? Different shows at one venue are different events.\n{listing}", DEDUP_TOOL)
         seen, merged = set(), []
         for idxs in (res or {}).get("groups", []):
             idxs = [i for i in idxs if isinstance(i, int) and 0 <= i < len(g) and i not in seen]
@@ -218,6 +255,15 @@ async def main() -> list[dict]:
     kept = [e for e in events if in_window(e)]
     log.info("extracted %d, in window %d", len(events), len(kept))
     final = await dedup(client, sem, kept)
+    schema = json.loads(pathlib.Path("schema/event.schema.json").read_text())
+    valid = []
+    for e in final:
+        try:
+            jsonschema.validate(e, schema)
+            valid.append(e)
+        except jsonschema.ValidationError as err:
+            log.warning("%s: dropped, schema error: %s", e.get("id"), err.message)
+    final = valid
     OUT.write_text(json.dumps(final, indent=2))
     log.info("normalize: %d events -> %s", len(final), OUT)
     return final

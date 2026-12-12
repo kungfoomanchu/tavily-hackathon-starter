@@ -1,0 +1,413 @@
+[
+  {
+    "id": "durham-holiday-parade-2026-12-12",
+    "title": "Durham Holiday Parade",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": "Cheer on hometown bands, drill teams, schools, and community groups as they kick off the holiday season. The parade is described as annual.",
+    "category": "festival",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "annual",
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "durham-holiday-parade-at-the-visitor-info-center-2026-12-12",
+    "title": "Durham Holiday Parade at the Visitor Info Center",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Discover Durham Visitor Info Center",
+      "address": null
+    },
+    "description": "Discover Durham invites visitors to the Visitor Info Center to celebrate the annual Durham Holiday Parade. Santa items will be passed out.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "boxyard-rtp-holiday-markets-2026-12-12",
+    "title": "Boxyard RTP Holiday Markets",
+    "start": "2026-12-12T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Boxyard RTP",
+      "address": null
+    },
+    "description": "Boxyard RTP offers festive holiday markets, seasonal specials and holiday cheer.",
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "santa-on-the-roof-2026-12-12",
+    "title": "Santa on the Roof",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": "2026-12-12T14:00:00-05:00",
+    "venue": {
+      "name": "The Durham",
+      "address": null
+    },
+    "description": "Santa returns to the Roof on Saturday, December 12, from 10 am to 2 pm. Santa Joe joins the Durham again.",
+    "category": "family",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "the-nutcracker-with-the-tchaikovsky-virtuosi-orchestra-2026-12-12",
+    "title": "The Nutcracker with the Tchaikovsky Virtuosi Orchestra",
+    "start": "2026-12-12T14:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Dance performance at the Carolina Theatre in Fletcher Hall. Shows are listed at 2:00pm and 7:00pm.",
+    "category": "other",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/the-nutcracker-7/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "durham-craft-market-holiday-market-2026-12-13",
+    "title": "Durham Craft Market Holiday Market",
+    "start": "2026-12-13T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": "The Durham Craft Market holds its biggest market of the year. The annual Holiday Market brings together local makers.",
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "annual",
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "doc-the-halls-2026-12-13",
+    "title": "Doc the Halls",
+    "start": "2026-12-13T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fullsteam",
+      "address": null
+    },
+    "description": "Fullsteam hosts its inaugural \"Doc the Halls\" film festival on one December day. The festival has two documentaries and two filmmaker conversations.",
+    "category": "film",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week"
+    ]
+  },
+  {
+    "id": "the-ben-rector-christmas-tour-2026-12-18",
+    "title": "The Ben Rector Christmas Tour",
+    "start": "2026-12-18T19:30:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Music event at the Carolina Theatre in Fletcher Hall. The show starts at 7:30pm.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/the-ben-rector-christmas-tour/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "dfm-winter-market-2026-12-19",
+    "title": "DFM Winter Market",
+    "start": "2026-12-19T00:00:00-05:00",
+    "end": "2026-12-19T12:00:00-05:00",
+    "venue": {
+      "name": "Durham Central Park",
+      "address": "501 Foster Street, Durham, NC"
+    },
+    "description": "The Durham Farmers' Market is open every Saturday morning from 9am-Noon during the winter for local produce, flowers, crafts and more. Every item sold was produced by the people selling it and comes from no more than 70 miles away.",
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "weekly",
+    "edition": null,
+    "sources": [
+      "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-19/",
+      "https://durhamcentralpark.org/events",
+      "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-19"
+    ]
+  },
+  {
+    "id": "the-ben-rector-christmas-tour-2026-12-19",
+    "title": "The Ben Rector Christmas Tour",
+    "start": "2026-12-19T15:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Music event at the Carolina Theatre in Fletcher Hall. Shows are listed at 3:00pm and 7:30pm.",
+    "category": "music",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/the-ben-rector-christmas-tour/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "the-nutcracker-with-a-live-orchestra-2026-12-23",
+    "title": "The Nutcracker with a Live Orchestra",
+    "start": "2026-12-23T19:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Dance performance at the Carolina Theatre in Fletcher Hall. The show starts at 7:00pm.",
+    "category": "other",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/the-nutcracker-6/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "dfm-winter-market-2026-12-26",
+    "title": "DFM Winter Market",
+    "start": "2026-12-26T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Durham Central Park",
+      "address": "501 Foster Street, Durham, NC"
+    },
+    "description": "The Durham Farmers' Market is a community of farmers, growers and crafters. Every item at the market was produced by the people selling it.",
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-26/",
+      "https://durhamcentralpark.org/events"
+    ]
+  },
+  {
+    "id": "durham-s-best-new-year-s-eve-party-2026-12-31",
+    "title": "Durham\u2019s Best New Year\u2019s Eve Party!",
+    "start": "2026-12-31T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Unknown venue",
+      "address": null
+    },
+    "description": "New Year's Eve party listed under Dance at the Carolina Theatre. The page does not give a start time.",
+    "category": "other",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/new-years-eve-party/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "dfm-winter-market-2027-01-02",
+    "title": "DFM Winter Market",
+    "start": "2027-01-02T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Durham Central Park",
+      "address": "501 Foster Street, Durham, NC"
+    },
+    "description": "The Durham Farmers' Market is a community of farmers, growers and crafters. Every item at the market was produced by the people selling it.",
+    "category": "market",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-01-02/",
+      "https://durhamcentralpark.org/events"
+    ]
+  },
+  {
+    "id": "peter-antoniou-brain-teaser-2027-01-21",
+    "title": "Peter Antoniou: Brain Teaser",
+    "start": "2027-01-21T19:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Comedy show at the Carolina Theatre in Fletcher Hall. The show starts at 7:00pm.",
+    "category": "other",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/peter-antoniou-brain-teaser/",
+      "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "jonathan-van-ness-hot-healed-comedy-tour-2027-2027-01-22",
+    "title": "Jonathan Van Ness: Hot & Healed Comedy Tour 2027",
+    "start": "2027-01-22T20:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fletcher Hall",
+      "address": null
+    },
+    "description": "Comedy show at the Carolina Theatre in Fletcher Hall. The show starts at 8:00pm.",
+    "category": "other",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://carolinatheatre.org/jonathan-van-ness-hot-healed-comedy-tour-2027/",
+      "https://carolinatheatre.org/events/"
+    ]
+  }
+]
