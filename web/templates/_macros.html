@@ -1,3 +1,44 @@
+{# Line icons, 24x24, drawn with currentColor strokes. One per category. #}
+{% macro icon(name) %}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+{% if name == "theater" %}
+  <path d="M4 4h9v6a4.5 4.5 0 0 1-9 0z"/><path d="M6.5 8h.01M10.5 8h.01M6.5 11.5c1 .8 3 .8 4 0"/><path d="M13 9h7v5a3.5 3.5 0 0 1-7 0"/><path d="M15 12h.01M18 12h.01M15 16c.8-.6 2.2-.6 3 0"/>
+{% elif name == "music" %}
+  <path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>
+{% elif name == "film" %}
+  <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>
+{% elif name == "market" %}
+  <path d="M3 9l2-5h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8M10 20v-5h4v5"/>
+{% elif name == "festival" %}
+  <path d="M4 20L12 4l8 16z"/><path d="M12 4v-1M9 20l3-6 3 6"/><path d="M2 20h20"/>
+{% elif name == "food" %}
+  <path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 21V3c-2 1-3 4-3 7h3"/>
+{% elif name == "sports" %}
+  <circle cx="12" cy="12" r="9"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M3 12h18"/>
+{% elif name == "talk" %}
+  <rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>
+{% elif name == "family" %}
+  <path d="M12 3l1.8 5.4H19l-4.2 3.2 1.6 5.4L12 13.8 7.6 17l1.6-5.4L5 8.4h5.2z"/><path d="M12 17v4"/>
+{% elif name == "outdoors" %}
+  <path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/>
+{% else %}
+  <path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A4.6 4.6 0 0 0 21 9.8C21 6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/>
+{% endif %}
+</svg>
+{% endmacro %}
+
+{% macro cover(e, rank=None) %}
+<div class="cover cat-{{ e.cat }}">
+  <span class="cover-glow" aria-hidden="true"></span>
+  {{ icon(e.cat) }}
+  {% if e.date_day %}
+  <span class="datechip"><span class="m">{{ e.date_month }}</span><span class="d">{{ e.date_day }}</span><span class="w">{{ e.date_weekday }}</span></span>
+  {% endif %}
+  {% if rank %}<span class="rank" aria-label="Rank {{ rank }}">#{{ rank }}</span>{% endif %}
+  <span class="catlabel">{{ e.cat_label }}</span>
+</div>
+{% endmacro %}
+
 {% macro badges(e) %}
 <p class="badges">
   {% if e.commitment_label %}<span class="badge commit-{{ e.commitment }}">{{ e.commitment_label }}</span>{% endif %}
@@ -8,22 +49,24 @@
 
 {% macro buttons(e, root) %}
 <p class="buttons">
-  <a class="btn" href="{{ root }}event/{{ e.id }}.ics">Add to calendar</a>
-  {% if e.gcal_url %}<a class="btn" href="{{ e.gcal_url }}" target="_blank" rel="noopener">Google Calendar</a>{% endif %}
-  <button class="btn" type="button" data-copy="agent-{{ e.id }}">Copy for agent</button>
   {% if e.ticket_url %}<a class="btn primary" href="{{ e.ticket_url }}" target="_blank" rel="noopener">Buy tickets</a>{% endif %}
+  <a class="btn" href="{{ root }}event/{{ e.id }}.ics">Add to calendar</a>
+  {% if e.gcal_url %}<a class="btn" href="{{ e.gcal_url }}" target="_blank" rel="noopener" title="Add to Google Calendar">Google Calendar</a>{% endif %}
+  <button class="btn ghost" type="button" data-copy="agent-{{ e.id }}">Copy for agent</button>
 </p>
 <pre class="agent-text" id="agent-{{ e.id }}" hidden>{{ e.agent_text }}</pre>
 {% endmacro %}
 
-{% macro card(e, root, rank=None) %}
-<article class="card">
-  {% if rank %}<span class="rank" aria-label="Rank {{ rank }}">{{ rank }}</span>{% endif %}
-  <h2><a href="{{ root }}event/{{ e.id }}/">{{ e.title }}</a></h2>
-  <p class="meta">{{ e.when }} · {{ e.venue.name }}</p>
-  {% if e.reason %}<p class="reason">{{ e.reason }}</p>{% endif %}
-  {% if e.onsale_text %}<p class="meta">On sale {{ e.onsale_text }}</p>{% endif %}
-  {{ badges(e) }}
-  {{ buttons(e, root) }}
+{% macro card(e, root, rank=None, featured=False) %}
+<article class="card{% if featured %} featured{% endif %}">
+  <a class="cover-link" href="{{ root }}event/{{ e.id }}/" tabindex="-1" aria-hidden="true">{{ cover(e, rank) }}</a>
+  <div class="body">
+    <h2><a href="{{ root }}event/{{ e.id }}/">{{ e.title }}</a></h2>
+    <p class="meta">{{ e.when }} · {{ e.venue.name }}</p>
+    {% if e.reason %}<p class="reason">{{ e.reason }}</p>{% endif %}
+    {% if e.onsale_text %}<p class="meta">On sale {{ e.onsale_text }}</p>{% endif %}
+    {{ badges(e) }}
+    {{ buttons(e, root) }}
+  </div>
 </article>
 {% endmacro %}
