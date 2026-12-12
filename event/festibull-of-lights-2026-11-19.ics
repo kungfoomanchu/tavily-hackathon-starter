@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Durham Weekend//kungfoomanchu.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:festibull-of-lights-2026-11-19@kungfoomanchu.github.io
+DTSTAMP:20261212T185959Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270103
+SUMMARY:FestiBull of Lights
+LOCATION:Durham Bulls Athletic Park\, 409 Blackwell Street\, Durham\, NC
+DESCRIPTION:Annual light display at Durham Bulls Athletic Park with train r
+ ides and Santa\, open nightly through January 2.\n\nhttps://kungfoomanchu.
+ github.io/tavily-hackathon-starter/event/festibull-of-lights-2026-11-19/
+URL:https://kungfoomanchu.github.io/tavily-hackathon-starter/event/festibul
+ l-of-lights-2026-11-19/
+END:VEVENT
+END:VCALENDAR

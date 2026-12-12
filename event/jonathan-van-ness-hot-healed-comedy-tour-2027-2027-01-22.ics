@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Durham Weekend//kungfoomanchu.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jonathan-van-ness-hot-healed-comedy-tour-2027-2027-01-22@kungfoomanchu.
+ github.io
+DTSTAMP:20261212T185959Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:Jonathan Van Ness: Hot & Healed Comedy Tour 2027
+LOCATION:Fletcher Hall\, Carolina Theatre
+DESCRIPTION:Tickets on sale for Jonathan Van Ness: Hot & Healed Comedy Tour
+  2027 at Fletcher Hall\, Carolina Theatre.\n\nhttps://kungfoomanchu.github
+ .io/tavily-hackathon-starter/event/jonathan-van-ness-hot-healed-comedy-tou
+ r-2027-2027-01-22/
+URL:https://kungfoomanchu.github.io/tavily-hackathon-starter/event/jonathan
+ -van-ness-hot-healed-comedy-tour-2027-2027-01-22/
+END:VEVENT
+END:VCALENDAR

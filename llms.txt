@@ -1,0 +1,39 @@
+# Durham Weekend
+
+> The events in Durham, NC this weekend you would regret missing, ranked by evidence of popularity,
+> plus ticketed events in the next six weeks that need booking now.
+
+Coverage: Durham, North Carolina. The plan-ahead list also includes large Triangle venues. Times are America/New_York.
+Ranking: each event scores 0-100 on six signals (rarity, coverage, track record, scale, other cities, venue) found with Tavily web search and scored by Claude.
+Every signal above zero cites a source URL in `evidence`; events under 40 are left out, and at most 10 are listed.
+
+Generated: 2026-12-12T13:59:59-05:00
+Weekend: 2026-12-18 (Friday 17:00) to 2026-12-20 (Sunday 23:59)
+
+## Data
+
+- [This weekend](https://kungfoomanchu.github.io/tavily-hackathon-starter/weekend.json): JSON `{generated_at, weekend_start, weekend_end, events[]}`, best first. Each event has id, title, start/end (ISO 8601 with offset), venue {name, address}, description, category, commitment (show_up | reserve | plan_ahead), tickets {status, url, checked_at}, score {total, ...}, reason, evidence [{claim, url}].
+- [Plan ahead](https://kungfoomanchu.github.io/tavily-hackathon-starter/plan-ahead.json): same shape; ticketed events, most urgent first.
+- [Weekend calendar feed](https://kungfoomanchu.github.io/tavily-hackathon-starter/weekend.ics): iCalendar, subscribable.
+- Event page: https://kungfoomanchu.github.io/tavily-hackathon-starter/event/<id>/ ; calendar file: https://kungfoomanchu.github.io/tavily-hackathon-starter/event/<id>.ics
+
+## This weekend
+
+1. A Christmas Carol — runs Wed Dec 16 to Sun Dec 20, DPAC. Theatre in the Park's 50-plus-year annual A Christmas Carol returns to DPAC for seven performances December 16–20. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/a-christmas-carol-2026-12-16/
+2. The Ben Rector Christmas Tour — Fri Dec 18, 7:30 PM, Fletcher Hall, Carolina Theatre. Ben Rector's Christmas tour plays three Carolina Theatre shows; he sold out the Minnesota Orchestra Hall. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-ben-rector-christmas-tour-2026-12-18/
+3. Weird Windows — Fri Dec 18, 5:00 PM, Locations throughout Downtown Durham. Annual downtown storefront art installation, 20 displays, second year, covered by INDY, Durham Magazine and Discover Durham. Tickets: not_needed. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/weird-windows-2026-12-18/
+4. FestiBull of Lights — runs Thu Nov 19 to Sat Jan 2, Durham Bulls Athletic Park. Annual light display at Durham Bulls Athletic Park with train rides and Santa, open nightly through January 2. Tickets: unknown. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/festibull-of-lights-2026-11-19/
+5. Free Santa photos and more at Bass Pro Shops Santa's Wonderland — Sat Dec 19 (time not listed), Bass Pro Shops, multiple locations. Free Santa photos at the Cary and Garner Bass Pro stores, an annual tradition running weeks through Dec. 24. Tickets: not_needed. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/free-santa-photos-and-more-at-bass-pro-shops-santa-s-wonderland-2026-12-19/
+6. Third Friday Durham -- art receptions, exhibits and performances — Fri Dec 18, 6:00 PM, Durham City Center. Monthly free downtown gallery crawl across 17 listed art venues, covered since at least 2021. Tickets: not_needed. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/third-friday-durham-art-receptions-exhibits-and-performances-2026-12-18/
+
+## Plan ahead
+
+1. The Bodyguard — runs Tue Dec 8 to Sun Dec 13, DPAC. Few tickets left for The Bodyguard at DPAC. Tickets: limited. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-bodyguard-2026-12-08/
+2. The Nutcracker with the Tchaikovsky Virtuosi Orchestra — Sat Dec 12, 2:00 PM, Fletcher Hall, Carolina Theatre. Tickets on sale for The Nutcracker with the Tchaikovsky Virtuosi Orchestra at Fletcher Hall, Carolina Theatre. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-nutcracker-with-the-tchaikovsky-virtuosi-orchestra-2026-12-12/
+3. Fuzzy Needle Fest — Sun Dec 13 (time not listed), The Fuzzy Needle. Ticketed; availability not confirmed for Fuzzy Needle Fest at The Fuzzy Needle. Tickets: unknown. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/fuzzy-needle-fest-2026-12-13/
+4. A Christmas Carol — runs Wed Dec 16 to Sun Dec 20, DPAC. Theatre in the Park's 50-plus-year annual A Christmas Carol returns to DPAC for seven performances December 16–20. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/a-christmas-carol-2026-12-16/
+5. The Ben Rector Christmas Tour — Fri Dec 18, 7:30 PM, Fletcher Hall, Carolina Theatre. Ben Rector's Christmas tour plays three Carolina Theatre shows; he sold out the Minnesota Orchestra Hall. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-ben-rector-christmas-tour-2026-12-18/
+6. The Ben Rector Christmas Tour — Sat Dec 19, 3:00 PM, Fletcher Hall, Carolina Theatre. Ben Rector's first Christmas tour plays three Carolina Theatre shows after an added date; he sold out orchestra halls elsewhere. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-ben-rector-christmas-tour-2026-12-19/
+7. The Nutcracker — Wed Dec 23 (time not listed), Fletcher Hall, Carolina Theatre. Tickets on sale for The Nutcracker at Fletcher Hall, Carolina Theatre. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/the-nutcracker-2026-12-23/
+8. Peter Antoniou: Brain Teaser — Thu Jan 21, 7:00 PM, Fletcher Hall, Carolina Theatre. Tickets on sale for Peter Antoniou: Brain Teaser at Fletcher Hall, Carolina Theatre. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/peter-antoniou-brain-teaser-2027-01-21/
+9. Jonathan Van Ness: Hot & Healed Comedy Tour 2027 — Fri Jan 22, 8:00 PM, Fletcher Hall, Carolina Theatre. Tickets on sale for Jonathan Van Ness: Hot & Healed Comedy Tour 2027 at Fletcher Hall, Carolina Theatre. Tickets: available. https://kungfoomanchu.github.io/tavily-hackathon-starter/event/jonathan-van-ness-hot-healed-comedy-tour-2027-2027-01-22/

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Durham Weekend//kungfoomanchu.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a-christmas-carol-2026-12-16@kungfoomanchu.github.io
+DTSTAMP:20261212T185959Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261221
+SUMMARY:A Christmas Carol
+LOCATION:DPAC
+DESCRIPTION:Theatre in the Park's 50-plus-year annual A Christmas Carol ret
+ urns to DPAC for seven performances December 16–20.\n\nhttps://kungfooma
+ nchu.github.io/tavily-hackathon-starter/event/a-christmas-carol-2026-12-16
+ /
+URL:https://kungfoomanchu.github.io/tavily-hackathon-starter/event/a-christ
+ mas-carol-2026-12-16/
+END:VEVENT
+END:VCALENDAR

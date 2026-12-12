@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Durham Weekend//kungfoomanchu.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:free-santa-photos-and-more-at-bass-pro-shops-santa-s-wonderland-2026-12
+ -19@kungfoomanchu.github.io
+DTSTAMP:20261212T185959Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Free Santa photos and more at Bass Pro Shops Santa's Wonderland
+LOCATION:Bass Pro Shops\, multiple locations
+DESCRIPTION:Free Santa photos at the Cary and Garner Bass Pro stores\, an a
+ nnual tradition running weeks through Dec. 24.\n\nhttps://kungfoomanchu.gi
+ thub.io/tavily-hackathon-starter/event/free-santa-photos-and-more-at-bass-
+ pro-shops-santa-s-wonderland-2026-12-19/
+URL:https://kungfoomanchu.github.io/tavily-hackathon-starter/event/free-san
+ ta-photos-and-more-at-bass-pro-shops-santa-s-wonderland-2026-12-19/
+END:VEVENT
+END:VCALENDAR
