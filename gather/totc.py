@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import config
-from gather.area import in_durham
+from gather.area import in_triangle
 
 TZ = ZoneInfo(config.TIMEZONE)
 DAY_URL = "https://triangleonthecheap.com/events/view-date/{:%m-%d-%Y}"  # with a trailing slash, some days fail to load
@@ -65,6 +65,6 @@ def parse(markdown: str) -> list[dict]:
     return out
 
 
-def durham_only(listings: list[dict]) -> list[dict]:
-    """The calendar covers the whole Triangle and names the town, so a venue it does not place in Durham is dropped."""
-    return [e for e in listings if in_durham(e["venue_name"])]
+def nearby(listings: list[dict]) -> list[dict]:
+    """Drop listings the calendar places outside the Triangle, and chains with many locations."""
+    return [e for e in listings if in_triangle(e["venue_name"]) is not False]

@@ -22,6 +22,7 @@ import argparse
 import json
 import shutil
 import sys
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
@@ -31,6 +32,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import config  # noqa: E402
+from gather.area import AREAS, area, event_town  # noqa: E402
 
 WEB = Path(__file__).resolve().parent
 SCORE_MAX = {"rarity": 25, "coverage": 25, "track_record": 20, "scale": 15, "other_cities": 10, "venue": 5}
@@ -197,9 +199,13 @@ def decorate(event: dict, shown_from: datetime | None = None) -> dict:
     when = fmt_when(event, shown_from)
     if start and shown_from and start.date() < shown_from.date():
         start = shown_from
+    town, venue = event_town(event), (event.get("venue") or {}).get("name") or ""
     category = event.get("category") if event.get("category") in CATEGORY_LABELS else "other"
     return {
         **event,
+        "town": town,
+        "area": area(town) or "Town not listed",
+        "place": f"{venue}, {town}" if town and town.lower() not in venue.lower() else venue,
         "cat": category,
         "cat_label": CATEGORY_LABELS[category],
         "date_month": f"{start:%b}" if start else "",
@@ -283,6 +289,9 @@ def build(data_dir: Path, out: Path) -> None:
         env.globals["jsonld_script"] = jsonld_script
     except ImportError:
         pass
+    more_days = by_day(more["events"], weekend)
+    counts = Counter(e["area"] for day in more_days for e in day["events"])
+    areas = [(a, counts[a]) for a in [*AREAS, "Town not listed"] if counts[a]]
     common = {"site_name": config.SITE_NAME, "site_url": config.SITE_URL}
 
     out.mkdir(parents=True, exist_ok=True)
@@ -295,7 +304,7 @@ def build(data_dir: Path, out: Path) -> None:
         **common, root="./", page="weekend", events=weekend_events,
         generated_at=fmt_stamp(weekend.get("generated_at")), generated_iso=weekend.get("generated_at"),
         weekend_label=weekend_label(weekend), weekend_end=weekend.get("weekend_end"),
-        more_days=by_day(more["events"], weekend), more_count=len(more["events"]),
+        more_days=more_days, areas=areas, more_count=len(more["events"]),
     ))
     write(out / "plan-ahead" / "index.html", env.get_template("plan_ahead.html").render(
         **common, root="../", page="plan", events=plan_events,

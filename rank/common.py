@@ -98,7 +98,7 @@ def domain(url: str) -> str:
 
 def words(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z0-9]+", (s or "").lower())
-            if len(w) > 3 and w not in ("durham", "with", "from", "the", "and", "tour", "live")}
+            if len(w) > 3 and w not in ("durham", "raleigh", "triangle", "with", "from", "the", "and", "tour", "live")}
 
 
 # ---------- Tavily (cached, credits logged) ----------

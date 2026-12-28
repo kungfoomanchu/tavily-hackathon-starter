@@ -9,8 +9,8 @@ from datetime import date, datetime
 from pathlib import Path
 from unittest import mock
 
-from gather import cache, gather, totc
-from gather.area import in_durham
+from gather import cache, gather, normalize, totc
+from gather.area import area, in_triangle, town
 from gather.normalize import merge_obvious, to_event
 from rank import more, shortlist
 from rank.common import TZ, collapse_repeats
@@ -74,26 +74,48 @@ class Calendar(unittest.TestCase):
         self.assertIsNone(got[0]["venue_name"])
         self.assertEqual(got[1]["start"], "2026-12-29T19:00:00-05:00")
 
-    def test_only_durham_listings_become_events(self):
+    def test_only_triangle_listings_become_events(self):
         now = datetime(2026, 12, 17, tzinfo=TZ)
         page = {"url": "https://triangleonthecheap.com/events/view-date/12-18-2026"}
-        got = [e["title"] for r in totc.durham_only(totc.parse(DAY_PAGE)) if (e := to_event(r, page, now))]
-        self.assertEqual(got, ["Durham Foodie Fare", "Pub Karaoke [21+]"])
+        got = [e["title"] for r in totc.nearby(totc.parse(DAY_PAGE)) if (e := to_event(r, page, now))]
+        self.assertEqual(got, ["Durham Foodie Fare", "Lantern Festival (price varies)", "Pub Karaoke [21+]"])
 
 
 class Area(unittest.TestCase):
-    def test_places(self):
+    def test_towns(self):
         for place, want in [
-            ("Der Nachbar, 4916 Hillsborough Road, Durham, NC", True),
-            ("The Durham, 315 E Chapel Hill Street, Durham, NC", True),
-            ("Boxyard RTP", True), ("DPAC", True), ("Fletcher Hall, Carolina Theatre", True),
-            ("Bass Pro Shops, multiple locations", False), ("PetSmart (multiple locations)", False),
-            ("New Hill Community Center", False), ("Koka Booth Amphitheatre", False),
-            ("Steel String Brewery, Pluck Farm (Mebane)", False), ("Trophy, 1 Durham Road, Raleigh", False),
-            ("North Regional Library 221 Milton Rd", None), ("Unknown venue", None),
-            ("Collaboratory, 5 Hillsborough Rd", None), ("", None),
+            ("Der Nachbar, 4916 Hillsborough Road, Durham, NC", "Durham"),
+            ("The Durham, 315 E Chapel Hill Street, Durham, NC", "Durham"),
+            ("Trophy, 1 Durham Road, Raleigh", "Raleigh"), ("Koka Booth Amphitheatre", "Cary"),
+            ("Oaklyn Springs Brewery, Fuquay-Varina", "Fuquay-Varina"), ("Fletcher Hall, Carolina Theatre", "Durham"),
+            ("Steel String Brewery, Pluck Farm (Mebane)", "Mebane"), ("100 Fayetteville Street, Raleigh", "Raleigh"),
+            ("Taylor's Wine Shop", None), ("", None),
         ]:
-            self.assertIs(in_durham(place), want, place)
+            self.assertEqual(town(place), want, place)
+
+    def test_outside_the_triangle(self):
+        for place, want in [
+            ("Contentnea Fire Department, Wilson", False), ("Bass Pro Shops, multiple locations", False),
+            ("North Carolina Zoo", False), ("Virtual", False), ("Wilson Library, Chapel Hill", True),
+            ("Sir Walter Coffee, Fayetteville Street", None), ("Unknown venue", None),
+        ]:
+            self.assertIs(in_triangle(place), want, place)
+
+    def test_every_town_has_an_area(self):
+        self.assertEqual(area("Carrboro"), "Chapel Hill and Orange")
+        self.assertIsNone(area(None))
+
+
+class Dedup(unittest.TestCase):
+    def test_same_title_at_two_bars_stays_two_events(self):
+        async def no_claude(*a, **k):
+            return None
+        a = ev("Open Mic Night", "2026-12-18T19:00", venue="Speakeasy, Carrboro")
+        b = ev("Open Mic Night", "2026-12-18T19:00", venue="Slims, Raleigh")
+        with mock.patch.object(normalize, "claude_tool", no_claude):
+            got = asyncio.run(normalize.dedup(None, None, [a, b, dict(a)]))
+        self.assertEqual({e["venue"]["name"] for e in got}, {"Speakeasy, Carrboro", "Slims, Raleigh"})
+        self.assertEqual(len({e["id"] for e in got}), 2)
 
 
 class Repeats(unittest.TestCase):
@@ -137,6 +159,10 @@ class Shortlist(unittest.TestCase):
         one = ev("A", "2026-12-19T10:00", sources=["https://www.a.org/1", "https://a.org/2"])
         two = ev("B", "2026-12-19T10:00", sources=["https://a.org/1", "https://b.org/2"])
         self.assertGreater(shortlist.prescore(two), shortlist.prescore(one))
+
+    def test_bar_fixtures_rank_below_one_time_events(self):
+        self.assertGreater(shortlist.prescore(ev("Black Nativity", "2026-12-19T19:30")),
+                           shortlist.prescore(ev("Karaoke Night", "2026-12-19T19:30")))
 
     def test_out_of_area_and_repeat_dates_do_not_use_slots(self):
         events = [ev("Santa", "2026-12-19T00:00", venue="Bass Pro Shops, multiple locations"),
@@ -212,6 +238,12 @@ class CalendarDays(unittest.TestCase):
             run()
             self.assertIn("d/bad", calls)
             self.assertNotIn("d/ok", calls)
+
+
+class Feed(unittest.TestCase):
+    def test_reads_both_feed_layouts(self):
+        for line in ("### [Kwanzaa Fest](https://t.com/k/)", "The post [Kwanzaa Fest](https://t.com/k/) appeared first on [T](https://t.com)."):
+            self.assertEqual(gather.FEED_ITEM.findall(line), [("Kwanzaa Fest", "https://t.com/k/")])
 
 
 class DayUrls(unittest.TestCase):

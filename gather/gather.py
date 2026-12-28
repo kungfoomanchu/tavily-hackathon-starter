@@ -17,7 +17,8 @@ from rank.common import target_weekend
 log = logging.getLogger("gather")
 OUT = pathlib.Path("data/raw_pages.json")
 CRAWL_INSTRUCTIONS = "Find pages listing upcoming events with dates"
-FEED_ITEM = re.compile(r"### \[([^\]]+)\]\((https?://[^)\s]+)\)")
+# Tavily has returned the feed two ways: "### [Title](url)" and "The post [Title](url) appeared first on"
+FEED_ITEM = re.compile(r"(?:### |The post )\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
 
 async def tavily(client: AsyncTavilyClient, req: dict) -> tuple[dict, int]:
@@ -42,7 +43,9 @@ async def feed_posts(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], 
     resp, credits = await tavily(client, extract_req([src["url"]]))
     md = "".join(r.get("raw_content") or "" for r in resp.get("results") or [])
     skip = re.compile(src["skip_titles"], re.I) if src.get("skip_titles") else None
-    urls = list(dict.fromkeys(u for t, u in FEED_ITEM.findall(md) if not (skip and skip.search(t))))
+    urls = list(dict.fromkeys(u for t, u in FEED_ITEM.findall(md) if not (skip and skip.search(t))))[:src.get("limit")]
+    if not urls:
+        log.warning("%s: feed listed no posts; its layout may have changed", src["name"])
     log.info("%s: feed lists %d posts to extract", src["name"], len(urls))
     results = []
     for i in range(0, len(urls), 20):

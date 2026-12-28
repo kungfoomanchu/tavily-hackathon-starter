@@ -40,7 +40,7 @@ CLASSIFY_SCHEMA = {
     },
 }
 CLASSIFY_PROMPT = """Today is {today}. Timezone America/New_York.
-Classify this Durham, NC event for a weekend guide.
+Classify this event in the Triangle, NC (Raleigh, Durham, Chapel Hill and nearby) for a weekend guide.
 
 commitment:
 - show_up: walk in, no ticket or RSVP needed
@@ -158,10 +158,11 @@ async def research(e, tv, tsem, today: date):
     """Three popularity searches for one weekend event; results kept with their URLs."""
     local = sorted({domain(s["url"]) for s in SOURCES} | {domain(u) for u in e["sources"]})
     title = e["title"]
+    where = e.get("town") or "Raleigh Durham"
     calls = [
-        tavily(tv, tsem, STAGE, "search", query=f"{title} Durham {today.year - 1}",
+        tavily(tv, tsem, STAGE, "search", query=f"{title} {where} {today.year - 1}",
                search_depth="advanced", max_results=5),
-        tavily(tv, tsem, STAGE, "search", query=f"{title} Durham",
+        tavily(tv, tsem, STAGE, "search", query=f"{title} {where}",
                start_date=(today - timedelta(days=COVERAGE_LOOKBACK_DAYS)).isoformat(), max_results=10),
     ]
     if e.get("_touring"):

@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 
 import config
 from gather import cache, totc
-from gather.area import event_in_durham
+from gather.area import event_in_triangle
 
 log = logging.getLogger("normalize")
 TZ = ZoneInfo(config.TIMEZONE)
@@ -36,7 +36,7 @@ EVENT_PROPS = {
     "price_max": {"type": ["number", "null"]},
     "ticket_url": {"type": ["string", "null"]},
     "recurrence": {"enum": ["one_off", "annual", "seasonal", "monthly", "weekly", None]},
-    "outside_durham": {"type": ["boolean", "null"], "description": "true if the page, the venue address, or a well-known venue's location places the event outside Durham County, NC (e.g. Raleigh, Chapel Hill, Cary, Apex, Carrboro, Holly Springs; Marbles Kids Museum and JC Raulston Arboretum are in Raleigh). RTP counts as Durham. null if unclear."},
+    "outside_triangle": {"type": ["boolean", "null"], "description": "true if the page or the venue address places the event outside the Triangle, NC (Raleigh, Durham, Chapel Hill and nearby towns in Wake, Durham, Orange, Chatham and Johnston counties). null if unclear."},
 }
 TOOL = {
     "name": "record_events",
@@ -108,10 +108,10 @@ async def claude_tool(client: AsyncAnthropic, sem, model: str, prompt: str, tool
 
 def to_event(raw: dict, page: dict, now: datetime) -> dict | None:
     start = parse_dt(raw.get("start"))
-    if not start or not raw.get("title") or raw.get("outside_durham") is True:
+    if not start or not raw.get("title") or raw.get("outside_triangle") is True:
         return None
     end = parse_dt(raw.get("end"))
-    if event_in_durham({"venue": {"name": raw.get("venue_name"), "address": raw.get("venue_address")}}) is False:
+    if event_in_triangle({"venue": {"name": raw.get("venue_name"), "address": raw.get("venue_address")}}) is False:
         return None
     srcs = [u for u in [raw.get("event_url"), page["url"]] if u]
     free = raw.get("free")
@@ -154,7 +154,7 @@ def merge(group: list[dict]) -> dict:
 
 
 def title_words(t: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 3 and w not in ("durham", "with", "from")}
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 3 and w not in ("durham", "raleigh", "triangle", "with", "from")}
 
 
 def candidate_groups(events: list[dict]) -> list[list[dict]]:
@@ -203,10 +203,10 @@ def merge_obvious(events: list[dict]) -> list[dict]:
 
 
 async def dedup(client, sem, events: list[dict]) -> list[dict]:
-    # 1) exact id collisions (same title + date) merge without asking
+    # 1) same title, date and venue merge without asking ("Open Mic Night" runs at several bars on one night)
     by_id = defaultdict(list)
     for e in events:
-        by_id[e["id"]].append(e)
+        by_id[e["id"], norm_venue(e["venue"]["name"])].append(e)
     events = merge_obvious([merge(g) for g in by_id.values()])
     # 2) candidate groups within one date: same venue, or similar titles (catches "Unknown venue"
     #    and venue-name variants). Ask Claude within each candidate group. Never across dates.
@@ -256,7 +256,7 @@ async def main() -> list[dict]:
 
     async def one(page):
         if "/events/view-date/" in page["url"]:  # fixed layout: no Claude call
-            return [e for r in totc.durham_only(totc.parse(page["markdown"])) if (e := to_event(r, page, now))]
+            return [e for r in totc.nearby(totc.parse(page["markdown"])) if (e := to_event(r, page, now))]
         prompt = PROMPT.format(today=today.isoformat(), weekday=today.strftime("%A"),
                                url=page["url"], markdown=page["markdown"][:MAX_CHARS])
         res = await claude_tool(client, sem, config.EXTRACT_MODEL, prompt, TOOL)

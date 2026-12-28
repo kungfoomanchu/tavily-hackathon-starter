@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ site_name }}{% endblock %}</title>
-  <meta name="description" content="{% block description %}The events in Durham, NC this weekend you would regret missing, ranked by evidence of popularity.{% endblock %}">
+  <meta name="description" content="{% block description %}The events in Raleigh, Durham, Chapel Hill and the rest of the Triangle this weekend you would regret missing, ranked by evidence of popularity.{% endblock %}">
   <link rel="stylesheet" href="{{ root }}style.css">
   <link rel="alternate" type="application/json" href="{{ root }}weekend.json" title="This weekend (JSON)">
   <link rel="alternate" type="application/json" href="{{ root }}plan-ahead.json" title="Plan ahead (JSON)">
@@ -32,6 +32,20 @@
     document.querySelectorAll("[data-show-after]").forEach(function (el) {
       el.hidden = new Date(el.dataset.showAfter) > now;
     });
+    var filter = document.querySelector(".filter");
+    if (filter) {
+      filter.hidden = false;
+      filter.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-area]");
+        if (!btn) return;
+        filter.querySelectorAll("[data-area]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+        document.querySelectorAll(".days > section").forEach(function (day) {
+          var rows = Array.from(day.querySelectorAll("[data-in]"));
+          rows.forEach(function (li) { li.hidden = !!btn.dataset.area && li.dataset.in !== btn.dataset.area; });
+          day.hidden = rows.every(function (li) { return li.hidden; });
+        });
+      });
+    }
     var ended = document.querySelector("[data-all-ended]");
     if (ended) {
       var cards = Array.from(document.querySelectorAll("[data-ends]"));

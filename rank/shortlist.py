@@ -4,20 +4,28 @@ import logging, pathlib, re
 from datetime import datetime, timedelta
 
 import config
-from gather.area import event_in_durham
+from gather.area import event_in_triangle, event_town
 from rank.common import DATA, TZ, args, collapse_repeats, domain, event_end, in_window, load, parse_dt, save, setup_logging, target_weekend
 
 log = logging.getLogger("rank.shortlist")
 SCALE_WORDS = ["festival", "annual", "market", "parade", "stages", "vendors"]
 RECURRENCE_POINTS = {"one_off": 3, "annual": 4, "seasonal": 2, "monthly": 1, "weekly": 0, None: 1}
-BIG_VENUE = re.compile(r"performing arts|\bdpac\b|carolina theat|fletcher hall|lenovo|arena|amphitheat|stadium|coliseum", re.I)
-TICKETED_SITES = ("carolinatheatre.org", "dpacnc.com", "lenovocenter.com")  # venue sites that sell tickets
+BIG_VENUE = re.compile(r"performing arts|\bdpac\b|carolina theat|fletcher hall|lenovo|martin marietta|koka booth|arena|amphitheat|stadium|coliseum", re.I)
+TICKETED_SITES = ("carolinatheatre.org", "dpacnc.com", "lenovocenter.com", "martinmariettacenter.com", "catscradle.com",
+                  "boothamphitheatre.com")  # venue sites that sell tickets
+
+
+# Standing bar and community fixtures: fine to list, rarely worth the cost of research and scoring.
+ROUTINE = re.compile(r"karaoke|trivia|open mic|open play|bingo|yoga|run club|dog walk|book club|storytime|board game|chess|open gym"
+                     r"|happy hour|food (?:pantry|distribution)|tournament|open jam|vinyl night|fitness|\bjam\b", re.I)
 
 
 def prescore(e: dict) -> int:
     text = f"{e['title']} {e.get('description') or ''}".lower()
     return (3 * len({domain(u) for u in e["sources"]}) + RECURRENCE_POINTS.get(e.get("recurrence"), 1)
-            + 2 * sum(w in text for w in SCALE_WORDS))
+            + 2 * sum(w in text for w in SCALE_WORDS)
+            + 2 * bool(BIG_VENUE.search(e["venue"]["name"] or "")) + bool((e.get("cost") or {}).get("min"))
+            - 3 * bool(ROUTINE.search(e["title"])))
 
 
 def looks_ticketed(e: dict) -> bool:
@@ -31,7 +39,7 @@ def looks_ticketed(e: dict) -> bool:
 def build(events: list[dict], weekend_start: str | None, now: datetime) -> dict:
     ws, we = target_weekend(weekend_start, now.date())
     horizon = datetime.combine(now.date() + timedelta(days=config.PLAN_AHEAD_DAYS), datetime.max.time(), TZ)
-    events = [e for e in events if event_in_durham(e) is not False]
+    events = [{**e, "town": event_town(e)} for e in events if event_in_triangle(e) is not False]
     weekend = [e for e in events if in_window(e, ws, we)]
     if not weekend_start:  # live run: drop weekend events that already finished
         weekend = [e for e in weekend if event_end(e) >= now]

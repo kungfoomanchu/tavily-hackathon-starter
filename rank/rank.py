@@ -18,7 +18,7 @@ RUBRIC = {  # signal: (max points, full marks when)
     "track_record": (20, "Prior editions with reported crowds, or several years running."),
     "scale": (15, "The page signals size: street closures, many vendors, multiple stages, large venue."),
     "other_cities": (10, "The act or format drew well elsewhere."),
-    "venue": (5, "The venue is a known draw in Durham."),
+    "venue": (5, "The venue is a known draw in the Triangle."),
 }
 EVIDENCE = {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["claim", "url"],
                                        "properties": {"claim": {"type": "string"}, "url": {"type": "string"}}}}
@@ -30,7 +30,7 @@ SCORE_SCHEMA = {
         "reason": {"type": "string"},
     },
 }
-SYSTEM = """You score Durham, NC events for a guide to the weekend events residents would regret missing.
+SYSTEM = """You score events in the Triangle, NC (Raleigh, Durham, Chapel Hill and nearby towns) for a guide to the weekend events residents would regret missing.
 Score only from the evidence supplied. Never invent crowds, dates, prices or history.
 
 Rubric (signal, max points, full marks when):

@@ -29,10 +29,10 @@ def llms_txt(weekend: dict, plan_ahead: dict, more: dict) -> str:
     out = [
         f"# {config.SITE_NAME}",
         "",
-        "> The events in Durham, NC this weekend you would regret missing, ranked by evidence of popularity,",
+        "> The events in the Triangle, NC this weekend you would regret missing, ranked by evidence of popularity,",
         "> plus ticketed events in the next six weeks that need booking now.",
         "",
-        "Coverage: Durham, North Carolina. The plan-ahead list also includes large Triangle venues. Times are America/New_York.",
+        "Coverage: the Triangle, North Carolina (Raleigh, Durham, Chapel Hill, Cary and nearby towns); `town` says which. Times are America/New_York.",
         "Ranking: each event scores 0-100 on six signals (rarity, coverage, track record, scale, other cities, venue) found with Tavily web search and scored by Claude.",
         f"Every signal above zero cites a source URL in `evidence`; events under {config.MIN_SCORE} are not picks, and at most {config.TOP_N} are listed. Everything else found is under 'More this weekend', unscored.",
         "",
@@ -44,7 +44,7 @@ def llms_txt(weekend: dict, plan_ahead: dict, more: dict) -> str:
         f"- [This weekend]({site_url(LISTS['weekend'][1])}): JSON `{{generated_at, weekend_start, weekend_end, events[]}}`, best first. "
         "Each event has id, title, start/end (ISO 8601 with offset), venue {name, address}, description, category, "
         "commitment (show_up | reserve | plan_ahead), tickets {status, url, checked_at}, score {total, ...}, reason, evidence [{claim, url}].",
-        f"- [More this weekend]({site_url(LISTS['more'][1])}): same shape without score; every other Durham event found, in date order.",
+        f"- [More this weekend]({site_url(LISTS['more'][1])}): same shape without score; every other event found, in date order.",
         f"- [Plan ahead]({site_url(LISTS['plan_ahead'][1])}): same shape; ticketed events, most urgent first.",
         f"- [Weekend calendar feed]({site_url('/weekend.ics')}): iCalendar, subscribable.",
         f"- Event page: {site_url('/event/<id>/')} ; calendar file: {site_url('/event/<id>.ics')}",

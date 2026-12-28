@@ -1,4 +1,4 @@
-"""Run the Durham Weekend pipeline, stages 1 to 6, in order.
+"""Run the Triangle Weekend pipeline, stages 1 to 6, in order.
 
     uv run python run.py                                # full run
     uv run python run.py --use-fixtures                 # skip 1-5, build the site from fixtures/

@@ -1,4 +1,4 @@
-SITE_NAME = "Durham Weekend"
+SITE_NAME = "Triangle Weekend"
 SITE_URL = "https://kungfoomanchu.github.io/tavily-hackathon-starter"  # GitHub Pages, published by web/deploy.sh
 TIMEZONE = "America/New_York"
 EXTRACT_MODEL = "claude-sonnet-5-5"   # high-volume extraction

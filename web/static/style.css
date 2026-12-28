@@ -378,6 +378,9 @@ h2 { font-size: 1.2rem; letter-spacing: -.01em; margin: 2rem 0 .6rem; }
 [hidden] { display: none !important; }
 .stale { color: var(--warn); font-weight: 600; margin: 0 0 .5rem; }
 .more { margin-top: 2.5rem; }
+.filter { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.25rem; }
+.filter small { color: var(--muted); }
+.filter [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
 .more .days { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem 2rem; }
 .more ul { list-style: none; margin: 0; padding: 0; }
 .more li { padding: .6rem 0; border-top: 1px solid var(--line); }

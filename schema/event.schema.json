@@ -17,6 +17,7 @@
         "address": {"type": ["string", "null"]}
       }
     },
+    "town": {"type": ["string", "null"]},
     "description": {"type": ["string", "null"]},
     "category": {"enum": ["market", "festival", "music", "theater", "film", "food", "sports", "talk", "family", "outdoors", "other", null]},
     "tags": {"type": ["array", "null"], "items": {"type": "string"}},
