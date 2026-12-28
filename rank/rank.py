@@ -18,7 +18,7 @@ RUBRIC = {  # signal: (max points, full marks when)
     "track_record": (20, "Prior editions with reported crowds, or several years running."),
     "scale": (15, "The page signals size: street closures, many vendors, multiple stages, large venue."),
     "other_cities": (10, "The act or format drew well elsewhere."),
-    "venue": (5, "The venue is a known draw in Durham."),
+    "venue": (5, "The venue is a known draw in the Triangle."),
 }
 EVIDENCE = {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["claim", "url"],
                                        "properties": {"claim": {"type": "string"}, "url": {"type": "string"}}}}
@@ -30,7 +30,7 @@ SCORE_SCHEMA = {
         "reason": {"type": "string"},
     },
 }
-SYSTEM = """You score Durham, NC events for a guide to the weekend events residents would regret missing.
+SYSTEM = """You score events in the Triangle, NC (Raleigh, Durham, Chapel Hill and nearby towns) for a guide to the weekend events residents would regret missing.
 Score only from the evidence supplied. Never invent crowds, dates, prices or history.
 
 Rubric (signal, max points, full marks when):
@@ -132,13 +132,7 @@ async def run(enriched: dict) -> tuple[dict, dict]:
 
     ranked = sorted((e for e in weekend if (e.get("score") or {}).get("total", 0) >= config.MIN_SCORE),
                     key=lambda e: e["score"]["total"], reverse=True)
-    picks, seen = [], set()  # one card per title: a multi-date run shows its best-scoring date only
-    for e in ranked:
-        t = " ".join(e["title"].lower().split())
-        if t not in seen:
-            seen.add(t)
-            picks.append(e)
-    picks = picks[:config.TOP_N]
+    picks = ranked[:config.TOP_N]  # the shortlist already holds one entry per event
     log.info("weekend: %d scored, %d at or above %d", len(weekend), len(picks), config.MIN_SCORE)
 
     today = now.date().isoformat()

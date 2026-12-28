@@ -5,7 +5,7 @@
     python -m agent.mcp_server --base-url http://localhost:8000
 
 Register with Claude Code:
-    claude mcp add durham-weekend -- python -m agent.mcp_server
+    claude mcp add triangle-weekend -- python -m agent.mcp_server
 
 Tools:
     get_events(list: "weekend" | "plan_ahead", category?, commitment?)
@@ -35,8 +35,8 @@ TOOLS = [
         "name": "get_events",
         "title": "List ranked events",
         "description": (
-            f"Events from {config.SITE_NAME} (Durham, NC). list='weekend' gives this weekend's top picks, best first, "
-            "each with a one-line reason, score and evidence URLs. list='plan_ahead' gives ticketed events in the next "
+            f"Events from {config.SITE_NAME} (the Triangle, NC: Raleigh, Durham, Chapel Hill and nearby). list='weekend' gives this weekend's top picks, best first, "
+            "each with a one-line reason, score and evidence URLs. list='more' gives every other event found this weekend, unscored. list='plan_ahead' gives ticketed events in the next "
             "six weeks, most urgent first. Optional filters: category, commitment."
         ),
         "inputSchema": {
@@ -81,7 +81,7 @@ class Store:
         if not self.local:
             url = self.base_url + LISTS[name][1]
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "durham-weekend-mcp"})
+                req = urllib.request.Request(url, headers={"User-Agent": "triangle-weekend-mcp"})
                 with urllib.request.urlopen(req, timeout=10) as r:
                     return json.load(r)
             except Exception as err:
@@ -135,7 +135,7 @@ def handle(store: Store, msg: dict) -> dict | None:
         return ok({
             "protocolVersion": asked if asked in PROTOCOL_VERSIONS else PROTOCOL_VERSIONS[0],
             "capabilities": {"tools": {"listChanged": False}},
-            "serverInfo": {"name": "durham-weekend", "title": config.SITE_NAME, "version": "0.1.0"},
+            "serverInfo": {"name": "triangle-weekend", "title": config.SITE_NAME, "version": "0.1.0"},
             "instructions": f"Read-only access to {config.SITE_NAME}'s ranked events. Times are {config.TIMEZONE}.",
         })
     if method == "ping":

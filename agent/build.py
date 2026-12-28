@@ -22,6 +22,9 @@ def build(data_dir: str | None = None, out: str = "web/dist") -> int:
     dist = (ROOT / out).resolve()
     weekend = load_list(src, "weekend")
     plan_ahead = load_list(src, "plan_ahead")
+    more = load_list(src, "more")
+    if more["weekend_start"] != weekend["weekend_start"]:  # left over from another weekend
+        more = {**weekend, "events": []}
 
     # one .ics per event on either page (both pages show an "Add to calendar" button)
     seen, failed = set(), 0
@@ -37,7 +40,7 @@ def build(data_dir: str | None = None, out: str = "web/dist") -> int:
                 log.error("skip .ics for %s: %s", e.get("id"), err)
 
     write(dist / "weekend.ics", ics.weekend_ics(weekend))
-    write(dist / "llms.txt", llms.llms_txt(weekend, plan_ahead))
+    write(dist / "llms.txt", llms.llms_txt(weekend, plan_ahead, more))
     log.info("agent build from %s -> %s: %d event .ics, weekend.ics (%d events), llms.txt",
              src.relative_to(ROOT), dist.relative_to(ROOT), len(seen), len(weekend.get("events", [])))
     return failed

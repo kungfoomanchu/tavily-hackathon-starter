@@ -1313,6 +1313,33 @@
     ]
   },
   {
+    "id": "doc-the-halls-2026-12-13",
+    "title": "Doc the Halls",
+    "start": "2026-12-13T00:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Fullsteam",
+      "address": null
+    },
+    "description": "Fullsteam hosts its inaugural \"Doc the Halls\" film festival. The day features two documentaries and two filmmaker conversations.",
+    "category": "film",
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": "one_off",
+    "edition": null,
+    "sources": [
+      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week",
+      "https://indyweek.com/calendar/#/details/doc-the-halls-film-festival/20600351/2026-12-13T16",
+      "https://indyweek.com/calendar/"
+    ]
+  },
+  {
     "id": "durham-craft-holiday-market-2026-12-13",
     "title": "Durham Craft Holiday Market",
     "start": "2026-12-13T00:00:00-05:00",
@@ -1342,33 +1369,6 @@
       "https://triangleonthecheap.com/merry-bright-mordecai-historic-park/",
       "https://triangleonthecheap.com/ncma-after-hours/",
       "https://www.durhamcraftmarket.com/holiday-market.html"
-    ]
-  },
-  {
-    "id": "doc-the-halls-2026-12-13",
-    "title": "Doc the Halls",
-    "start": "2026-12-13T00:00:00-05:00",
-    "end": null,
-    "venue": {
-      "name": "Fullsteam",
-      "address": null
-    },
-    "description": "Fullsteam hosts its inaugural \"Doc the Halls\" film festival. The day features two documentaries and two filmmaker conversations.",
-    "category": "film",
-    "tags": null,
-    "cost": {
-      "free": null,
-      "min": null,
-      "max": null
-    },
-    "commitment": null,
-    "tickets": null,
-    "recurrence": "one_off",
-    "edition": null,
-    "sources": [
-      "https://www.discoverdurham.com/events/things-to-do-in-durham-this-week",
-      "https://indyweek.com/calendar/#/details/doc-the-halls-film-festival/20600351/2026-12-13T16",
-      "https://indyweek.com/calendar/"
     ]
   },
   {
@@ -1770,32 +1770,6 @@
     ]
   },
   {
-    "id": "morning-knitting-and-other-handiwork-2026-12-14",
-    "title": "Morning Knitting and Other Handiwork",
-    "start": "2026-12-14T09:30:00-05:00",
-    "end": "2026-12-14T11:30:00-05:00",
-    "venue": {
-      "name": "North Regional Library - North Meeting Room",
-      "address": "221 Milton Rd"
-    },
-    "description": "Knitters, crocheters, and others who do handiwork are invited to bring a project and questions. Beginners can get tips from an experienced knitter or crocheter.",
-    "category": null,
-    "tags": null,
-    "cost": {
-      "free": null,
-      "min": null,
-      "max": null
-    },
-    "commitment": null,
-    "tickets": null,
-    "recurrence": null,
-    "edition": null,
-    "sources": [
-      "https://durhamcountylibrary.libcal.com/event/15792193",
-      "https://durhamcountylibrary.org/events/"
-    ]
-  },
-  {
     "id": "get-fit-with-style-2026-12-14",
     "title": "Get Fit with Style",
     "start": "2026-12-14T09:30:00-05:00",
@@ -1819,6 +1793,32 @@
     "sources": [
       "https://www.dprplaymore.org/Calendar.aspx?EID=7009&month=12&year=2026&day=12&calType=0",
       "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "morning-knitting-and-other-handiwork-2026-12-14",
+    "title": "Morning Knitting and Other Handiwork",
+    "start": "2026-12-14T09:30:00-05:00",
+    "end": "2026-12-14T11:30:00-05:00",
+    "venue": {
+      "name": "North Regional Library - North Meeting Room",
+      "address": "221 Milton Rd"
+    },
+    "description": "Knitters, crocheters, and others who do handiwork are invited to bring a project and questions. Beginners can get tips from an experienced knitter or crocheter.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/15792193",
+      "https://durhamcountylibrary.org/events/"
     ]
   },
   {
@@ -1900,32 +1900,6 @@
     ]
   },
   {
-    "id": "baby-bookworms-lapsit-storytime-2026-12-14",
-    "title": "Baby Bookworms (Lapsit Storytime)",
-    "start": "2026-12-14T10:00:00-05:00",
-    "end": "2026-12-14T10:30:00-05:00",
-    "venue": {
-      "name": "East Regional Library - Children's Programming Room",
-      "address": "211 Lick Creek Lane"
-    },
-    "description": "Caregivers and their infants can enjoy a lapsit-style storytime with fingerplays, stories, and songs focused on early literacy. It is a chance to meet other caregivers of little ones in the area.",
-    "category": null,
-    "tags": null,
-    "cost": {
-      "free": null,
-      "min": null,
-      "max": null
-    },
-    "commitment": null,
-    "tickets": null,
-    "recurrence": null,
-    "edition": null,
-    "sources": [
-      "https://durhamcountylibrary.libcal.com/event/17562271",
-      "https://durhamcountylibrary.org/events/"
-    ]
-  },
-  {
     "id": "mature-adult-pickleball-2026-12-14",
     "title": "Mature Adult Pickleball",
     "start": "2026-12-14T10:00:00-05:00",
@@ -1949,6 +1923,32 @@
     "sources": [
       "https://www.dprplaymore.org/Calendar.aspx?EID=6915&month=12&year=2026&day=12&calType=0",
       "https://www.dprplaymore.org/calendar.aspx"
+    ]
+  },
+  {
+    "id": "baby-bookworms-lapsit-storytime-2026-12-14",
+    "title": "Baby Bookworms (Lapsit Storytime)",
+    "start": "2026-12-14T10:00:00-05:00",
+    "end": "2026-12-14T10:30:00-05:00",
+    "venue": {
+      "name": "East Regional Library - Children's Programming Room",
+      "address": "211 Lick Creek Lane"
+    },
+    "description": "Caregivers and their infants can enjoy a lapsit-style storytime with fingerplays, stories, and songs focused on early literacy. It is a chance to meet other caregivers of little ones in the area.",
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://durhamcountylibrary.libcal.com/event/17562271",
+      "https://durhamcountylibrary.org/events/"
     ]
   },
   {
@@ -3046,6 +3046,84 @@
     ]
   },
   {
+    "id": "tasting-at-ten-free-coffee-tasting-at-counter-culture-coffee-2026-12-18",
+    "title": "Tasting at Ten -- free coffee tasting at Counter Culture Coffee",
+    "start": "2026-12-18T10:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Counter Culture Coffee Headquarters and Training Center, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/tasting-ten-free-tasting-tour-counter-culture-coffee-hq/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "holiday-food-distribution-in-rolesville-2026-12-18",
+    "title": "Holiday Food Distribution in Rolesville",
+    "start": "2026-12-18T11:00:00-05:00",
+    "end": "2026-12-18T13:00:00-05:00",
+    "venue": {
+      "name": "203 E Young Street, Rolesville",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/holiday-food-distribution-rolesville/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "christmas-at-oak-view-reservations-required-2026-12-18",
+    "title": "Christmas at Oak View --reservations required",
+    "start": "2026-12-18T14:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Historic Oak View County Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-oak-view-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
     "id": "weird-windows-2026-12-18",
     "title": "Weird Windows",
     "start": "2026-12-18T17:00:00-05:00",
@@ -3070,7 +3148,190 @@
       "https://triangleonthecheap.com/weird-windows/",
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "photos-with-santa-at-downtown-cary-park-2026-12-18",
+    "title": "Photos with Santa at Downtown Cary Park",
+    "start": "2026-12-18T17:00:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Downtown Cary Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/santa-downtown-cary-park/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "cary-night-market-2026-12-18",
+    "title": "Cary Night Market",
+    "start": "2026-12-18T17:00:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Downtown Cary Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/cary-night-market/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "durham-foodie-fare-2026-12-18",
+    "title": "Durham Foodie Fare",
+    "start": "2026-12-18T17:30:00-05:00",
+    "end": "2026-12-18T21:30:00-05:00",
+    "venue": {
+      "name": "Durham Central Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/durham-foodie-fare/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "free-holiday-wine-tasting-2026-12-18",
+    "title": "Free Holiday Wine Tasting",
+    "start": "2026-12-18T17:30:00-05:00",
+    "end": "2026-12-18T19:00:00-05:00",
+    "venue": {
+      "name": "Taylor\u2019s Wine Shop",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/free-events-taylors-wine-shop/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "festibull-of-lights-2026-12-18",
+    "title": "Festibull of Lights",
+    "start": "2026-12-18T17:30:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Durham Bulls Athletic Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 12.0,
+      "max": 12.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/festibull-of-lights-durham-bulls-athletic-park/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "lake-myra-christmas-lights-in-wendell-2026-12-18",
+    "title": "Lake Myra Christmas Lights in Wendell",
+    "start": "2026-12-18T17:30:00-05:00",
+    "end": "2026-12-18T22:00:00-05:00",
+    "venue": {
+      "name": "Lake Myra Christmas Lights in Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lake-myra-christmas-lights-wendell/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "piper-lights-in-wake-forest-2026-12-18",
+    "title": "Piper Lights in Wake Forest",
+    "start": "2026-12-18T17:30:00-05:00",
+    "end": "2026-12-18T22:00:00-05:00",
+    "venue": {
+      "name": "Piper Lights, Wake Forest",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/spectacular-christmas-light-display-wake-forest-piper-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3098,7 +3359,8 @@
       "https://triangleonthecheap.com/zeitgeist-gallery-bar/",
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3126,7 +3388,8 @@
       "https://triangleonthecheap.com/third-friday-durham/",
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3155,7 +3418,190 @@
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
       "https://triangleonthecheap.com/ncma-after-hours/",
-      "https://www.facebook.com/permalink.php?story_fbid=pfbid02PprboRWKimns8MMrWs4DydJv4Cj85odTtVxJctuwHQn81zLtLxj3LaXUYtgqkZ19l&id=100085038071167"
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid02PprboRWKimns8MMrWs4DydJv4Cj85odTtVxJctuwHQn81zLtLxj3LaXUYtgqkZ19l&id=100085038071167",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "north-carolina-chinese-lantern-festival-price-varies-2026-12-18",
+    "title": "North Carolina Chinese Lantern Festival (price varies)",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": "2026-12-18T22:00:00-05:00",
+    "venue": {
+      "name": "Koka Booth Amphitheatre",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/discounts-nc-chinese-lantern-festival-cary/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "vinyl-night-2026-12-18",
+    "title": "Vinyl Night",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Sneaky Penguin Brewing Company, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/sneaky-penguin-brewing-co/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "third-friday-open-studio-and-gallery-at-golden-belt-arts-2026-12-18",
+    "title": "Third Friday Open Studio and Gallery at Golden Belt Arts",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Golden Belt Campus, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/golden-belt-arts/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "ugly-christmas-sweater-night-2026-12-18",
+    "title": "Ugly Christmas Sweater Night",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Bearded Bee Brewing Company, Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/bearded-bee-brewing/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "lights-on-the-neuse-take-hayride-to-see-christmas-lights-2026-12-18",
+    "title": "Lights on the Neuse -- take hayride to see Christmas lights",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Boyette Family Farms, Clayton",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 11.0,
+      "max": 11.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lights-on-the-neuse/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "free-christmas-lights-walk-through-at-pope-farms-2026-12-18",
+    "title": "Free Christmas Lights Walk-Through at Pope Farms",
+    "start": "2026-12-18T18:00:00-05:00",
+    "end": "2026-12-18T22:00:00-05:00",
+    "venue": {
+      "name": "Pope Farms, Knightdale",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/pope-farms-christmas-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "dance-with-raleigh-international-folk-dancers-2026-12-18",
+    "title": "Dance with Raleigh International Folk Dancers",
+    "start": "2026-12-18T18:30:00-05:00",
+    "end": "2026-12-18T22:00:00-05:00",
+    "venue": {
+      "name": "Glen Eden Pilot Park, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/raleigh-international-folk-dancers/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3182,7 +3628,34 @@
     "sources": [
       "https://triangleonthecheap.com/west-94th-street-pub/",
       "https://triangleonthecheap.com/santa-willard-rooftop/",
-      "https://triangleonthecheap.com/santa-durham-hotel/"
+      "https://triangleonthecheap.com/santa-durham-hotel/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "third-space-open-mic-night-2026-12-18",
+    "title": "Third Space Open Mic Night",
+    "start": "2026-12-18T19:00:00-05:00",
+    "end": "2026-12-18T21:00:00-05:00",
+    "venue": {
+      "name": "Lanza\u2019s Cafe, Carrboro",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lanzas-cafe-carrboro/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3209,6 +3682,58 @@
     "sources": [
       "https://carolinatheatre.org/the-ben-rector-christmas-tour/",
       "https://carolinatheatre.org/events/"
+    ]
+  },
+  {
+    "id": "vibra-latina-dance-party-with-dj-synko-2026-12-18",
+    "title": "Vibra Latina Dance Party with DJ Synko",
+    "start": "2026-12-18T20:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Durham Beer Garden",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/durham-beer-garden/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
+    ]
+  },
+  {
+    "id": "pub-karaoke-2026-12-18",
+    "title": "Pub Karaoke",
+    "start": "2026-12-18T22:00:00-05:00",
+    "end": "2026-12-18T23:59:00-05:00",
+    "venue": {
+      "name": "West 94th Street Pub, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/west-94th-street-pub/",
+      "https://triangleonthecheap.com/events/view-date/12-18-2026"
     ]
   },
   {
@@ -3266,6 +3791,32 @@
     ]
   },
   {
+    "id": "christmas-cuts-toys-and-food-free-event-2026-12-19",
+    "title": "Christmas Cuts, Toys and Food -- free event",
+    "start": "2026-12-19T08:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "The Bar Ber Shop Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/gro-bar-ber-shop-christmas-cuts/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
     "id": "mature-adult-open-gym-basketball-2026-12-19",
     "title": "Mature Adult Open Gym Basketball",
     "start": "2026-12-19T08:30:00-05:00",
@@ -3318,7 +3869,528 @@
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
       "http://www.durhamcraftmarket.com/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "bethlehem-breakfast-2026-12-19",
+    "title": "Bethlehem Breakfast",
+    "start": "2026-12-19T09:30:00-05:00",
+    "end": "2026-12-19T11:30:00-05:00",
+    "venue": {
+      "name": "Grace Lutheran Church, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/grace-lutheran-church-christmas-children/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "santa-express-at-new-hope-valley-railway-several-start-times-each-day-2026-12-19",
+    "title": "Santa Express at New Hope Valley Railway (several start times each day)",
+    "start": "2026-12-19T09:30:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "New Hope Valley Railway",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 18.61,
+      "max": 18.61
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/santa-train-new-hope-valley/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "holiday-open-house-at-pope-house-museum-2026-12-19",
+    "title": "Holiday Open House at Pope House Museum",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "Pope House, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/holidays-pope-house/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "ncma-loves-anime-bazaar-marketplace-film-beyblade-tournament-more-2026-12-19",
+    "title": "NCMA Loves Anime Bazaar: Marketplace, film, Beyblade Tournament, more...",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T20:00:00-05:00",
+    "venue": {
+      "name": "North Carolina Museum of Art, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 0.0,
+      "max": 12.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/ncma-loves-anime/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "millbrook-united-methodist-church-food-pantry-2026-12-19",
+    "title": "Millbrook United Methodist Church Food Pantry",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T12:00:00-05:00",
+    "venue": {
+      "name": "Millbrook United Methodist Church, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/millbrook-united-methodist-churchs-food-pantry/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "open-farm-at-sunrise-community-farm-center-2026-12-19",
+    "title": "Open Farm at Sunrise Community Farm Center",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T17:00:00-05:00",
+    "venue": {
+      "name": "Sunrise Community Farm Center, Chapel Hill",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 8.0,
+      "max": 8.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/open-farm-sunrise-community-farm-center/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "handcrafted-holiday-market-2026-12-19",
+    "title": "Handcrafted Holiday Market",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T17:00:00-05:00",
+    "venue": {
+      "name": "NC State Fairgrounds",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 7.0,
+      "max": 7.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/triangle-pop-up/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "breakfast-with-santa-including-free-toys-2026-12-19",
+    "title": "Breakfast With Santa, including free toys",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T12:00:00-05:00",
+    "venue": {
+      "name": "Tarboro Road Center, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/holiday-toy-giveaways-raleigh-parks/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "toy-giveaway-with-bull-city-chargers-2026-12-19",
+    "title": "Toy Giveaway with Bull City Chargers",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "Holton Career and Resource Center, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/toy-giveaway-bull-city-chargers/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "toy-and-bike-giveaway-2026-12-19",
+    "title": "Toy and Bike Giveaway",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Trinity United Faith Center Church, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/trinity-united-faith-center-church-toy-giveaway/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "christmas-at-oak-view-reserve-spots-now-2026-12-19",
+    "title": "Christmas at Oak View --reserve spots now",
+    "start": "2026-12-19T10:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Historic Oak View County Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-oak-view-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "sensory-friendly-film-series-zootopia-2026-12-19",
+    "title": "Sensory-Friendly Film Series: Zootopia",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "The Carolina Theatre, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/carolina-theatre-durham-sensory-friendly-film-series/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "historic-raleigh-trolley-tours-1-hour-long-4-start-times-2026-12-19",
+    "title": "Historic Raleigh Trolley Tours (1-hour long; 4 start times)",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "Mordecai Historic Park, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 6.0,
+      "max": 10.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/historic-raleigh-trolley/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "free-guided-tour-of-n-c-state-capitol-three-start-times-11-a-m-1-p-m-and-3-p-m-2026-12-19",
+    "title": "Free Guided Tour of N.C. State Capitol (three start times: 11 a.m., 1 p.m., and 3 p.m.)",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "North Carolina State Capitol, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/tours-north-carolina-state-capitol/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "fenton-makers-market-2026-12-19",
+    "title": "Fenton Makers Market",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "Fenton, Cary",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/fenton-makers-market/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "santa-s-workshop-in-smithfield-2026-12-19",
+    "title": "Santa's Workshop in Smithfield",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "Johnston County Courthouse, Smithfield",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-smithfield/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "grand-opening-of-new-indoor-rock-climbing-wall-at-chapel-hill-community-center-2026-12-19",
+    "title": "Grand Opening of New Indoor Rock Climbing Wall at Chapel Hill Community Center",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T13:00:00-05:00",
+    "venue": {
+      "name": "Chapel Hill Community Center Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/chapel-hill-community-center-climbing-wall/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "visit-cow-sanctuary-2026-12-19",
+    "title": "Visit Cow Sanctuary",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "Brajboro Cow Sanctuary, Chapel Hill",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 0.0,
+      "max": 25.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/brajboro-cow-sanctuary/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "durham-really-really-free-market-2026-12-19",
+    "title": "Durham Really Really Free Market",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T14:00:00-05:00",
+    "venue": {
+      "name": "Orchard Park, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/durham-really-really-free-market/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "pop-up-raleigh-art-vintage-market-2026-12-19",
+    "title": "Pop-Up Raleigh Art & Vintage Market",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T17:00:00-05:00",
+    "venue": {
+      "name": "Trophy on Maywood",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/pop-up-raleigh/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
     ]
   },
   {
@@ -3346,7 +4418,268 @@
       "https://triangleonthecheap.com/bourbon-durham-mystic-farm-distillery/",
       "https://triangleonthecheap.com/santa-willard-rooftop/",
       "https://triangleonthecheap.com/santa-durham-hotel/",
-      "https://www.whatismystic.com/events-2"
+      "https://www.whatismystic.com/events-2",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "free-christmas-toy-giveaway-2026-12-19",
+    "title": "Free Christmas Toy Giveaway",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T14:00:00-05:00",
+    "venue": {
+      "name": "Kingdom Life Church, RDU",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/kingdom-life-church/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "crimey-dealers-toy-giveaway-in-durham-2026-12-19",
+    "title": "Crimey Dealers: Toy giveaway in Durham",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T14:00:00-05:00",
+    "venue": {
+      "name": "Ndia\u2019s Hair Gallery, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/crimey-dealers-toy-giveaway/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "elf-squad-toy-giveaway-2026-12-19",
+    "title": "Elf Squad Toy Giveaway",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "Sgt. Courtney T. Johnson Community Center",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/holiday-toy-giveaways-raleigh-parks/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "meet-santa-at-eno-river-farm-2026-12-19",
+    "title": "Meet Santa at Eno River Farm",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T14:00:00-05:00",
+    "venue": {
+      "name": "Eno River Farm, Hillsborough",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/santa-eno-river-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "ornament-decorating-party-2026-12-19",
+    "title": "Ornament Decorating Party",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "Boxcar Bar + Arcade, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/boxcar-bar-arcade-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "popcorn-peppermint-christmas-party-christmas-cult-classics-and-more-2026-12-19",
+    "title": "Popcorn & Peppermint Christmas Party: Christmas Cult Classics and more",
+    "start": "2026-12-19T12:00:00-05:00",
+    "end": "2026-12-19T23:59:00-05:00",
+    "venue": {
+      "name": "Boxcar Bar and Arcade, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/boxcar-bar-arcade/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "the-people-s-free-market-2026-12-19",
+    "title": "The People's Free Market",
+    "start": "2026-12-19T13:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "venue": {
+      "name": "Phillip R. Wright Community Park, Clayton",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/peoples-free-market-clayton/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "bad-art-club-painted-holiday-giveaways-2026-12-19",
+    "title": "Bad Art Club: Painted Holiday Giveaways",
+    "start": "2026-12-19T14:00:00-05:00",
+    "end": "2026-12-19T17:00:00-05:00",
+    "venue": {
+      "name": "The ArtsCenter, Carrboro",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/bad-art-club/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "an-afternoon-with-black-santa-free-photos-gifts-crafts-and-food-2026-12-19",
+    "title": "An Afternoon with Black Santa -- free photos, gifts, crafts and food",
+    "start": "2026-12-19T14:00:00-05:00",
+    "end": "2026-12-19T16:00:00-05:00",
+    "venue": {
+      "name": "Kappa Center, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/kappa-black-santa/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "christmas-at-oak-view-reservations-required-2026-12-19",
+    "title": "Christmas at Oak View --reservations required",
+    "start": "2026-12-19T14:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Historic Oak View County Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-oak-view-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
     ]
   },
   {
@@ -3376,6 +4709,58 @@
     ]
   },
   {
+    "id": "crimey-dealers-toy-giveaway-in-raleigh-2026-12-19",
+    "title": "Crimey Dealers: Toy giveaway in Raleigh",
+    "start": "2026-12-19T15:00:00-05:00",
+    "end": "2026-12-19T17:00:00-05:00",
+    "venue": {
+      "name": "Wee Bob Mart, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/crimey-dealers-toy-giveaway/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "bonfire-nights-at-pluck-farm-2026-12-19",
+    "title": "Bonfire Nights at Pluck Farm",
+    "start": "2026-12-19T16:00:00-05:00",
+    "end": "2026-12-19T19:00:00-05:00",
+    "venue": {
+      "name": "Steel String Brewery, Pluck Farm (Mebane)",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/steel-string-brewery-pluck-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
     "id": "weird-windows-2026-12-19",
     "title": "Weird Windows",
     "start": "2026-12-19T17:00:00-05:00",
@@ -3400,7 +4785,476 @@
       "https://triangleonthecheap.com/weird-windows/",
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "kwanzaa-poetics-2026-12-19",
+    "title": "Kwanzaa Poetics",
+    "start": "2026-12-19T17:00:00-05:00",
+    "end": "2026-12-19T19:30:00-05:00",
+    "venue": {
+      "name": "Downtown Cary Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/kwanzaa-celebration-cary/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "hillsborough-solstice-celebration-lantern-walk-and-market-free-but-10-donation-s-2026-12-19",
+    "title": "Hillsborough Solstice Celebration Lantern Walk and Market (free, but $10 donation suggested; registration required)",
+    "start": "2026-12-19T17:00:00-05:00",
+    "end": "2026-12-19T20:00:00-05:00",
+    "venue": {
+      "name": "Eno River Farmers Market, Hillsborough",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/solstice-celebration-lantern-walk/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "raleigh-twilight-market-2026-12-19",
+    "title": "Raleigh Twilight Market",
+    "start": "2026-12-19T17:30:00-05:00",
+    "end": "2026-12-19T21:30:00-05:00",
+    "venue": {
+      "name": "Smoky Hollow, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/raleigh-twilight-market/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "festibull-of-lights-2026-12-19",
+    "title": "Festibull of Lights",
+    "start": "2026-12-19T17:30:00-05:00",
+    "end": "2026-12-19T21:00:00-05:00",
+    "venue": {
+      "name": "Durham Bulls Athletic Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 12.0,
+      "max": 12.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/festibull-of-lights-durham-bulls-athletic-park/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "lake-myra-christmas-lights-in-wendell-2026-12-19",
+    "title": "Lake Myra Christmas Lights in Wendell",
+    "start": "2026-12-19T17:30:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Lake Myra Christmas Lights in Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lake-myra-christmas-lights-wendell/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "piper-lights-in-wake-forest-2026-12-19",
+    "title": "Piper Lights in Wake Forest",
+    "start": "2026-12-19T17:30:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Piper Lights, Wake Forest",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/spectacular-christmas-light-display-wake-forest-piper-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "north-carolina-chinese-lantern-festival-price-varies-2026-12-19",
+    "title": "North Carolina Chinese Lantern Festival (price varies)",
+    "start": "2026-12-19T18:00:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Koka Booth Amphitheatre",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/discounts-nc-chinese-lantern-festival-cary/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "lights-on-the-neuse-take-hayride-to-see-christmas-lights-2026-12-19",
+    "title": "Lights on the Neuse -- take hayride to see Christmas lights",
+    "start": "2026-12-19T18:00:00-05:00",
+    "end": "2026-12-19T21:00:00-05:00",
+    "venue": {
+      "name": "Boyette Family Farms, Clayton",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 11.0,
+      "max": 11.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lights-on-the-neuse/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "free-christmas-lights-walk-through-at-pope-farms-2026-12-19",
+    "title": "Free Christmas Lights Walk-Through at Pope Farms",
+    "start": "2026-12-19T18:00:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Pope Farms, Knightdale",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/pope-farms-christmas-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "live-music-intervallum-2026-12-19",
+    "title": "Live Music: Intervallum",
+    "start": "2026-12-19T18:00:00-05:00",
+    "end": "2026-12-19T20:00:00-05:00",
+    "venue": {
+      "name": "Compass Rose Brewery, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/compass-rose-brewery/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "live-music-2026-12-19",
+    "title": "Live Music",
+    "start": "2026-12-19T18:00:00-05:00",
+    "end": "2026-12-19T21:00:00-05:00",
+    "venue": {
+      "name": "Fortnight Brewing, Wake Forest",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/fortnight-brewing-wake-forest/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "giant-robot-fight-club-2026-12-19",
+    "title": "Giant Robot Fight Club",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": "2026-12-20T17:30:00-05:00",
+    "venue": {
+      "name": "The Common Market, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/giant-robot-fight-club/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "santa-at-lake-myra-christmas-lights-2026-12-19",
+    "title": "Santa at Lake Myra Christmas Lights",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": "2026-12-19T21:00:00-05:00",
+    "venue": {
+      "name": "Lake Myra Christmas Lights in Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lake-myra-christmas-lights-wendell/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "ugly-sweater-karaoke-night-2026-12-19",
+    "title": "Ugly Sweater Karaoke Night",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Sneaky Penguin Brewing Company, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/sneaky-penguin-brewing-co/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "holiday-cookie-swap-and-ugly-christmas-sweater-contest-2026-12-19",
+    "title": "Holiday Cookie Swap and Ugly Christmas Sweater Contest",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Bar Mutiny, Chapel Hill",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/bar-mutiny-chapel-hill/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "karaoke-2026-12-19",
+    "title": "Karaoke",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": "2026-12-19T22:00:00-05:00",
+    "venue": {
+      "name": "Crank Arm Brewing, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/crank-arm-brewing-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "live-music-2026-12-19-2",
+    "title": "Live Music",
+    "start": "2026-12-19T19:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Bearded Bee Brewing Company, Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/bearded-bee-brewing/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "black-nativity-durham-2026-12-19",
+    "title": "Black Nativity Durham",
+    "start": "2026-12-19T19:30:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Hillside High School, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 22.83,
+      "max": 22.83
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/black-nativity-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
     ]
   },
   {
@@ -3426,6 +5280,84 @@
     "edition": null,
     "sources": [
       "https://triangleonthecheap.com/sacred-grounds-coffee/"
+    ]
+  },
+  {
+    "id": "sacred-grounds-coffeehouse-concert-2026-12-19",
+    "title": "Sacred Grounds Coffeehouse Concert",
+    "start": "2026-12-19T19:30:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Sacred Grounds Coffeehouse, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/sacred-grounds-coffee/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "ugly-christmas-sweater-party-2026-12-19",
+    "title": "Ugly Christmas Sweater Party",
+    "start": "2026-12-19T20:00:00-05:00",
+    "end": "2026-12-19T23:59:00-05:00",
+    "venue": {
+      "name": "Boxcar Bar + Arcade, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/boxcar-bar-arcade-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
+    ]
+  },
+  {
+    "id": "karaoke-2026-12-19-2",
+    "title": "Karaoke",
+    "start": "2026-12-19T20:00:00-05:00",
+    "end": "2026-12-19T23:00:00-05:00",
+    "venue": {
+      "name": "Compass Rose Brewery, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/compass-rose-brewery/",
+      "https://triangleonthecheap.com/events/view-date/12-19-2026"
     ]
   },
   {
@@ -3456,6 +5388,84 @@
     ]
   },
   {
+    "id": "naughty-or-nice-brunch-2026-12-20",
+    "title": "Naughty or Nice Brunch",
+    "start": "2026-12-20T10:00:00-05:00",
+    "end": "2026-12-20T14:00:00-05:00",
+    "venue": {
+      "name": "Crooked Hammock Brewery, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/crooked-hammock-brewery/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "handcrafted-holiday-market-2026-12-20",
+    "title": "Handcrafted Holiday Market",
+    "start": "2026-12-20T10:00:00-05:00",
+    "end": "2026-12-20T15:00:00-05:00",
+    "venue": {
+      "name": "NC State Fairgrounds",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 7.0,
+      "max": 7.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/triangle-pop-up/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "yoga-and-brews-2026-12-20",
+    "title": "Yoga and Brews",
+    "start": "2026-12-20T11:00:00-05:00",
+    "end": "2026-12-20T12:00:00-05:00",
+    "venue": {
+      "name": "Lonerider Wake Forest Hideout & Distillery",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 5.0,
+      "max": 10.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lonerider-wake-forest/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
     "id": "phone-free-fun-2026-12-20",
     "title": "Phone-Free Fun",
     "start": "2026-12-20T11:00:00-05:00",
@@ -3479,6 +5489,500 @@
     "sources": [
       "https://www.facebook.com/events/1444353300332835/",
       "https://triangleonthecheap.com/glass-jug-downtown-durham/"
+    ]
+  },
+  {
+    "id": "phone-free-fun-2026-12-20-2",
+    "title": "Phone-Free Fun",
+    "start": "2026-12-20T11:00:00-05:00",
+    "end": "2026-12-20T21:00:00-05:00",
+    "venue": {
+      "name": "The Glass Jug Downtown Durham Taproom",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/glass-jug-downtown-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "the-royal-vault-sports-card-show-trade-day-2026-12-20",
+    "title": "The Royal Vault Sports Card Show & Trade Day",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T18:00:00-05:00",
+    "venue": {
+      "name": "Royal Cuts Barbershop, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/royal-vault/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "visit-cow-sanctuary-2026-12-20",
+    "title": "Visit Cow Sanctuary",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T16:00:00-05:00",
+    "venue": {
+      "name": "Brajboro Cow Sanctuary, Chapel Hill",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 0.0,
+      "max": 25.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/brajboro-cow-sanctuary/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "morgan-street-sessions-2026-12-20",
+    "title": "Morgan Street Sessions",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T16:00:00-05:00",
+    "venue": {
+      "name": "Morgan Street Food Hall & Market, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/morgan-street-sessions/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "hillsborough-really-really-free-market-2026-12-20",
+    "title": "Hillsborough Really Really Free Market",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T14:00:00-05:00",
+    "venue": {
+      "name": "Gold Park, Hillsborough",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/hillsborough-really-really-free-market/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "ugly-sweater-holiday-hangout-2026-12-20",
+    "title": "Ugly Sweater Holiday Hangout",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T20:00:00-05:00",
+    "venue": {
+      "name": "Steel String Brewery, Pluck Farm (Mebane)",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/steel-string-brewery-pluck-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "ugly-sweater-holiday-hangout-carrboro-location-2026-12-20",
+    "title": "Ugly Sweater Holiday Hangout (Carrboro location)",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T23:00:00-05:00",
+    "venue": {
+      "name": "Steel String Brewery, Carrboro",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/steel-string-brewery-carrboro/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "camp-keckly-family-day-2026-12-20",
+    "title": "Camp Keckly Family Day",
+    "start": "2026-12-20T13:00:00-05:00",
+    "end": "2026-12-20T16:00:00-05:00",
+    "venue": {
+      "name": "The Elizabeth Keckly Center at the Burwell School",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/burwell-school-historic-site/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "pints-priority-mtg-commander-meetup-2026-12-20",
+    "title": "Pints & Priority: MTG Commander Meetup",
+    "start": "2026-12-20T13:00:00-05:00",
+    "end": "2026-12-20T16:00:00-05:00",
+    "venue": {
+      "name": "The Beerded Lady Bottle Shop, Garner",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/beerded-lady-bottle-shop-garner/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "free-air-hockey-tournament-2026-12-20",
+    "title": "Free air hockey tournament",
+    "start": "2026-12-20T13:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Super Rad Retro Lounge Arcade Bar, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/super-rad-retro-lounge/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "open-play-american-mahjong-2026-12-20",
+    "title": "Open Play American Mahjong",
+    "start": "2026-12-20T13:00:00-05:00",
+    "end": "2026-12-20T15:30:00-05:00",
+    "venue": {
+      "name": "Hops & Flower, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/durham-mahjong/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "paws-and-pints-group-dog-walk-2026-12-20",
+    "title": "Paws and Pints Group Dog Walk",
+    "start": "2026-12-20T14:00:00-05:00",
+    "end": "2026-12-20T16:00:00-05:00",
+    "venue": {
+      "name": "Crank Arm Brewing, Durham",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/crank-arm-brewing-durham/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "christmas-at-oak-view-reservations-required-2026-12-20",
+    "title": "Christmas at Oak View --reservations required",
+    "start": "2026-12-20T14:00:00-05:00",
+    "end": null,
+    "venue": {
+      "name": "Historic Oak View County Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-oak-view-farm/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "open-mic-2026-12-20",
+    "title": "Open Mic",
+    "start": "2026-12-20T14:00:00-05:00",
+    "end": "2026-12-20T17:00:00-05:00",
+    "venue": {
+      "name": "Oaklyn Springs Brewery, Fuquay-Varina",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/oaklyn-springs-brewery-north-main-street/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "annual-holiday-celebration-granny-claus-and-santa-s-little-helpers-toy-giveaway-2026-12-20",
+    "title": "Annual Holiday Celebration: Granny Claus and Santa's Little Helpers Toy Giveaway",
+    "start": "2026-12-20T15:00:00-05:00",
+    "end": "2026-12-20T18:00:00-05:00",
+    "venue": {
+      "name": "Worthdale Park and Community Center, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/holiday-toy-giveaways-raleigh-parks/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "santa-s-workshop-in-smithfield-2026-12-20",
+    "title": "Santa's Workshop in Smithfield",
+    "start": "2026-12-20T15:00:00-05:00",
+    "end": "2026-12-20T19:00:00-05:00",
+    "venue": {
+      "name": "Johnston County Courthouse, Smithfield",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/christmas-smithfield/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "open-mic-night-2026-12-20",
+    "title": "Open Mic Night",
+    "start": "2026-12-20T15:00:00-05:00",
+    "end": "2026-12-20T18:00:00-05:00",
+    "venue": {
+      "name": "Gizmo Brew Works, Raleigh",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/gizmo-brew-works/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "free-tubachristmas-concert-2026-12-20",
+    "title": "Free TubaChristmas concert",
+    "start": "2026-12-20T16:00:00-05:00",
+    "end": "2026-12-20T17:00:00-05:00",
+    "venue": {
+      "name": "St. Andrew The Apostle Catholic Church, Apex",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/tubachristmas/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "bluegrass-open-jam-2026-12-20",
+    "title": "Bluegrass Open Jam",
+    "start": "2026-12-20T16:00:00-05:00",
+    "end": "2026-12-20T19:00:00-05:00",
+    "venue": {
+      "name": "Bond Brothers Eastside, Cary",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/bond-brothers-eastside-cary/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
     ]
   },
   {
@@ -3506,7 +6010,164 @@
       "https://triangleonthecheap.com/weird-windows/",
       "https://triangleonthecheap.com/liberty-arts/",
       "https://triangleonthecheap.com/ackland-2nd-friday/",
-      "https://triangleonthecheap.com/ncma-after-hours/"
+      "https://triangleonthecheap.com/ncma-after-hours/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "piper-lights-in-wake-forest-2026-12-20",
+    "title": "Piper Lights in Wake Forest",
+    "start": "2026-12-20T17:30:00-05:00",
+    "end": "2026-12-20T21:00:00-05:00",
+    "venue": {
+      "name": "Piper Lights, Wake Forest",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/spectacular-christmas-light-display-wake-forest-piper-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "festibull-of-lights-2026-12-20",
+    "title": "Festibull of Lights",
+    "start": "2026-12-20T17:30:00-05:00",
+    "end": "2026-12-20T21:00:00-05:00",
+    "venue": {
+      "name": "Durham Bulls Athletic Park",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 12.0,
+      "max": 12.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/festibull-of-lights-durham-bulls-athletic-park/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "lake-myra-christmas-lights-in-wendell-2026-12-20",
+    "title": "Lake Myra Christmas Lights in Wendell",
+    "start": "2026-12-20T17:30:00-05:00",
+    "end": "2026-12-20T22:00:00-05:00",
+    "venue": {
+      "name": "Lake Myra Christmas Lights in Wendell",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lake-myra-christmas-lights-wendell/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "north-carolina-chinese-lantern-festival-price-varies-2026-12-20",
+    "title": "North Carolina Chinese Lantern Festival (price varies)",
+    "start": "2026-12-20T18:00:00-05:00",
+    "end": "2026-12-20T22:00:00-05:00",
+    "venue": {
+      "name": "Koka Booth Amphitheatre",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": null,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/discounts-nc-chinese-lantern-festival-cary/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "lights-on-the-neuse-take-hayride-to-see-christmas-lights-2026-12-20",
+    "title": "Lights on the Neuse -- take hayride to see Christmas lights",
+    "start": "2026-12-20T18:00:00-05:00",
+    "end": "2026-12-20T20:00:00-05:00",
+    "venue": {
+      "name": "Boyette Family Farms, Clayton",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": false,
+      "min": 11.0,
+      "max": 11.0
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/lights-on-the-neuse/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
+    ]
+  },
+  {
+    "id": "free-christmas-lights-walk-through-at-pope-farms-2026-12-20",
+    "title": "Free Christmas Lights Walk-Through at Pope Farms",
+    "start": "2026-12-20T18:00:00-05:00",
+    "end": "2026-12-20T22:00:00-05:00",
+    "venue": {
+      "name": "Pope Farms, Knightdale",
+      "address": null
+    },
+    "description": null,
+    "category": null,
+    "tags": null,
+    "cost": {
+      "free": true,
+      "min": null,
+      "max": null
+    },
+    "commitment": null,
+    "tickets": null,
+    "recurrence": null,
+    "edition": null,
+    "sources": [
+      "https://triangleonthecheap.com/pope-farms-christmas-lights/",
+      "https://triangleonthecheap.com/events/view-date/12-20-2026"
     ]
   },
   {

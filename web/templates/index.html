@@ -3,7 +3,8 @@
 {% block content %}
 <section class="hero">
   {% if weekend_label %}<p class="eyebrow">{{ weekend_label }}</p>{% endif %}
-  <h1>This weekend in Durham</h1>
+  <h1>This weekend in the Triangle</h1>
+  {% if weekend_end %}<p class="stale" data-show-after="{{ weekend_end }}T23:59:59-05:00" hidden>This weekend has passed. The next list is not up yet.</p>{% endif %}
   <p class="intro">The events you would regret missing, ranked by evidence: press coverage, past editions, and scale. Friday 5 PM to Sunday night.</p>
 </section>
 {% if events %}
@@ -14,5 +15,34 @@
 </div>
 {% else %}
 <p class="empty">Nothing cleared the bar this weekend yet. Check <a href="{{ root }}plan-ahead/">plan ahead</a>.</p>
+{% endif %}
+{% if more_days %}
+<section class="more" aria-labelledby="more-heading">
+  <h2 id="more-heading">Everything else we found</h2>
+  <p class="intro">{{ more_count }} more events around the Triangle this weekend, by day. These are not ranked.</p>
+  {% if areas | length > 1 %}
+  <p class="filter" role="group" aria-label="Filter by area" hidden>
+    <button class="btn" type="button" data-area="" aria-pressed="true">Everywhere</button>
+    {% for name, count in areas %}
+    <button class="btn" type="button" data-area="{{ name }}" aria-pressed="false">{{ name }} <small>{{ count }}</small></button>
+    {% endfor %}
+  </p>
+  {% endif %}
+  <div class="days">
+  {% for day in more_days %}
+  <section>
+    <h3>{{ day.label }}</h3>
+    <ul>
+      {% for e in day.events %}
+      <li data-in="{{ e.area }}">
+        <a href="{{ e.sources[0] }}" rel="noopener">{{ e.title }}</a>
+        <span class="meta">{{ [e.time, e.place if e.venue.name != "Unknown venue", e.cost_text, "also " ~ e.also if e.also] | select | join(" · ") }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  </div>
+</section>
 {% endif %}
 {% endblock %}

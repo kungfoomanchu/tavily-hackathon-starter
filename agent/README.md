@@ -4,11 +4,11 @@
 
 - `event/<id>.ics`: one per event in `weekend.json` and `plan_ahead.json`
 - `weekend.ics`: subscribable feed of this weekend's picks
-- `llms.txt`: what the site is, how ranking works, data URLs, and this weekend's list
+- `llms.txt` (also lists the unscored `more.json` events): what the site is, how ranking works, data URLs, and this weekend's list
 
 `python -m agent.check [https://deployed-url]` checks a built `web/dist/` (or the live site) for missing pages, missing `.ics` files, time mismatches and stale `generated_at`.
 
-`python -m agent.mcp_server [--local | --base-url URL]` is a read-only MCP server (stdio, standard library only) with `get_events(list, category?, commitment?)` and `get_event(id)`. Add it to Claude Code with `claude mcp add durham-weekend -- python -m agent.mcp_server`.
+`python -m agent.mcp_server [--local | --base-url URL]` is a read-only MCP server (stdio, standard library only) with `get_events(list, category?, commitment?)` and `get_event(id)`. Add it to Claude Code with `claude mcp add triangle-weekend -- python -m agent.mcp_server`.
 
 Demo checklist and script: [DEMO.md](DEMO.md).
 

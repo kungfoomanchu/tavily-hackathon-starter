@@ -1,8 +1,8 @@
-# SPEC: Durham Weekend
+# SPEC: Triangle Weekend
 
-A site that tells Durham, NC residents the ten events this weekend they would regret missing, and which upcoming events need tickets now. Events are ranked by evidence of popularity. The site is built to be read by AI agents as well as people.
+A site that tells residents of the Triangle, NC the ten events this weekend they would regret missing, and which upcoming events need tickets now. Events are ranked by evidence of popularity. The site is built to be read by AI agents as well as people.
 
-"Durham Weekend" is a placeholder name. Keep it in one config constant.
+"Triangle Weekend" is a placeholder name. Keep it in one config constant.
 
 ## How to use this file
 
@@ -29,7 +29,7 @@ How this project meets it:
 | Must | Pipeline from sources to ranked JSON; "This weekend" page with top ten and reasons; `weekend.json`; per-event `.ics` |
 | Should | "Plan ahead" page (next six weeks, ticketed); coarse ticket status; `llms.txt`; schema.org JSON-LD; "Copy for agent" button; `weekend.ics` feed |
 | Stretch | MCP server; Tavily research briefs for top three; back-test against a past weekend |
-| Out | User accounts; personal taste profiles; exact ticket counts; venue star ratings; areas outside Durham (except large Triangle venues on the plan-ahead page) |
+| Out | User accounts; personal taste profiles; exact ticket counts; venue star ratings; areas outside the Triangle |
 
 ## Stack
 
@@ -54,7 +54,7 @@ Never write keys into code or commit them. Read from the environment.
 ### Config (`config.py`)
 
 ```python
-SITE_NAME = "Durham Weekend"
+SITE_NAME = "Triangle Weekend"
 TIMEZONE = "America/New_York"
 EXTRACT_MODEL = "claude-sonnet-5-5"   # high-volume extraction; confirm ID is available
 SCORE_MODEL = "claude-opus-5-5"       # scoring and reasons; confirm ID is available
@@ -233,8 +233,8 @@ Owns stages 3 to 5. Develop against `fixtures/events.json` until Lane 1 delivers
 
 | Purpose | Call |
 | --- | --- |
-| Track record | `search("<title> Durham <previous year>", search_depth="advanced", max_results=5)` |
-| Coverage | `search("<title> Durham", start_date=<today>, max_results=10)`; count distinct domains |
+| Track record | `search("<title> <town> <previous year>", search_depth="advanced", max_results=5)` |
+| Coverage | `search("<title> <town>", start_date=<today>, max_results=10)`; count distinct domains |
 | Other cities | `search("<title or act> attendance OR review", exclude_domains=[<local source domains>])`; only for touring acts and franchise formats |
 
 - Run searches concurrently with `AsyncTavilyClient`.
@@ -251,7 +251,7 @@ Claude assigns each sub-score with evidence. Code sums them into `score.total`.
 | `track_record` | 20 | Prior editions with reported crowds, or several years running |
 | `scale` | 15 | Page signals size: street closures, many vendors, multiple stages, large venue |
 | `other_cities` | 10 | The act or format drew well elsewhere |
-| `venue` | 5 | Venue is a known draw in Durham |
+| `venue` | 5 | Venue is a known draw in the Triangle |
 
 Prompt rules:
 
@@ -276,10 +276,10 @@ Owns the HTML generator and deployment. Develop against `fixtures/weekend.json` 
 
 | URL | Content |
 | --- | --- |
-| `/` | "This weekend": ranked cards |
+| `/` | "This weekend": ranked cards, then every other event found, by day |
 | `/plan-ahead/` | Ticketed events for the next six weeks |
 | `/event/<id>/` | Full details, evidence links, score breakdown, source list |
-| `/weekend.json`, `/plan-ahead.json` | Copies of the data files, served as-is |
+| `/weekend.json`, `/more.json`, `/plan-ahead.json` | Copies of the data files. `more.json` holds the weekend's other events, unscored |
 
 Each event card shows: rank, title, day and time, venue, `reason`, commitment badge, ticket badge with "checked <time>", and buttons.
 

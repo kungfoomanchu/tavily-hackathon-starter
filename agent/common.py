@@ -14,7 +14,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TZ = ZoneInfo(config.TIMEZONE)
 
 # data file name -> served URL path (spec: plan_ahead.json is served as /plan-ahead.json)
-LISTS = {"weekend": ("weekend.json", "/weekend.json"), "plan_ahead": ("plan_ahead.json", "/plan-ahead.json")}
+LISTS = {"weekend": ("weekend.json", "/weekend.json"), "more": ("more.json", "/more.json"),
+         "plan_ahead": ("plan_ahead.json", "/plan-ahead.json")}
 
 
 def site_url(path: str = "") -> str:

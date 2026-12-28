@@ -58,11 +58,11 @@
 {% endmacro %}
 
 {% macro card(e, root, rank=None, featured=False) %}
-<article class="card{% if featured %} featured{% endif %}">
+<article class="card{% if featured %} featured{% endif %}"{% if e.ends_at %} data-ends="{{ e.ends_at }}"{% endif %}>
   <a class="cover-link" href="{{ root }}event/{{ e.id }}/" tabindex="-1" aria-hidden="true">{{ cover(e, rank) }}</a>
   <div class="body">
     <h2><a href="{{ root }}event/{{ e.id }}/">{{ e.title }}</a></h2>
-    <p class="meta">{{ e.when }} · {{ e.venue.name }}</p>
+    <p class="meta">{{ e.when }} · {{ e.place }}</p>
     {% if e.reason %}<p class="reason">{{ e.reason }}</p>{% endif %}
     {% if e.onsale_text %}<p class="meta">On sale {{ e.onsale_text }}</p>{% endif %}
     {{ badges(e) }}
