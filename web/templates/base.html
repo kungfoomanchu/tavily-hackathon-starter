@@ -24,9 +24,20 @@
   </main>
   <footer class="site">
     <p>Updated <time datetime="{{ generated_iso or '' }}">{{ generated_at }}</time> (Eastern).</p>
-    <p>For agents: <a href="{{ root }}weekend.json">weekend.json</a> · <a href="{{ root }}plan-ahead.json">plan-ahead.json</a> · <a href="{{ root }}llms.txt">llms.txt</a></p>
+    <p>For agents: <a href="{{ root }}weekend.json">weekend.json</a> · <a href="{{ root }}more.json">more.json</a> · <a href="{{ root }}plan-ahead.json">plan-ahead.json</a> · <a href="{{ root }}llms.txt">llms.txt</a></p>
   </footer>
   <script>
+    // Pages are built once per run: say so when the weekend is over, and drop plan-ahead events that have ended.
+    var now = new Date();
+    document.querySelectorAll("[data-show-after]").forEach(function (el) {
+      el.hidden = new Date(el.dataset.showAfter) > now;
+    });
+    var ended = document.querySelector("[data-all-ended]");
+    if (ended) {
+      var cards = Array.from(document.querySelectorAll("[data-ends]"));
+      cards.forEach(function (el) { el.hidden = new Date(el.dataset.ends) < now; });
+      ended.hidden = cards.some(function (el) { return !el.hidden; });
+    }
     document.addEventListener("click", function (e) {
       var btn = e.target.closest("[data-copy]");
       if (!btn) return;

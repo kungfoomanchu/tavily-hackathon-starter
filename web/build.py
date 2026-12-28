@@ -5,9 +5,9 @@ Usage:
     python -m web.build --use-fixtures   # force fixtures/
     python -m web.build --data-dir data --out web/dist
 
-Reads weekend.json and plan_ahead.json and writes:
+Reads weekend.json, more.json (optional) and plan_ahead.json and writes:
     index.html, plan-ahead/index.html, event/<id>/index.html,
-    weekend.json, plan-ahead.json, style.css
+    weekend.json, more.json, plan-ahead.json, style.css
 
 The build overwrites its own files and leaves everything else in the output
 folder alone, so Lane 4's .ics, llms.txt and other files survive a rebuild.
@@ -77,10 +77,15 @@ def no_time(dt: datetime) -> bool:
     return dt.hour == 0 and dt.minute == 0
 
 
-def fmt_when(event: dict) -> str:
+def fmt_when(event: dict, shown_from: datetime | None = None) -> str:
     start, end = parse_dt(event.get("start")), parse_dt(event.get("end"))
     if not start:
         return "Date unknown"
+    if shown_from and end and start.date() < shown_from.date() <= end.date():
+        return f"Through {fmt_day(end)}"  # already running: the opening date no longer helps
+    others = [fmt_day(d) for d in map(parse_dt, event.get("dates") or []) if d and d.date() != start.date()]
+    if others:
+        return f"{fmt_when({**event, 'dates': None})}; also {', '.join(dict.fromkeys(others))}"
     if no_time(start):
         if end and end.date() > start.date():
             return f"{fmt_day(start)} – {fmt_day(end)}, time not listed"
@@ -89,6 +94,20 @@ def fmt_when(event: dict) -> str:
     if end:
         text += f" – {fmt_time(end)}" if end.date() == start.date() else f" – {fmt_day(end)}, {fmt_time(end)}"
     return text
+
+
+def ends_at(event: dict) -> str | None:
+    """When the event's last date is over, for hiding it on a page built earlier. No time listed: end of that day."""
+    start, end = parse_dt(event.get("start")), parse_dt(event.get("end"))
+    if not start:
+        return None
+    last = max([d for d in map(parse_dt, event.get("dates") or []) if d], default=start)
+    if last > start:
+        end = last + (end - start) if end else None
+    final = end or last
+    if no_time(final):
+        return final.replace(hour=23, minute=59, second=59).isoformat()
+    return (end or last + DEFAULT_DURATION).isoformat()
 
 
 def fmt_stamp(value: str | None) -> str:
@@ -169,11 +188,13 @@ def decorate(event: dict, shown_from: datetime | None = None) -> dict:
     """Add display-only fields. The source event dict is not modified.
 
     shown_from: for a multi-day event that began earlier, the cover's date chip
-    shows this date instead (the weekend's Friday on the weekend page).
+    shows this date instead (the weekend's Friday on the weekend page, the build date on
+    plan ahead), and its time line reads "Through <last day>".
     """
     tickets = event.get("tickets") or {}
     score = event.get("score") or {}
     start = parse_dt(event.get("start"))
+    when = fmt_when(event, shown_from)
     if start and shown_from and start.date() < shown_from.date():
         start = shown_from
     category = event.get("category") if event.get("category") in CATEGORY_LABELS else "other"
@@ -184,7 +205,8 @@ def decorate(event: dict, shown_from: datetime | None = None) -> dict:
         "date_month": f"{start:%b}" if start else "",
         "date_day": str(start.day) if start else "",
         "date_weekday": f"{start:%a}" if start else "",
-        "when": fmt_when(event),
+        "when": when,
+        "ends_at": ends_at(event),
         "cost_text": fmt_cost(event.get("cost")),
         "venue_text": venue_text(event),
         "commitment_label": COMMITMENT_LABELS.get(event.get("commitment") or ""),
@@ -227,9 +249,28 @@ def weekend_label(data: dict) -> str | None:
     return f"{start:%b} {start.day} – {end:%b} {end.day}, {end.year}"
 
 
+def by_day(events: list[dict], weekend: dict) -> list[dict]:
+    """Group the unscored events under Friday, Saturday and Sunday; a run already open goes under Friday."""
+    friday = parse_dt(weekend.get("weekend_start"))
+    days: dict = {}
+    for e in events:
+        start = parse_dt(e["start"])
+        shown = friday if friday and start.date() < friday.date() else start
+        row = decorate(e, friday)
+        row["time"] = row["when"] if row["when"].startswith("Through") else "" if no_time(start) else fmt_time(start)
+        row["also"] = ", ".join(dict.fromkeys(f"{d:%a}" for d in map(parse_dt, e.get("dates") or [])
+                                              if d and d.date() != start.date()))
+        days.setdefault(shown.date(), []).append(row)
+    return [{"label": f"{d:%A}, {d:%B} {d.day}", "events": sorted(rows, key=lambda r: (not r["time"], r["start"][11:16]))}
+            for d, rows in sorted(days.items())]
+
+
 def build(data_dir: Path, out: Path) -> None:
     weekend = load(data_dir / "weekend.json")
     plan = load(data_dir / "plan_ahead.json")
+    more = load(data_dir / "more.json") if (data_dir / "more.json").exists() else {}
+    if more.get("weekend_start") != weekend.get("weekend_start"):  # left over from another weekend
+        more = {**weekend, "events": []}
 
     env = Environment(
         loader=FileSystemLoader([str(WEB / "templates"), str(ROOT / "agent" / "templates")]),
@@ -248,12 +289,13 @@ def build(data_dir: Path, out: Path) -> None:
     shutil.copyfile(WEB / "static" / "style.css", out / "style.css")
 
     weekend_events = [decorate(e, parse_dt(weekend.get("weekend_start"))) for e in weekend.get("events", [])]
-    plan_events = [decorate(e) for e in plan.get("events", [])]
+    plan_events = [decorate(e, parse_dt(plan.get("generated_at"))) for e in plan.get("events", [])]
 
     write(out / "index.html", env.get_template("index.html").render(
         **common, root="./", page="weekend", events=weekend_events,
         generated_at=fmt_stamp(weekend.get("generated_at")), generated_iso=weekend.get("generated_at"),
-        weekend_label=weekend_label(weekend),
+        weekend_label=weekend_label(weekend), weekend_end=weekend.get("weekend_end"),
+        more_days=by_day(more["events"], weekend), more_count=len(more["events"]),
     ))
     write(out / "plan-ahead" / "index.html", env.get_template("plan_ahead.html").render(
         **common, root="../", page="plan", events=plan_events,
@@ -275,12 +317,13 @@ def build(data_dir: Path, out: Path) -> None:
         ))
 
     # Data files served as-is.
+    write(out / "more.json", json.dumps(more, indent=2, ensure_ascii=False))
     for src, dest in ((data_dir / "weekend.json", "weekend.json"), (data_dir / "plan_ahead.json", "plan-ahead.json")):
         if src.exists():
             shutil.copyfile(src, out / dest)
 
     print(f"built {out} from {data_dir}: {len(weekend_events)} weekend, "
-          f"{len(plan_events)} plan-ahead, {len(pages)} event pages")
+          f"{len(more['events'])} more, {len(plan_events)} plan-ahead, {len(pages)} event pages")
 
 
 def main() -> None:

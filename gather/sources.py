@@ -1,6 +1,6 @@
-"""Event sources for stage 1. method: 'crawl', 'extract' or 'feed'.
+"""Event sources for stage 1. method: 'crawl', 'extract', 'feed' or 'calendar'.
 Checked 2026-12-12 with Tavily extract (advanced): all below returned event listings.
-Triangle on the Cheap: /events/ and the homepage fail to fetch, so read its RSS feed and extract the posts.
+Triangle on the Cheap: the RSS feed only holds recent posts, so its daily calendar (gather/totc.py) supplies the weekend.
 Left out: Patch (venues only, no titles),
 AllEvents (dates stripped), Duke calendar (JS-rendered, empty grid), DPAC crawl (empty; extract of /events works)."""
 
@@ -21,4 +21,5 @@ SOURCES = [
                     r"|Pittsboro|Hillsborough|Wendell|Willow Spring|Nashville|Morrisville|Fuquay|Zebulon|Mebane)\b"
                     r"|\b(deal|% off|gift card|sale|AARP|Chewy|HOKA|Burger King|Krispy Kreme|Petco|PetSmart|Lowe.s)\b",
      },
+    {"name": "Triangle on the Cheap calendar", "url": "https://triangleonthecheap.com/events/", "method": "calendar"},
 ]

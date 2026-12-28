@@ -10,7 +10,8 @@ from anthropic import AsyncAnthropic
 from dotenv import load_dotenv
 
 import config
-from gather import cache
+from gather import cache, totc
+from gather.area import event_in_durham
 
 log = logging.getLogger("normalize")
 TZ = ZoneInfo(config.TIMEZONE)
@@ -110,6 +111,8 @@ def to_event(raw: dict, page: dict, now: datetime) -> dict | None:
     if not start or not raw.get("title") or raw.get("outside_durham") is True:
         return None
     end = parse_dt(raw.get("end"))
+    if event_in_durham({"venue": {"name": raw.get("venue_name"), "address": raw.get("venue_address")}}) is False:
+        return None
     srcs = [u for u in [raw.get("event_url"), page["url"]] if u]
     free = raw.get("free")
     return {
@@ -183,12 +186,28 @@ def candidate_groups(events: list[dict]) -> list[list[dict]]:
     return groups
 
 
+def merge_obvious(events: list[dict]) -> list[dict]:
+    """Merge listings that share a start time and a named venue and have nearly the same title words."""
+    out = []
+    for e in events:
+        venue, words = norm_venue(e["venue"]["name"]), title_words(e["title"])
+        for i, o in enumerate(out):
+            other = title_words(o["title"])
+            if (venue and venue != "unknownvenue" and venue == norm_venue(o["venue"]["name"]) and e["start"] == o["start"]
+                    and words and other and len(words & other) / max(len(words), len(other)) >= 0.75):
+                out[i] = merge([o, e])
+                break
+        else:
+            out.append(e)
+    return out
+
+
 async def dedup(client, sem, events: list[dict]) -> list[dict]:
     # 1) exact id collisions (same title + date) merge without asking
     by_id = defaultdict(list)
     for e in events:
         by_id[e["id"]].append(e)
-    events = [merge(g) for g in by_id.values()]
+    events = merge_obvious([merge(g) for g in by_id.values()])
     # 2) candidate groups within one date: same venue, or similar titles (catches "Unknown venue"
     #    and venue-name variants). Ask Claude within each candidate group. Never across dates.
     out, tasks = [], []
@@ -236,6 +255,8 @@ async def main() -> list[dict]:
     pages = json.loads(RAW.read_text())
 
     async def one(page):
+        if "/events/view-date/" in page["url"]:  # fixed layout: no Claude call
+            return [e for r in totc.durham_only(totc.parse(page["markdown"])) if (e := to_event(r, page, now))]
         prompt = PROMPT.format(today=today.isoformat(), weekday=today.strftime("%A"),
                                url=page["url"], markdown=page["markdown"][:MAX_CHARS])
         res = await claude_tool(client, sem, config.EXTRACT_MODEL, prompt, TOOL)

@@ -1,0 +1,726 @@
+{
+  "generated_at": "2026-12-12T13:59:59-05:00",
+  "weekend_start": "2026-12-18",
+  "weekend_end": "2026-12-20",
+  "events": [
+    {
+      "id": "durham-foodie-fare-2026-12-18",
+      "title": "Durham Foodie Fare",
+      "start": "2026-12-18T17:30:00-05:00",
+      "end": "2026-12-18T21:30:00-05:00",
+      "venue": {
+        "name": "Durham Central Park",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/durham-foodie-fare/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "artist-mix-mingle-holiday-art-sale-live-jazz-at-zeitgeist-gallery-and-bar-2026-12-18",
+      "title": "Artist Mix & Mingle, Holiday Art Sale & Live Jazz at Zeitgeist Gallery and Bar",
+      "start": "2026-12-18T18:00:00-05:00",
+      "end": "2026-12-18T23:00:00-05:00",
+      "venue": {
+        "name": "Zeitgeist Gallery & Bar, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/zeitgeist-gallery-bar/",
+        "https://triangleonthecheap.com/liberty-arts/",
+        "https://triangleonthecheap.com/ackland-2nd-friday/",
+        "https://triangleonthecheap.com/ncma-after-hours/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "the-blank-canvas-art-show-2026-12-18",
+      "title": "The Blank Canvas Art Show",
+      "start": "2026-12-18T18:00:00-05:00",
+      "end": "2026-12-18T21:00:00-05:00",
+      "venue": {
+        "name": "The Daily Beer Bar, Durham",
+        "address": "108 E Main Street, Durham, NC"
+      },
+      "description": "The art show is part of Durham's Third Friday Art Walk. Admission is free.",
+      "category": "other",
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/daily-beer-bar-durham/",
+        "https://triangleonthecheap.com/liberty-arts/",
+        "https://triangleonthecheap.com/ackland-2nd-friday/",
+        "https://triangleonthecheap.com/ncma-after-hours/",
+        "https://www.facebook.com/permalink.php?story_fbid=pfbid02PprboRWKimns8MMrWs4DydJv4Cj85odTtVxJctuwHQn81zLtLxj3LaXUYtgqkZ19l&id=100085038071167",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "third-friday-open-studio-and-gallery-at-golden-belt-arts-2026-12-18",
+      "title": "Third Friday Open Studio and Gallery at Golden Belt Arts",
+      "start": "2026-12-18T18:00:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "Golden Belt Campus, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/golden-belt-arts/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "pub-s-polar-express-party-2026-12-18",
+      "title": "Pub's Polar Express Party",
+      "start": "2026-12-18T18:30:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "West 94th Street Pub, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": "family",
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/west-94th-street-pub/",
+        "https://triangleonthecheap.com/santa-willard-rooftop/",
+        "https://triangleonthecheap.com/santa-durham-hotel/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "vibra-latina-dance-party-with-dj-synko-2026-12-18",
+      "title": "Vibra Latina Dance Party with DJ Synko",
+      "start": "2026-12-18T20:00:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "Durham Beer Garden",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/durham-beer-garden/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "pub-karaoke-2026-12-18",
+      "title": "Pub Karaoke",
+      "start": "2026-12-18T22:00:00-05:00",
+      "end": "2026-12-18T23:59:00-05:00",
+      "venue": {
+        "name": "West 94th Street Pub, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/west-94th-street-pub/",
+        "https://triangleonthecheap.com/events/view-date/12-18-2026"
+      ]
+    },
+    {
+      "id": "dfm-winter-market-2026-12-19",
+      "title": "DFM Winter Market",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": "2026-12-19T12:00:00-05:00",
+      "venue": {
+        "name": "Durham Central Park",
+        "address": "501 Foster Street, Durham, NC, United States"
+      },
+      "description": "The Durham Farmers' Market is open every Saturday morning from 9am-Noon during the winter for local produce, flowers, crafts and more. The main season and the Wednesday Market will re-open from 3-6pm in the spring of 2027.",
+      "category": "market",
+      "tags": null,
+      "cost": {
+        "free": null,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-19/",
+        "https://durhamcentralpark.org/events",
+        "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-19"
+      ]
+    },
+    {
+      "id": "mature-adult-open-gym-basketball-2026-12-19",
+      "title": "Mature Adult Open Gym Basketball",
+      "start": "2026-12-19T08:30:00-05:00",
+      "end": "2026-12-19T10:30:00-05:00",
+      "venue": {
+        "name": "W.D. Hill Recreation Center",
+        "address": "1308 Fayetteville Street, Durham NC 27701"
+      },
+      "description": "You got game? Bring it to open gym basketball! A Facility attendant will be present to organize the games.",
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": null,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://www.dprplaymore.org/Calendar.aspx?EID=7028&month=12&year=2026&day=12&calType=0",
+        "https://www.dprplaymore.org/calendar.aspx",
+        "https://www.dprplaymore.org/Calendar.aspx?EID=6960&month=12&year=2026&day=12&calType=0"
+      ]
+    },
+    {
+      "id": "durham-craft-market-2026-12-19",
+      "title": "Durham Craft Market",
+      "start": "2026-12-19T09:00:00-05:00",
+      "end": "2026-12-19T12:00:00-05:00",
+      "venue": {
+        "name": "Durham Central Park",
+        "address": "501 Foster St, Durham, NC"
+      },
+      "description": "This outdoor market features local crafts from artisans who live and craft within 30 miles of Durham city limits. From November to March the hours are 9 a.m. to 12 p.m.",
+      "category": "market",
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/durham-craft-market/",
+        "https://triangleonthecheap.com/liberty-arts/",
+        "https://triangleonthecheap.com/ackland-2nd-friday/",
+        "http://www.durhamcraftmarket.com/",
+        "https://triangleonthecheap.com/ncma-after-hours/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "bethlehem-breakfast-2026-12-19",
+      "title": "Bethlehem Breakfast",
+      "start": "2026-12-19T09:30:00-05:00",
+      "end": "2026-12-19T11:30:00-05:00",
+      "venue": {
+        "name": "Grace Lutheran Church, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/grace-lutheran-church-christmas-children/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "toy-giveaway-with-bull-city-chargers-2026-12-19",
+      "title": "Toy Giveaway with Bull City Chargers",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T15:00:00-05:00",
+      "venue": {
+        "name": "Holton Career and Resource Center, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/toy-giveaway-bull-city-chargers/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "sensory-friendly-film-series-zootopia-2026-12-19",
+      "title": "Sensory-Friendly Film Series: Zootopia",
+      "start": "2026-12-19T11:00:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "The Carolina Theatre, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/carolina-theatre-durham-sensory-friendly-film-series/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "santa-saturday-2026-12-19",
+      "title": "Santa Saturday",
+      "start": "2026-12-19T12:00:00-05:00",
+      "end": "2026-12-19T16:00:00-05:00",
+      "venue": {
+        "name": "Mystic Farm and Distillery, Durham",
+        "address": "1413 Stallings Road, Durham, NC"
+      },
+      "description": "Santa will be at the distillery for pictures, visits with the goats, and free bourbon tastings. Holiday cocktails are available for purchase and dogs are welcome for pictures with Santa.",
+      "category": "family",
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/bourbon-durham-mystic-farm-distillery/",
+        "https://triangleonthecheap.com/santa-willard-rooftop/",
+        "https://triangleonthecheap.com/santa-durham-hotel/",
+        "https://www.whatismystic.com/events-2",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "crimey-dealers-toy-giveaway-in-durham-2026-12-19",
+      "title": "Crimey Dealers: Toy giveaway in Durham",
+      "start": "2026-12-19T12:00:00-05:00",
+      "end": "2026-12-19T14:00:00-05:00",
+      "venue": {
+        "name": "Ndia’s Hair Gallery, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/crimey-dealers-toy-giveaway/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "ornament-decorating-party-2026-12-19",
+      "title": "Ornament Decorating Party",
+      "start": "2026-12-19T12:00:00-05:00",
+      "end": "2026-12-19T16:00:00-05:00",
+      "venue": {
+        "name": "Boxcar Bar + Arcade, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/boxcar-bar-arcade-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "durham-really-really-free-market-2026-12-19",
+      "title": "Durham Really Really Free Market",
+      "start": "2026-12-19T12:00:00-05:00",
+      "end": "2026-12-19T14:00:00-05:00",
+      "venue": {
+        "name": "Orchard Park, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/durham-really-really-free-market/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "giant-robot-fight-club-2026-12-19",
+      "title": "Giant Robot Fight Club",
+      "start": "2026-12-19T19:00:00-05:00",
+      "end": "2026-12-20T17:30:00-05:00",
+      "venue": {
+        "name": "The Common Market, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/giant-robot-fight-club/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "karaoke-2026-12-19",
+      "title": "Karaoke",
+      "start": "2026-12-19T19:00:00-05:00",
+      "end": "2026-12-19T22:00:00-05:00",
+      "venue": {
+        "name": "Crank Arm Brewing, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/crank-arm-brewing-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "sacred-grounds-coffeehouse-concert-danny-smith-2026-12-19",
+      "title": "Sacred Grounds Coffeehouse Concert: Danny Smith",
+      "start": "2026-12-19T19:30:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "Sacred Grounds Coffeehouse",
+        "address": "2700 North Roxboro Street, Durham"
+      },
+      "description": "Sacred Grounds Coffeehouse, an outreach ministry of St. Paul United Methodist Church, hosts Danny Smith. Doors open at 6:30 p.m. and everything is on a donation basis.",
+      "category": "music",
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/sacred-grounds-coffee/"
+      ]
+    },
+    {
+      "id": "black-nativity-durham-2026-12-19",
+      "title": "Black Nativity Durham",
+      "start": "2026-12-19T19:30:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "Hillside High School, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": false,
+        "min": 22.83,
+        "max": 22.83
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/black-nativity-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "sacred-grounds-coffeehouse-concert-2026-12-19",
+      "title": "Sacred Grounds Coffeehouse Concert",
+      "start": "2026-12-19T19:30:00-05:00",
+      "end": null,
+      "venue": {
+        "name": "Sacred Grounds Coffeehouse, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/sacred-grounds-coffee/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "ugly-christmas-sweater-party-2026-12-19",
+      "title": "Ugly Christmas Sweater Party",
+      "start": "2026-12-19T20:00:00-05:00",
+      "end": "2026-12-19T23:59:00-05:00",
+      "venue": {
+        "name": "Boxcar Bar + Arcade, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/boxcar-bar-arcade-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-19-2026"
+      ]
+    },
+    {
+      "id": "phone-free-fun-2026-12-20",
+      "title": "Phone-Free Fun",
+      "start": "2026-12-20T11:00:00-05:00",
+      "end": "2026-12-20T21:00:00-05:00",
+      "venue": {
+        "name": "The Glass Jug Beer Lab, Downtown Durham",
+        "address": "545 Foster Street, Durham, NC"
+      },
+      "description": "Leave your phone safely with the bartender and enjoy some phone-free fun. Each beverage you purchase earns you a raffle ticket for the chance to win prizes.",
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": "weekly",
+      "edition": null,
+      "sources": [
+        "https://www.facebook.com/events/1444353300332835/",
+        "https://triangleonthecheap.com/glass-jug-downtown-durham/"
+      ]
+    },
+    {
+      "id": "phone-free-fun-2026-12-20",
+      "title": "Phone-Free Fun",
+      "start": "2026-12-20T11:00:00-05:00",
+      "end": "2026-12-20T21:00:00-05:00",
+      "venue": {
+        "name": "The Glass Jug Downtown Durham Taproom",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/glass-jug-downtown-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-20-2026"
+      ]
+    },
+    {
+      "id": "open-play-american-mahjong-2026-12-20",
+      "title": "Open Play American Mahjong",
+      "start": "2026-12-20T13:00:00-05:00",
+      "end": "2026-12-20T15:30:00-05:00",
+      "venue": {
+        "name": "Hops & Flower, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/durham-mahjong/",
+        "https://triangleonthecheap.com/events/view-date/12-20-2026"
+      ]
+    },
+    {
+      "id": "paws-and-pints-group-dog-walk-2026-12-20",
+      "title": "Paws and Pints Group Dog Walk",
+      "start": "2026-12-20T14:00:00-05:00",
+      "end": "2026-12-20T16:00:00-05:00",
+      "venue": {
+        "name": "Crank Arm Brewing, Durham",
+        "address": null
+      },
+      "description": null,
+      "category": null,
+      "tags": null,
+      "cost": {
+        "free": true,
+        "min": null,
+        "max": null
+      },
+      "commitment": null,
+      "tickets": null,
+      "recurrence": null,
+      "edition": null,
+      "sources": [
+        "https://triangleonthecheap.com/crank-arm-brewing-durham/",
+        "https://triangleonthecheap.com/events/view-date/12-20-2026"
+      ]
+    }
+  ]
+}

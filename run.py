@@ -27,6 +27,7 @@ STAGES = [
     (3, "shortlist", "rank.shortlist"),
     (4, "enrich", "rank.enrich"),
     (5, "rank", "rank.rank"),
+    (5, "list the rest", "rank.more"),
     (6, "build site", "web.build"),
     (6, "build agent files", "agent.build"),
 ]
@@ -88,7 +89,7 @@ def main() -> int:
         results.append((num, label, run_stage(num, label, module, args, env)))
 
     # Check the data contract after the run.
-    files = [f"{data_dir}/{n}" for n in ("events.json", "weekend.json", "plan_ahead.json") if os.path.exists(f"{data_dir}/{n}")]
+    files = [f"{data_dir}/{n}" for n in ("events.json", "weekend.json", "plan_ahead.json", "more.json") if os.path.exists(f"{data_dir}/{n}")]
     if files:
         rc = subprocess.run([sys.executable, "validate.py", *files]).returncode
         results.append((0, "validate", "ok" if rc == 0 else "failed"))

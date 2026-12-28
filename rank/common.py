@@ -50,6 +50,24 @@ def in_window(e: dict, start: datetime, end: datetime) -> bool:
     return parse_dt(e["start"]) <= end and event_end(e) >= start
 
 
+def repeat_key(e: dict) -> tuple[str, str]:
+    """The same title at the same venue is one event, whatever the date."""
+    return " ".join(e["title"].lower().split()), " ".join((e["venue"]["name"] or "").lower().split())
+
+
+def collapse_repeats(events: list[dict]) -> list[dict]:
+    """One entry per event, on its earliest date; "dates" lists every start when there are several."""
+    groups: dict[tuple, list[dict]] = {}
+    for e in sorted(events, key=lambda e: parse_dt(e["start"])):
+        groups.setdefault(repeat_key(e), []).append(e)
+    out = []
+    for first, *rest in groups.values():
+        # a run listed once with its end date, and again day by day, already covers those days
+        later = [e["start"] for e in rest if parse_dt(e["start"]).date() > event_end(first).date()]
+        out.append({**first, "dates": [first["start"], *later]} if later else first)
+    return out
+
+
 # ---------- CLI + IO ----------
 
 def args(desc: str) -> argparse.Namespace:

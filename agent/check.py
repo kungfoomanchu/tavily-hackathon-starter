@@ -69,7 +69,7 @@ def check(target: str | None) -> list[str]:
 
     pages = {p: need(p) for p in ("/", "/plan-ahead/", "/llms.txt", "/weekend.ics")}
     lists = {}
-    for path in ("/weekend.json", "/plan-ahead.json"):
+    for path in ("/weekend.json", "/more.json", "/plan-ahead.json"):
         if (text := need(path)) is not None:
             try:
                 lists[path] = json.loads(text)
@@ -97,6 +97,9 @@ def check(target: str | None) -> list[str]:
         if feed and f"UID:{eid}@" not in feed:
             problems.append(f"/weekend.ics lacks {eid}")
         if pages.get("/") is not None and e.get("title") and e["title"] not in pages["/"]:
+            problems.append(f"home page lacks '{e['title']}'")
+    for e in lists.get("/more.json", {}).get("events", []):
+        if pages.get("/") is not None and e["title"] not in pages["/"]:
             problems.append(f"home page lacks '{e['title']}'")
     for e in lists.get("/plan-ahead.json", {}).get("events", []):
         need(f"/event/{e.get('id')}.ics")

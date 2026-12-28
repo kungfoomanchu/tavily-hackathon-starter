@@ -276,10 +276,10 @@ Owns the HTML generator and deployment. Develop against `fixtures/weekend.json` 
 
 | URL | Content |
 | --- | --- |
-| `/` | "This weekend": ranked cards |
+| `/` | "This weekend": ranked cards, then every other event found, by day |
 | `/plan-ahead/` | Ticketed events for the next six weeks |
 | `/event/<id>/` | Full details, evidence links, score breakdown, source list |
-| `/weekend.json`, `/plan-ahead.json` | Copies of the data files, served as-is |
+| `/weekend.json`, `/more.json`, `/plan-ahead.json` | Copies of the data files. `more.json` holds the weekend's other events, unscored |
 
 Each event card shows: rank, title, day and time, venue, `reason`, commitment badge, ticket badge with "checked <time>", and buttons.
 

@@ -132,13 +132,7 @@ async def run(enriched: dict) -> tuple[dict, dict]:
 
     ranked = sorted((e for e in weekend if (e.get("score") or {}).get("total", 0) >= config.MIN_SCORE),
                     key=lambda e: e["score"]["total"], reverse=True)
-    picks, seen = [], set()  # one card per title: a multi-date run shows its best-scoring date only
-    for e in ranked:
-        t = " ".join(e["title"].lower().split())
-        if t not in seen:
-            seen.add(t)
-            picks.append(e)
-    picks = picks[:config.TOP_N]
+    picks = ranked[:config.TOP_N]  # the shortlist already holds one entry per event
     log.info("weekend: %d scored, %d at or above %d", len(weekend), len(picks), config.MIN_SCORE)
 
     today = now.date().isoformat()

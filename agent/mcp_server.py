@@ -36,7 +36,7 @@ TOOLS = [
         "title": "List ranked events",
         "description": (
             f"Events from {config.SITE_NAME} (Durham, NC). list='weekend' gives this weekend's top picks, best first, "
-            "each with a one-line reason, score and evidence URLs. list='plan_ahead' gives ticketed events in the next "
+            "each with a one-line reason, score and evidence URLs. list='more' gives every other Durham event found this weekend, unscored. list='plan_ahead' gives ticketed events in the next "
             "six weeks, most urgent first. Optional filters: category, commitment."
         ),
         "inputSchema": {

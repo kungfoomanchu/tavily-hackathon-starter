@@ -1,5 +1,6 @@
 """Stage 1: fetch source pages with Tavily -> data/raw_pages.json.
-Methods: crawl, extract, feed (extract an RSS feed, then extract each listed post).
+Methods: crawl, extract, feed (extract an RSS feed, then extract each listed post),
+calendar (one page per day of the target weekend; DW_WEEKEND_START or the default weekend).
 Run: uv run python -m gather.gather [--only "Carolina Theatre"]"""
 import argparse, asyncio, json, logging, os, pathlib, re
 from datetime import datetime
@@ -9,8 +10,9 @@ from dotenv import load_dotenv
 from tavily import AsyncTavilyClient
 
 import config
-from gather import cache
+from gather import cache, totc
 from gather.sources import SOURCES
+from rank.common import target_weekend
 
 log = logging.getLogger("gather")
 OUT = pathlib.Path("data/raw_pages.json")
@@ -47,10 +49,16 @@ async def feed_posts(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], 
         r, c = await tavily(client, extract_req(urls[i:i + 20]))
         credits += c
         results.append(r)
-    # the site intermittently rejects URLs; retry failures one at a time, up to 3 rounds
     failed = [f["url"] for r in results for f in r.get("failed_results") or []]
     for r in results:
         r["failed_results"] = []
+    retried, c = await one_at_a_time(client, src, failed)
+    return results + retried, credits + c
+
+
+async def one_at_a_time(client: AsyncTavilyClient, src: dict, urls: list[str]) -> tuple[list[dict], int]:
+    """Triangle on the Cheap intermittently rejects URLs: extract them singly, up to 3 rounds."""
+    results, credits, failed = [], 0, urls
     for _ in range(3):
         if not failed:
             break
@@ -73,6 +81,24 @@ async def feed_posts(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], 
     return results, credits
 
 
+async def calendar_days(client: AsyncTavilyClient, src: dict, urls: list[str]) -> tuple[list[dict], int]:
+    """One page per day. A day can fail, or load without its list, so try each address with and without the slash."""
+    good, credits, missing = [], 0, urls
+    for slash in ("", "/"):
+        resps, c = await one_at_a_time(client, src, [u + slash for u in missing])
+        credits += c
+        for r in (r for resp in resps for r in resp["results"]):
+            if totc.parse(r.get("raw_content") or ""):
+                good.append(r)
+            else:
+                cache.drop("tavily", extract_req([r["url"]]))  # so the next run asks again
+        have = {r["url"].rstrip("/") for r in good}
+        missing = [u for u in urls if u not in have]
+        if not missing:
+            break
+    return [{"results": good, "failed_results": [{"url": u} for u in missing]}], credits
+
+
 async def fetch(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], int]:
     """Return (pages, credits_used) for one source. Every Tavily call is cached by request."""
     if src["method"] == "crawl":
@@ -80,6 +106,10 @@ async def fetch(client: AsyncTavilyClient, src: dict) -> tuple[list[dict], int]:
             "op": "crawl", "url": src["url"], "instructions": CRAWL_INSTRUCTIONS, "max_depth": 2,
             "limit": 25, "format": "markdown", "select_paths": src.get("select_paths")})
         resps = [resp]
+    elif src["method"] == "calendar":
+        now = datetime.now(ZoneInfo(config.TIMEZONE))
+        friday = target_weekend(os.environ.get("DW_WEEKEND_START"), now.date())[0].date()
+        resps, credits = await calendar_days(client, src, totc.day_urls(friday))
     elif src["method"] == "feed":
         resps, credits = await feed_posts(client, src)
     else:

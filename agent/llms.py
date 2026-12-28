@@ -14,18 +14,18 @@ def when(event: dict) -> str:
     return start.strftime("%a %b %-d, %-I:%M %p")
 
 
-def line(i: int, e: dict) -> str:
+def line(i: int, e: dict, own_page: bool = True) -> str:
     venue = (e.get("venue") or {}).get("name") or "venue unknown"
     status = (e.get("tickets") or {}).get("status") or "unknown"
     parts = [f"{i}. {e['title']} — {when(e)}, {venue}."]
     if e.get("reason"):
         parts.append(e["reason"])
     parts.append(f"Tickets: {status}.")
-    parts.append(event_url(e["id"]))
+    parts.append(event_url(e["id"]) if own_page else e["sources"][0])
     return " ".join(parts)
 
 
-def llms_txt(weekend: dict, plan_ahead: dict) -> str:
+def llms_txt(weekend: dict, plan_ahead: dict, more: dict) -> str:
     out = [
         f"# {config.SITE_NAME}",
         "",
@@ -34,7 +34,7 @@ def llms_txt(weekend: dict, plan_ahead: dict) -> str:
         "",
         "Coverage: Durham, North Carolina. The plan-ahead list also includes large Triangle venues. Times are America/New_York.",
         "Ranking: each event scores 0-100 on six signals (rarity, coverage, track record, scale, other cities, venue) found with Tavily web search and scored by Claude.",
-        f"Every signal above zero cites a source URL in `evidence`; events under {config.MIN_SCORE} are left out, and at most {config.TOP_N} are listed.",
+        f"Every signal above zero cites a source URL in `evidence`; events under {config.MIN_SCORE} are not picks, and at most {config.TOP_N} are listed. Everything else found is under 'More this weekend', unscored.",
         "",
         f"Generated: {weekend.get('generated_at') or 'unknown'}",
         f"Weekend: {weekend.get('weekend_start') or '?'} (Friday 17:00) to {weekend.get('weekend_end') or '?'} (Sunday 23:59)",
@@ -44,6 +44,7 @@ def llms_txt(weekend: dict, plan_ahead: dict) -> str:
         f"- [This weekend]({site_url(LISTS['weekend'][1])}): JSON `{{generated_at, weekend_start, weekend_end, events[]}}`, best first. "
         "Each event has id, title, start/end (ISO 8601 with offset), venue {name, address}, description, category, "
         "commitment (show_up | reserve | plan_ahead), tickets {status, url, checked_at}, score {total, ...}, reason, evidence [{claim, url}].",
+        f"- [More this weekend]({site_url(LISTS['more'][1])}): same shape without score; every other Durham event found, in date order.",
         f"- [Plan ahead]({site_url(LISTS['plan_ahead'][1])}): same shape; ticketed events, most urgent first.",
         f"- [Weekend calendar feed]({site_url('/weekend.ics')}): iCalendar, subscribable.",
         f"- Event page: {site_url('/event/<id>/')} ; calendar file: {site_url('/event/<id>.ics')}",
@@ -53,6 +54,8 @@ def llms_txt(weekend: dict, plan_ahead: dict) -> str:
     ]
     events = weekend.get("events") or []
     out += [line(i, e) for i, e in enumerate(events, 1)] or ["No events met the bar this weekend."]
+    out += ["", "## More this weekend (not ranked)", ""]
+    out += [line(i, e, own_page=False) for i, e in enumerate(more.get("events") or [], 1)] or ["Nothing else found."]
     out += ["", "## Plan ahead", ""]
     ahead = plan_ahead.get("events") or []
     out += [line(i, e) for i, e in enumerate(ahead, 1)] or ["Nothing ticketed in the next six weeks."]

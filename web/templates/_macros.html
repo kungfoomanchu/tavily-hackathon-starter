@@ -58,7 +58,7 @@
 {% endmacro %}
 
 {% macro card(e, root, rank=None, featured=False) %}
-<article class="card{% if featured %} featured{% endif %}">
+<article class="card{% if featured %} featured{% endif %}"{% if e.ends_at %} data-ends="{{ e.ends_at }}"{% endif %}>
   <a class="cover-link" href="{{ root }}event/{{ e.id }}/" tabindex="-1" aria-hidden="true">{{ cover(e, rank) }}</a>
   <div class="body">
     <h2><a href="{{ root }}event/{{ e.id }}/">{{ e.title }}</a></h2>
